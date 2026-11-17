@@ -1,0 +1,927 @@
+2026-10-24 23:43:42,749 | WARNING | paklex.constitution | Using Constitute Project text: this is the 2018 consolidation and does not include later amendments (e.g. 26th Amendment 2024, 27th Amendment 2025), and it carries no amendment footnotes. Use --source pakistancode for the current text.
+2026-10-24 23:48:01,834 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Income Tax Ordinance 2001; Sales Tax Act 1990; Guardian and Wards Act 1890; Consumer Protection Act 2019; SECP Act 1997; Personal Data Protection Act 2023; Federal Excise Act 2005
+2026-10-24 23:57:20,502 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 00:00:20,617 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 00:04:20,532 | WARNING | paklex.http | HTTP 403 Cloudflare JS challenge (needs a real browser; not bypassed), rotating user agent and retrying once: https://www.commonlii.org/pk/cases/PKSC/2023/
+2026-10-25 00:04:25,388 | ERROR   | paklex.http | HTTP 403 Cloudflare JS challenge (needs a real browser; not bypassed), skipping: https://www.commonlii.org/pk/cases/PKSC/2023/
+2026-10-25 00:04:25,391 | ERROR   | paklex.judgments | CommonLII is protected by a Cloudflare browser challenge, so it cannot be scraped automatically (bypassing it is out of scope). Download Supreme Court judgments in a browser and import them with --scp-local-dir.
+2026-10-25 00:13:31,335 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 00:14:00,959 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://data.lhc.gov.pk/dynamic/approved_judgments_result_new.php (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-10-25 00:18:40,902 | ERROR   | paklex.statutes | Act failed: Acceding State Order 1961 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plag%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:19:33,576 | ERROR   | paklex.ocr | PaddleOCR import failed, OCR disabled: No module named 'paddleocr'
+2026-10-25 00:19:33,578 | ERROR   | paklex.statutes | Act failed: Agricultural Development Bank Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdl-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:20:26,017 | ERROR   | paklex.statutes | Act failed: AirCraft (Removal of Danger to Safety) Ordinance 1965 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJ%2Ba-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:23:26,292 | ERROR   | paklex.statutes | Act failed: Arbitration (International Investment Disputes) Act 2011 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FsaJs%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:23:33,741 | ERROR   | paklex.statutes | Act failed: Arbitration (Protocol And Convention Act 1923 (valid 25-03-10 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9n-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:25:37,062 | ERROR   | paklex.statutes | Act failed: Banking Companies (Recovery of Loans Advances Credits and Finances)Act 1997 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdm-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:26:37,412 | ERROR   | paklex.statutes | Act failed: Bills of Lading Act 1856 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apY%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:28:07,401 | ERROR   | paklex.ocr | PaddleOCR import failed, OCR disabled: No module named 'paddleocr'
+2026-10-25 00:28:07,402 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC1065.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:28:16,699 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC881.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:28:40,509 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC505.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:28:54,289 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC523.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:29:09,747 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC232.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:29:16,393 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC261.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:29:33,707 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC90.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:29:49,936 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2015LHC25.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:29:59,589 | ERROR   | paklex.statutes | Act failed: Capital Issues(Continuance of Control)Act 1947 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZj-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:30:33,022 | ERROR   | paklex.statutes | Act failed: Carriage By Air(International Convention)Act No. IX of 1966 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZr-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:30:40,227 | ERROR   | paklex.statutes | Act failed: Carriage By Air(Supplementary Convention) Act 1968 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdi-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:31:52,213 | ERROR   | paklex.statutes | Act failed: Central Excises And Salt Act 1944 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZi-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:35:18,404 | ERROR   | paklex.statutes | Act failed: Coasting-Vessels Act (Repeal by 52 of 2001 s.610 & sch (pp-1-5 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ1q-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:36:06,954 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2016LHC1190.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:37:05,475 | ERROR   | paklex.statutes | Act failed: Compulsory Teaching of the Holy Quran Act 2017 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5lrZw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:37:41,011 | ERROR   | paklex.statutes | Act failed: Control of Shipping Ordinance 1959 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZq-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:37:51,914 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5432.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:37:55,139 | ERROR   | paklex.statutes | Act failed: Cooperative Farming Act 1976 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpuUY2Jx-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:38:10,932 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5726.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:38:25,667 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5914.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:39:27,389 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5663.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:40:30,574 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5674.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:41:18,272 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5943.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:41:24,826 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5640.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:41:28,904 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5559.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:41:39,642 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5413.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:41:42,935 | ERROR   | paklex.statutes | Act failed: Dangerous Drugs(Act II-1930) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9m-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:42:14,505 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5449.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:42:42,168 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5530.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:43:14,500 | ERROR   | paklex.statutes | Act failed: Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tpbw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:43:22,396 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tqaw%3D%3D-sg-jjjjjjjjjjjjj (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-10-25 00:44:41,326 | ERROR   | paklex.statutes | Act failed: Digital Nation Pakistan Act 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5praQ%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:46:11,359 | ERROR   | paklex.statutes | Act failed: Domestic Violence (Prevention and Protection) Act 2026 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tobg%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:46:12,423 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5936.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:47:14,674 | ERROR   | paklex.statutes | Act failed: Earthquake Reconstruction and Rehabilitation Authority Act 2011 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FsZp4%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:47:29,217 | ERROR   | paklex.statutes | Act failed: Ehtesab Act 1997 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdk-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:47:50,765 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2017LHC5782.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:48:08,476 | ERROR   | paklex.statutes | Act failed: Electricity Control Ordinance 1965 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cZaV-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:49:06,269 | ERROR   | paklex.statutes | Act failed: Employment of Children Act 1938 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9r-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:49:48,842 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4035.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:50:42,229 | ERROR   | paklex.statutes | Act failed: Equity Participation Fund Ordinance 1970 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhk-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:50:54,868 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC2490.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:52:15,102 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC1920.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:52:19,211 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC1928.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:53:30,404 | ERROR   | paklex.statutes | Act failed: Eye Surgery (Restriction) ordinance 1960 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a5acaQ%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:53:45,173 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC3999.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:53:52,344 | ERROR   | paklex.statutes | Act failed: Federal Board of Revenue Act 2007 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tqag%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:54:05,943 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC1357.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:54:07,039 | ERROR   | paklex.statutes | Act failed: Federal Court Act 2014 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FqZp8%3D-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 00:54:11,561 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC1342.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:54:31,627 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4284.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:54:35,423 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4079.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:54:44,955 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4260.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:54:54,140 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC1351.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:56:17,102 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC3875.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:57:54,613 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4312.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:58:57,584 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2018LHC4244.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 00:59:16,377 | ERROR   | paklex.statutes | Act failed: Funds Vesting in the President Act 1973 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpuUZWJq-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 00:59:39,375 | ERROR   | paklex.statutes | Act failed: Gas Infrastructure Development Cess Act 2015 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5Zn-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:00:03,059 | ERROR   | paklex.statutes | Act failed: General Statistics Act 1975 (Repealed by Act XIV of 2011 s.63 w.e.f (31-05-2011)) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZho-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:00:15,118 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4992.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:00:18,771 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4989.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:01:39,276 | ERROR   | paklex.statutes | Act failed: Gwadur (Application of Central Laws) Ordinance 1960 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a5abag%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:02:23,250 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5262.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:02:37,217 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5265.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:02:48,686 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5270.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:02:55,490 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4985.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:03:26,603 | ERROR   | paklex.statutes | Act failed: Hindu Inheritance (Removal of Disabilities) Act 1928 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-ap%2BZ-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:03:56,205 | ERROR   | paklex.statutes | Act failed: Hindu Widows´ Re-marriage Act 1856 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:04:06,504 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5149.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:04:15,743 | ERROR   | paklex.statutes | Act failed: House Building Finance Corporation Act 2018 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Nob5o%3D-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:05:48,214 | ERROR   | paklex.statutes | Act failed: Industrial Development Bank of Pakistan (Reorganization and Conversion) Act 2011 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FsZ5o%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:06:01,558 | ERROR   | paklex.statutes | Act failed: Industrial Relation Ordinance 1969 (Repealed by Ord.91/02 s.2 ) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhi-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:06:03,989 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4917.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:07:48,860 | ERROR   | paklex.statutes | Act failed: Insurance Act 1938 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9p-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:07:59,179 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5040.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:08:22,769 | ERROR   | paklex.statutes | Act failed: International Court of Justice Act 2021 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5hp-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:08:27,641 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://pakistancode.gov.pk/pdffiles/administratore4c4cbbff677c804a406277d0f1bc239.pdf (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-10-25 01:09:02,271 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5046.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:09:46,140 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5167.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:10:07,408 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4911.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:10:11,455 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4923.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:10:17,828 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4908.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:10:32,249 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5114.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:10:44,327 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5hi-sg-jjjjjjjjjjjjj (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-10-25 01:11:04,873 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5250.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:11:11,995 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5053.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:11:17,775 | ERROR   | paklex.statutes | Act failed: Islamabad Capital Territory Local Government Ordinance 2002 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdn-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:11:33,458 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5156.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:12:42,448 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5247.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:12:45,374 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5016.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:13:11,819 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5116.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:13:20,837 | ERROR   | paklex.statutes | Act failed: Islamabad Transfusion of Safe Blood Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbJg%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:13:48,158 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5235.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:14:01,313 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5005.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:14:09,026 | ERROR   | paklex.statutes | Act failed: Jute Ordinance 1983 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpua-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:14:33,639 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5124.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:14:37,752 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5127.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:15:14,819 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5032.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:15:27,269 | ERROR   | paklex.statutes | Act failed: Khushali Bank Ordinance 2000 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdq-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:15:32,392 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5239.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:15:41,137 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5244.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:15:48,244 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC507.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:15:54,094 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4969.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:16:59,802 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5242.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:17:06,436 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC5120.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:17:20,453 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4914.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:17:39,890 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2019LHC4767.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:18:37,270 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC3704.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:19:24,841 | ERROR   | paklex.statutes | Act failed: Listed Companies (Substantial Acquisition of Voting Shares and Takes-Overs) Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbZ8%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:19:57,195 | ERROR   | paklex.statutes | Act failed: Lunacy(Act IV-1912) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ5p-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:20:58,927 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+2026-10-25 01:20:58,927 | ERROR   | paklex.statutes | Act failed: Marriage Functions (Ostentatious Displays) Ordinance 1999 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 01:21:26,445 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC3715.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:21:27,627 | ERROR   | paklex.statutes | Act failed: Martial Law Regulation No. 60 Act 1989 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plaQ%3D%3D-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:23:47,153 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC4443.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:23:48,852 | ERROR   | paklex.statutes | Act failed: Merchant Shipping Act 1923 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9i-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:23:56,227 | ERROR   | paklex.statutes | Act failed: Merchant Shipping(National Colours)Act No.V-1949 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZl-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:25:06,161 | ERROR   | paklex.statutes | Act failed: Monopolies And Restrictive Trade Practices (Control And Prevention Ordinance 1970(Repealed by SRO/075(1)07 dt 23/10/07 And Rep. by Ord.III of 07 s.59) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhl-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:25:14,786 | ERROR   | paklex.statutes | Act failed: Motion Pictures Ordinance 1979 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cpaa-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:25:24,980 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC1696.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:25:27,194 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+2026-10-25 01:25:27,195 | ERROR   | paklex.statutes | Act failed: Motor Vehicles Ordinance 1942 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 01:25:28,864 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC1702.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:25:34,855 | ERROR   | paklex.statutes | Act failed: Multi-unit Co-operative Societies Act 1942 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJeW-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:26:32,579 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC4424.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:27:22,118 | ERROR   | paklex.statutes | Act failed: National College of Arts Institute Act 2021 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5hn-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:29:36,874 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2020LHC3838.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:32:01,401 | ERROR   | paklex.statutes | Act failed: National Judicial (Policy Making) Committee Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbJc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:32:41,893 | ERROR   | paklex.statutes | Act failed: National Registration Act 1973 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhn-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:37:33,557 | ERROR   | paklex.statutes | Act failed: Official Secrets Act 1923 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-ap2W-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:37:48,154 | ERROR   | paklex.statutes | Act failed: Oil And Gas Development Corporation Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdj-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:39:55,953 | ERROR   | paklex.statutes | Act failed: Pakistan Arms Ordinance 1965 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpapZl-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:43:18,888 | ERROR   | paklex.statutes | Act failed: Pakistan Environmental Protection Ordinance 1983 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZlk-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:43:49,832 | ERROR   | paklex.statutes | Act failed: Pakistan Girl Guides Association Ordinance 1960 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a5acZA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:45:01,845 | ERROR   | paklex.statutes | Act failed: Pakistan Institute of Fashion and Design Act 2011 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FsaJY%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:45:14,061 | ERROR   | paklex.statutes | Act failed: Pakistan Institute of Medical Sciences Act 2023 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5ljaw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:46:04,572 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC9984.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:46:38,263 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC4908.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:46:54,636 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC10101.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:46:57,460 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC9992.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:48:58,587 | ERROR   | paklex.statutes | Act failed: Pakistan Nuclear Safety And Radiation Protection Ordinance 1984 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhr-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:49:33,518 | ERROR   | paklex.statutes | Act failed: Pakistan Nursing and Midwifery Council Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:49:45,021 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC10094.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:49:56,024 | ERROR   | paklex.statutes | Act failed: Pakistan Postal Services Management Board Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Ftb5Y%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:50:50,335 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC10159.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:50:54,498 | ERROR   | paklex.statutes | Act failed: Pakistan Standards Institution(Certification Marks) Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdr-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:51:14,763 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC2175.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:51:53,851 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC4943.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:53:16,983 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC5244.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:53:19,954 | ERROR   | paklex.statutes | Act failed: Pharmacy Act 1967 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJuY-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:54:21,664 | ERROR   | paklex.statutes | Act failed: Political Parties Act 1962 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZn-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 01:54:41,619 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC5180.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:55:12,552 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC5250.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 01:56:44,527 | ERROR   | paklex.statutes | Act failed: Prevention and Control of Human Trafficking Ordinance 2002 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Fta5w%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:59:03,655 | ERROR   | paklex.statutes | Act failed: Prohibitation of Smoking and Protection of Non-Smokers Health Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbJk%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 01:59:08,861 | ERROR   | paklex.statutes | Act failed: Prohibition (Enforcement of Hadd) Order 1979 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plbQ%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:00:48,105 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC815.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:01:08,926 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC835.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:02:21,522 | ERROR   | paklex.statutes | Act failed: Public Procurement Regulatory Authority Ordinance 2002 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Frbps%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:02:31,459 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC829.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:02:45,304 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2021LHC824.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:04:01,882 | ERROR   | paklex.statutes | Act failed: Recusant Witnesses Act 1853 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:05:23,839 | ERROR   | paklex.statutes | Act failed: Removal from Service (Special Powers) Ordinance 2000 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdp-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:05:45,083 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+2026-10-25 02:05:45,084 | ERROR   | paklex.statutes | Act failed: Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:07:04,969 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2022LHC7991.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:07:40,021 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2022LHC9825.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:10:56,213 | ERROR   | paklex.statutes | Act failed: Small Business Finance Corporation Act 1972 (Repealed by Ord.LVI of 2001 s.14 w.e.f (01-01-02)) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhm-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:12:29,439 | ERROR   | paklex.statutes | Act failed: Standard Time (Interpretation of References) Ordinance 1943 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJmV-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:14:06,587 | ERROR   | paklex.statutes | Act failed: Suppression of Terrorist Activities(Special Courts Act 1975) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhq-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:14:13,686 | ERROR   | paklex.statutes | Act failed: Supreme Court (Number of Judges) Act 1997 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apqaZA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:14:32,947 | ERROR   | paklex.statutes | Act failed: Supreme Court and High Court (Extension of Jurisdiction to Federally Administered Tribal Areas) Act 2018 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:17:11,234 | ERROR   | paklex.statutes | Act failed: Toshakhana (Management and Regulation) Act 2024 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5ppag%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:17:30,433 | ERROR   | paklex.statutes | Act failed: Trade Marks Act 1940 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9q-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:17:44,292 | ERROR   | paklex.statutes | Act failed: Trade Organizations Act 2013 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FqbZ8%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:17:51,902 | ERROR   | paklex.statutes | Act failed: Trade Organizations Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdo-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:18:53,275 | ERROR   | paklex.statutes | Act failed: Transfer of Railways Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbw%3D%3D-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:20:01,137 | ERROR   | paklex.statutes | Act failed: University Grants Commission Act 1974 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhj-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:22:12,071 | ERROR   | paklex.statutes | Act failed: Wealth-Tax Act 1963 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZp-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:25:02,020 | ERROR   | paklex.statutes | Act failed: West Pakistan Juvenile Smoking Act 2018 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plZw%3D%3D-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:31:50,816 | ERROR   | paklex.statutes | Act failed: provincial small cause courts(Act IX-1887w.e.f 15-07-04 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ5m-sg-jjjjjjjjjjjjj): scanned PDF and OCR is unavailable
+2026-10-25 02:32:27,148 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 02:32:56,672 | ERROR   | paklex.statutes | Act failed: Agricultural Development Bank Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdl-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:33:26,550 | ERROR   | paklex.statutes | Act failed: Arbitration (Protocol And Convention Act 1923 (valid 25-03-10 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9n-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:33:38,111 | ERROR   | paklex.statutes | Act failed: Banking Companies (Recovery of Loans Advances Credits and Finances)Act 1997 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdm-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:33:53,609 | ERROR   | paklex.statutes | Act failed: Capital Issues(Continuance of Control)Act 1947 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZj-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:34:03,231 | ERROR   | paklex.statutes | Act failed: Carriage By Air(International Convention)Act No. IX of 1966 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZr-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:34:10,142 | ERROR   | paklex.statutes | Act failed: Carriage By Air(Supplementary Convention) Act 1968 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdi-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:34:36,564 | ERROR   | paklex.statutes | Act failed: Central Excises And Salt Act 1944 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZi-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:35:08,166 | ERROR   | paklex.statutes | Act failed: Control of Shipping Ordinance 1959 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZq-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:35:27,217 | ERROR   | paklex.statutes | Act failed: Dangerous Drugs(Act II-1930) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9m-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:35:36,387 | ERROR   | paklex.statutes | Act failed: Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tpbw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:36:10,177 | ERROR   | paklex.statutes | Act failed: Ehtesab Act 1997 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdk-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:36:24,120 | ERROR   | paklex.statutes | Act failed: Employment of Children Act 1938 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9r-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:36:31,373 | ERROR   | paklex.statutes | Act failed: Equity Participation Fund Ordinance 1970 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhk-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:37:01,611 | ERROR   | paklex.statutes | Act failed: Federal Court Act 2014 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FqZp8%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:37:25,661 | ERROR   | paklex.statutes | Act failed: General Statistics Act 1975 (Repealed by Act XIV of 2011 s.63 w.e.f (31-05-2011)) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZho-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:38:03,816 | ERROR   | paklex.statutes | Act failed: House Building Finance Corporation Act 2018 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Nob5o%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:38:19,136 | ERROR   | paklex.statutes | Act failed: Industrial Relation Ordinance 1969 (Repealed by Ord.91/02 s.2 ) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhi-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:38:27,884 | ERROR   | paklex.statutes | Act failed: Insurance Act 1938 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9p-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:38:43,800 | ERROR   | paklex.statutes | Act failed: Islamabad Capital Territory Local Government Ordinance 2002 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdn-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:39:06,405 | ERROR   | paklex.statutes | Act failed: Jute Ordinance 1983 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpua-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:39:13,326 | ERROR   | paklex.statutes | Act failed: Khushali Bank Ordinance 2000 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdq-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:39:28,997 | ERROR   | paklex.statutes | Act failed: Lunacy(Act IV-1912) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ5p-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:39:34,680 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+2026-10-25 02:39:34,680 | ERROR   | paklex.statutes | Act failed: Marriage Functions (Ostentatious Displays) Ordinance 1999 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:39:48,900 | ERROR   | paklex.statutes | Act failed: Martial Law Regulation No. 60 Act 1989 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plaQ%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:39:55,966 | ERROR   | paklex.statutes | Act failed: Merchant Shipping Act 1923 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9i-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:40:04,537 | ERROR   | paklex.statutes | Act failed: Merchant Shipping(National Colours)Act No.V-1949 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZl-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:40:11,963 | ERROR   | paklex.statutes | Act failed: Monopolies And Restrictive Trade Practices (Control And Prevention Ordinance 1970(Repealed by SRO/075(1)07 dt 23/10/07 And Rep. by Ord.III of 07 s.59) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhl-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:41:03,432 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+2026-10-25 02:41:03,432 | ERROR   | paklex.statutes | Act failed: Motor Vehicles Ordinance 1942 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:41:32,391 | ERROR   | paklex.statutes | Act failed: National Registration Act 1973 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhn-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:41:48,473 | ERROR   | paklex.statutes | Act failed: Oil And Gas Development Corporation Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdj-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:41:54,013 | ERROR   | paklex.statutes | Act failed: Pakistan Arms Ordinance 1965 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpapZl-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:42:01,265 | ERROR   | paklex.statutes | Act failed: Pakistan Environmental Protection Ordinance 1983 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZlk-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:42:36,035 | ERROR   | paklex.statutes | Act failed: Pakistan Nuclear Safety And Radiation Protection Ordinance 1984 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhr-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:42:44,291 | ERROR   | paklex.statutes | Act failed: Pakistan Nursing and Midwifery Council Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:43:01,897 | ERROR   | paklex.statutes | Act failed: Pakistan Standards Institution(Certification Marks) Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdr-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:43:18,910 | ERROR   | paklex.statutes | Act failed: Political Parties Act 1962 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZn-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:43:55,501 | ERROR   | paklex.statutes | Act failed: Recusant Witnesses Act 1853 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:44:06,224 | ERROR   | paklex.statutes | Act failed: Removal from Service (Special Powers) Ordinance 2000 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdp-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:44:12,870 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+2026-10-25 02:44:12,870 | ERROR   | paklex.statutes | Act failed: Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:44:20,798 | ERROR   | paklex.statutes | Act failed: Small Business Finance Corporation Act 1972 (Repealed by Ord.LVI of 2001 s.14 w.e.f (01-01-02)) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhm-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:44:37,219 | ERROR   | paklex.statutes | Act failed: Suppression of Terrorist Activities(Special Courts Act 1975) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhq-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:44:58,301 | ERROR   | paklex.statutes | Act failed: Supreme Court and High Court (Extension of Jurisdiction to Federally Administered Tribal Areas) Act 2018 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:45:29,299 | ERROR   | paklex.statutes | Act failed: Trade Marks Act 1940 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9q-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:46:15,486 | ERROR   | paklex.statutes | Act failed: Trade Organizations Ordinance 1961 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZdo-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:47:16,974 | ERROR   | paklex.statutes | Act failed: Transfer of Railways Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:47:28,400 | ERROR   | paklex.statutes | Act failed: University Grants Commission Act 1974 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZhj-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:47:36,376 | ERROR   | paklex.statutes | Act failed: Wealth-Tax Act 1963 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaZZp-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:47:51,488 | ERROR   | paklex.statutes | Act failed: West Pakistan Juvenile Smoking Act 2018 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5plZw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:48:01,236 | ERROR   | paklex.statutes | Act failed: provincial small cause courts(Act IX-1887w.e.f 15-07-04 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ5m-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:48:47,396 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 02:49:04,552 | ERROR   | paklex.statutes | Act failed: Trade Marks Act 1940 (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ9q-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:49:54,429 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2023LHC3741.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:54:44,810 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 02:55:25,327 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2023LHC1435.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:55:51,832 | ERROR   | paklex.statutes | Act failed: Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tpbw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:55:57,451 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2023LHC1621.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:58:00,914 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+2026-10-25 02:58:00,914 | ERROR   | paklex.statutes | Act failed: Marriage Functions (Ostentatious Displays) Ordinance 1999 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:58:43,917 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+2026-10-25 02:58:43,919 | ERROR   | paklex.statutes | Act failed: Motor Vehicles Ordinance 1942 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 02:59:07,572 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2023LHC1628.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 02:59:25,597 | ERROR   | paklex.statutes | Act failed: Pakistan Nursing and Midwifery Council Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 02:59:48,487 | ERROR   | paklex.statutes | Act failed: Recusant Witnesses Act 1853 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 03:00:02,527 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+2026-10-25 03:00:02,527 | ERROR   | paklex.statutes | Act failed: Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 03:00:23,630 | ERROR   | paklex.statutes | Act failed: Supreme Court and High Court (Extension of Jurisdiction to Federally Administered Tribal Areas) Act 2018 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 03:03:29,778 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2024LHC6139.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:03:17,387 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2025LHC8468.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:09:01,149 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2025LHC7284.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:12:48,365 | ERROR   | paklex.pdf | PDF download failed: https://sys.lhc.gov.pk/appjudgments/2025LHC681.pdf
+2026-10-25 04:53:03,414 | ERROR   | paklex.judgments | skipped judgment https://sys.lhc.gov.pk/appjudgments/2026LHC957.pdf: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:54:35,629 | ERROR   | paklex.judgments | skipped judgment https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI4NTc3Y2Ztcy1kYzgz&citation=: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:55:30,521 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 92373 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI2Y2Ztcy1kYzgz&citation=
+2026-10-25 04:55:49,652 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 88042 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM4Y2Ztcy1kYzgz&citation=
+2026-10-25 04:55:58,280 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 88449 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzMyY2Ztcy1kYzgz&citation=
+2026-10-25 04:56:11,360 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 92393 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM2Y2Ztcy1kYzgz&citation=
+2026-10-25 04:57:25,995 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 87142 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI4Y2Ztcy1kYzgz&citation=
+2026-10-25 04:58:09,773 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 46710 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzQwY2Ztcy1kYzgz&citation=
+2026-10-25 04:59:52,667 | ERROR   | paklex.judgments | skipped judgment https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTM5Y2Ztcy1kYzgz&citation=: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 04:59:57,063 | ERROR   | paklex.judgments | skipped judgment https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQxY2Ztcy1kYzgz&citation=: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 05:00:00,958 | ERROR   | paklex.judgments | skipped judgment https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQzY2Ztcy1kYzgz&citation=: scanned PDF and OCR is unavailable (install paddlepaddle/paddleocr)
+2026-10-25 11:49:37,184 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2MDAxY2Ztcy1kYzgz&citation= (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)))
+2026-10-25 12:08:10,619 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 92373 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI2Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:15,124 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 92393 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM2Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:17,844 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 88449 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzMyY2Ztcy1kYzgz&citation=
+2026-10-25 12:08:22,324 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 88042 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM4Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:25,591 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 87142 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI4Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:28,202 | ERROR   | paklex.pdf | Response is not a PDF (application/pdf, 46710 bytes): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzQwY2Ztcy1kYzgz&citation=
+2026-10-25 12:10:20,928 | WARNING | paklex.statutes | Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+2026-10-25 12:11:28,076 | ERROR   | paklex.statutes | Act failed: Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tpbw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 12:12:25,718 | WARNING | paklex.http | Connection error (attempt 1), retrying in 10s: https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NpaJ5p-sg-jjjjjjjjjjjjj (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-10-25 12:12:51,703 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+2026-10-25 12:12:51,704 | ERROR   | paklex.statutes | Act failed: Marriage Functions (Ostentatious Displays) Ordinance 1999 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 12:13:21,964 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+2026-10-25 12:13:21,966 | ERROR   | paklex.statutes | Act failed: Motor Vehicles Ordinance 1942 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 12:14:06,107 | ERROR   | paklex.statutes | Act failed: Pakistan Nursing and Midwifery Council Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 12:14:23,847 | ERROR   | paklex.statutes | Act failed: Recusant Witnesses Act 1853 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 12:14:37,080 | ERROR   | paklex.pdf | PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+2026-10-25 12:14:37,080 | ERROR   | paklex.statutes | Act failed: Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+2026-10-25 12:14:58,491 | ERROR   | paklex.statutes | Act failed: Supreme Court and High Court (Extension of Jurisdiction to Federally Administered Tribal Areas) Act 2018 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+2026-10-25 12:18:29,350 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/49659/1/Crl_App-77-2015__________________________637432340726479201.pdf
+2026-10-25 12:56:12,910 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/49659/1/Crl_App-77-2015__________________________637432340726479201.pdf
+2026-10-25 12:56:15,819 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CO-07-2015_______________636975019095110469.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:56:33,989 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/FAO-80-2015______________636975023706166568.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:56:43,841 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/ICA-249-2015_______________636975027066100470.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:56:49,030 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2372-2015_____________636970555813859130.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:02,688 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Rev-87-2015_____________________637030506275430930.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:12,683 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-1776-2015_______________636970656900008679.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:16,482 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Writ%20Petition-1525-2015-wp.1525-15635927755788303784.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:20,691 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Writ%20Petition-1598-2015-wp.1598-15635927762095082861.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:26,573 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/SECP_APP-01-2015____________636969982376975942.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:29,952 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Criminal%20Miscelleneous-564-2015-CRl.MISC564-B-2015635930428378183992.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:33,582 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/ICA-267-2015____________________637031970092314534.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:37,663 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-446-2015_______636966307368701734.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:57:58,495 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2059-2015________________636970631649804329.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:04,508 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-143-2015_________636966301569235547.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:13,549 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-1458-2015_________________636970660029218175.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:30,072 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-972-2015_______________________637030592454974296.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:32,970 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-1233-2015_____________636970704947937070.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:43,175 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-1274-2015_______________636970841710101280.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:47,463 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CS-01-2015_______________636970514909339285.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:51,468 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-1030-2015__________________636975030761434960.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:54,616 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/ICA-156-2015_________________636970500148905360.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:58:58,733 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-879-2015__________________636970838238627183.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:02,756 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/ICA-16-2015________________636970511255968868.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:06,458 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-36-2015__________636966291959306668.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:08,735 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-16-2015_____________________637031931633086438.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:16,334 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-18-2015__________636966278698659377.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:19,290 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CR-25-2015___________636966310856399859.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 12:59:27,091 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-03-2015______________636966275756650210.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:00:19,706 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/47738/1/CR_63_%26_154_of_2015_637869132876006505.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:00:19,737 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/47738/1/CR_63_%26_154_of_2015_637869132876006505.pdf
+2026-10-25 13:02:06,002 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/R.F.A.%20187-2015%20Against%20Judgement%20%26%20Decree%20-RFANo.187-15636338131518068121.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:02:06,004 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/R.F.A.%20187-2015%20Against%20Judgement%20%26%20Decree%20-RFANo.187-15636338131518068121.pdf
+2026-10-25 13:04:38,664 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/69962/1/Short_Order_Jail_Appeal_No.179-2016%2C_Sikandar_Ali_Vs._The_State%2C_30.11.2020_637587530979443057.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:06:55,454 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/crl.app-68-2016-Uploaded_By_Engr.Umer_Rasheed_Dar________636950053032787712.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:06:57,972 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/FAO-138-2016______________________________-_637031773573140821.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:07:39,193 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/FAO-131-2016_________________________637028858713038811.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:09:10,439 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2277-2016_____________636970628990623658.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:09:40,074 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2535-2016-Uploaded_By_Engr._Umer_Rasheed_Dar__________636950035588681073.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:09:57,322 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2523-2016______________636975822880697379.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:10:25,590 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/67140.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:10:29,675 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.App-151-2016___________________636975735030235078.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:10:56,903 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/67607/1/WP-2806-2016________________________________637432314720921525.pdf
+2026-10-25 13:11:29,914 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2605-2016________________636975827917478226.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:12:10,478 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-4776-2016___________________636970553704579426.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:12:17,225 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-410-2016___________636966314407278096.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:12:20,054 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Rev-118-2016________________637031990235069913.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:13:13,994 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-3855-2016______________636970540646420490.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:13:17,911 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Civil_Revision-359-2016___________636966304723873088.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:13:24,346 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/CR%20102-2016%20Against%20Judgement%20%26%20Decree%20-C.R.No.102of2016SyedaMehwishVs.ADJfinal636530911278174965.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:13:24,346 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/CR%20102-2016%20Against%20Judgement%20%26%20Decree%20-C.R.No.102of2016SyedaMehwishVs.ADJfinal636530911278174965.pdf
+2026-10-25 13:13:27,614 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/RSA-03-2016_________________________637028782543721026.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:14:13,317 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-465-2016_____________636975737666171708.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:14:20,150 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-2845-2016______________636970544155958654.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:15:08,769 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/CR%2029-2016%20Against%20Judgement%20%26%20Decree%20-Sher-Afzal-Khan-another-versus-Mst.-Pervez-Jan-etc.636106009584008919.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:15:08,769 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/CR%2029-2016%20Against%20Judgement%20%26%20Decree%20-Sher-Afzal-Khan-another-versus-Mst.-Pervez-Jan-etc.636106009584008919.pdf
+2026-10-25 13:15:32,890 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-196-2016_________________636970847628751676.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:15:43,460 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/63322.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:16:10,289 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/W.P.%20460-2016%20Trade%20%26%20Comm.%20Other-W.P.No.460of2016final636017646290774380.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:16:10,289 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P.%20460-2016%20Trade%20%26%20Comm.%20Other-W.P.No.460of2016final636017646290774380.pdf
+2026-10-25 13:16:13,453 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-97-2016______________636970843674456731.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:16:33,365 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/R.S.A-2-2016____636017644272130834.pdf
+2026-10-25 13:17:18,550 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-562-2016____636949877771471882.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:18:14,857 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CR-380-2016_______________636975688256360924.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:19:55,090 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/63848/1/C.R.134-2016________________________637476278733719084.pdf
+2026-10-25 13:21:25,780 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/C.R._No.364_of_2016_CDA_Vs_S%26S_Enterprises__636579989326699860.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:21:25,781 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/C.R._No.364_of_2016_CDA_Vs_S%26S_Enterprises__636579989326699860.pdf
+2026-10-25 13:22:29,491 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P.%204665-2016%20Service%20Reinstatement-wp-4665-2016636332957359948193.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:26:53,192 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/77991/1/JAIL_APPEAL-101-2017_______________________637432354042506589.pdf
+2026-10-25 13:27:14,498 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/78538/1/W.P-2750-2017_____________________________637476260260483210.pdf
+2026-10-25 13:27:40,110 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/STR-07-2017__________________________637031784505952023.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:27:55,804 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.App-141-2017___________________________637027858459859041.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:28:44,928 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-4341-2017-Uploaded_By_Engr.Umer_Rasheed_Dar________636950052059034002.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:28:51,749 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-3017-2017___________________________637023235105301294.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:29:07,807 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/crl.app-115-2017-Uploaded_By_Engr.Umer_Rasheed_Dar________636950050560027369.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:29:53,022 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2678-2017_____________________637028771156949027.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:30:15,874 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CR-160-2017__________________636975906507140261.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:30:18,992 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-775-2017____________636966316492065758.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:30:30,990 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/72574/1/W.P-324-2017__________________________637424291115473927.pdf
+2026-10-25 13:30:37,254 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CR-138-2017_________________636975900602529890.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:30:45,761 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-3526-2017____________________637031950611000317.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:30:49,255 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-470-2017-Uploaded_By_Engr.Umer_Rasheed_Dar________636950040291465333.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:31:06,305 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-1026-2017___________________636975916725002208.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:31:12,365 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-3954-2017_________________636966727572755783.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:31:52,457 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-709-2017-Uploaded_By_Engr.Umer_Rasheed_Dar________636950042606977400.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:32:01,278 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/Writ%20Petition-239-2017-w.p.239-17Autosaved636466117780560136.pdf
+2026-10-25 13:32:08,122 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-2267-2017________________636975918433985209.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:32:24,726 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/w.p-161-2017________636959519721610963.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:32:28,557 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-2604-2017_____________636967073635027609.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:00,195 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-1853-2017______________636970633774840061.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:14,239 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/FAO-72-2017__________________636970497431068586.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:24,938 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P-913-2017____________636970803236221705.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:42,581 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-101-2017_____________636975914265657888.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:45,673 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-1005-2017_______________636975915626292278.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:48,375 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-18-2017___________________636975912148578170.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:33:59,397 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/75650/1/w.p._no._173517_638864593278909392.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:35:45,795 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/78954/1/C.R-297-2017______________________637447800598373876.pdf
+2026-10-25 13:35:49,588 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/78177/1/F.A.O-109-2017_____________________________637424295401113455.pdf
+2026-10-25 13:37:19,862 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/ICA-460-2017___________________637412970574098673.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:37:43,990 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/W.P_No.3630_of_2017_M.s_Waheed_Afridi_%26_Co_(Pvt)_Ltd_Vs._OGDCL_and_others_636580067918701900.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:37:43,990 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P_No.3630_of_2017_M.s_Waheed_Afridi_%26_Co_(Pvt)_Ltd_Vs._OGDCL_and_others_636580067918701900.pdf
+2026-10-25 13:38:32,128 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P.%203914-2017%20Misc.%20Other-WP3914of2017636473953113485374.pdf
+2026-10-25 13:38:56,486 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/W.P._No.2571_of_2017_Muhammad_Shahzad_Sharif_Vs._Secretary%2C_Ministry_of_NFS%26R_636580098319845805.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:38:56,489 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P._No.2571_of_2017_Muhammad_Shahzad_Sharif_Vs._Secretary%2C_Ministry_of_NFS%26R_636580098319845805.pdf
+2026-10-25 13:39:55,353 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P.%201283-2017%20Misc.%20Other-WritPetitionNo.1283of2017636434962501398455.pdf
+2026-10-25 13:40:20,851 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/W.P.%201718-2017%20Misc.%20Civil-wp-1718-2017636332950854424767.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:42:41,633 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/90203/1/W.P_No._2237_OF_2018_637812286234163083.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:43:53,651 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/87641/1/R.F.A-31-2018___________________________637617981663864428.pdf
+2026-10-25 13:46:04,577 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Rev-46-2018___________________637031887758633377.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:46:17,485 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-3750-2018______________637031804530459194.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:46:55,017 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-674-2018___________________637031918009426510.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:48:27,949 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/Election_appeals_No.05%2C11_%26_38_of_2018._Imran_Khan._636658113292726342.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:48:27,952 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/Election_appeals_No.05%2C11_%26_38_of_2018._Imran_Khan._636658113292726342.pdf
+2026-10-25 13:48:35,767 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/CR-92-2018-Uploaded_By_Engr.Umer_Rasheed_Dar________636950046130555589.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:48:57,976 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-875-2018________________636975938946305237.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:49:06,998 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-109-2018___________636970516643594331.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:49:10,702 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP-499-2018_______________636975936373860719.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:51:34,576 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/91230/1/R.S.A-08-2018_________________________637466609104271014.pdf
+2026-10-25 13:54:08,161 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP_1697-18_636634625895006324.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:26,002 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/W.P.No.1672-2018_%26_W.P._No.1729-2018_(Delimitation)_636634552247432969.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:54:26,004 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P.No.1672-2018_%26_W.P._No.1729-2018_(Delimitation)_636634552247432969.pdf
+2026-10-25 13:54:32,336 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/W.P._No.1826-2018_%26_1896-2018_(Delimitation)_636634539308302243.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:54:32,337 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/W.P._No.1826-2018_%26_1896-2018_(Delimitation)_636634539308302243.pdf
+2026-10-25 13:54:34,965 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP_1740-18_636634628060602128.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:38,986 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Writ_Petition_No.1895_of_2018_636634536141496680.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:41,281 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP_1792-18_636634628924843646.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:43,811 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Writ_Petition_No.1823_of_2018_636634540123871675.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:55,060 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/WP_1745-18_636634628436250788.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:54:58,228 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/Writ_Petition_No.1894_of_2018_636634540594680502.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:56:41,057 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/105184/1/F.A.O._No.116_of_2019_NHA_Vs._Messrs_Abdullah_Khan_%26_Co._FINAL_PRINT_APPROVED_FOR_REPORTING_638118996379128004.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:56:41,058 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/105184/1/F.A.O._No.116_of_2019_NHA_Vs._Messrs_Abdullah_Khan_%26_Co._FINAL_PRINT_APPROVED_FOR_REPORTING_638118996379128004.pdf
+2026-10-25 13:58:25,173 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/99622/1/W.P._No.637-2019_%26_W.P._No.1878-2019_(NAB_matter_under_sections_9(a)(iv)_%26_12_of_the_Ordinance)_637584104110054217.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 13:58:25,174 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/99622/1/W.P._No.637-2019_%26_W.P._No.1878-2019_(NAB_matter_under_sections_9(a)(iv)_%26_12_of_the_Ordinance)_637584104110054217.pdf
+2026-10-25 13:59:07,597 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/103541/1/MR-8-2019_______________________637479859021976782.pdf
+2026-10-25 13:59:10,775 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/100896/1/ICA-115-2019______________________637474607447781366.pdf
+2026-10-25 13:59:18,175 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/107408/1/WP-3105-2019____________________________637451275916005949.pdf
+2026-10-25 13:59:21,762 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/105308/1/short_judgment_Criminal_Revision_No._73-_2019__connected_with__Crl._Appeal_No.216-2019_637587539661950307.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 13:59:33,265 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/104492/1/FAO-104-2019_____________________637443958359492070.pdf
+2026-10-25 13:59:40,692 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/109781/1/W.P-3877-2019_____________________637444270192963777.pdf
+2026-10-25 14:04:46,891 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/crl.misc-46-2019-Uploaded_By_Engr.Umer_Rasheed_Dar________636950054224161805.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:08:00,621 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/100179/1/jail_appeal_45_of_2019_637647092995041703.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:09:09,051 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/102933/1/ICA-167-19___________________637451265878012318.pdf
+2026-10-25 14:17:14,135 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/114681/1/RFA_84_%26_149_of_2020_637497689296221395.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:17:14,137 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/114681/1/RFA_84_%26_149_of_2020_637497689296221395.pdf
+2026-10-25 14:17:27,934 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/119561/1/W.P-2382-2020________________________637479772996873687.pdf
+2026-10-25 14:17:34,818 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/123994/1/W.P-3826-20_______________________637479854755837289.pdf
+2026-10-25 14:17:42,094 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/123567/1/F.A.O-124-2020_________________________637463323016030176.pdf
+2026-10-25 14:17:46,192 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124697/1/Criminal-Misc-1348-2020____________________637463339916163859.pdf
+2026-10-25 14:17:49,445 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/113754/2/ICA-30-2020_____________________637463343720542541.pdf
+2026-10-25 14:17:53,075 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/116320/1/W.P-1133-2020_______________________637460544699666321.pdf
+2026-10-25 14:17:57,606 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/121819/1/WP-3190-2020______________637479840342503973.pdf
+2026-10-25 14:18:17,030 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124626/1/Criminal-Misc-1344-2020______________________637460556908715765.pdf
+2026-10-25 14:18:20,892 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124169/1/Criminal-Misc-1311-2020_____________________637460553138033142.pdf
+2026-10-25 14:18:23,220 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/120808/1/Crl_Msc-1051-2020_________________637479769877648208.pdf
+2026-10-25 14:18:36,980 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124157/1/W.P-3881-2020______________________637443952757522231.pdf
+2026-10-25 14:18:43,034 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/120643/1/C.R-139-2020______________637479843967638340.pdf
+2026-10-25 14:19:37,591 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/119769/1/WP-2470-2020________________________637432936261113202.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:20:50,111 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/118563/1/WP-1969-2020___________________________637432326536850278.pdf
+2026-10-25 14:21:23,705 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/117670/1/WP-1590-2020____________________________637432358945907202.pdf
+2026-10-25 14:21:44,618 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/116366/1/W.P-1152-2020____________________637463317332316193.pdf
+2026-10-25 14:26:06,968 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/118211/1/Crl._Orgl._132_of_20_Faisal_Wada_case_03.03.2021_637505413741975331.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:26:36,572 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/112948/1/W.P._No._309-2020_____________637465811615114299.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:26:42,681 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124715/1/Criminal_Misc_1354-2020___________________637449372014249922.pdf
+2026-10-25 14:26:45,580 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124282/1/W.P-3915-2020_________________________________637439950991172429.pdf
+2026-10-25 14:26:49,322 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/123602/1/W.P-3686_and_3896-2020_____________________637443963261176679.pdf
+2026-10-25 14:26:56,840 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/123996/1/WP-3828-2020_______________________637436629322266226.pdf
+2026-10-25 14:28:32,676 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/114490/1/114490_637465634279774826.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:28:39,815 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/114481/1/114481_637465617786957857.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:28:48,906 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/114484/1/114484_637465628140696043.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:28:52,353 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/112327/1/Civil-Revision-06-2020____________________637476282109468114.pdf
+2026-10-25 14:31:42,532 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/133434/1/Crl._Appeal_111_of_2021_%26_Crl._Revision_61_of_2021%2C_allowed_%26_dismissed%2C_E.O_18%2C_22_637983192088845010.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:31:42,534 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/133434/1/Crl._Appeal_111_of_2021_%26_Crl._Revision_61_of_2021%2C_allowed_%26_dismissed%2C_E.O_18%2C_22_637983192088845010.pdf
+2026-10-25 14:31:49,044 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/138978/1/Crl._Appeal_No._215_of_2021_%26_209_of_2021%2C_dismissed%2C_9-C_CNSA_637983212376102686.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:31:49,044 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/138978/1/Crl._Appeal_No._215_of_2021_%26_209_of_2021%2C_dismissed%2C_9-C_CNSA_637983212376102686.pdf
+2026-10-25 14:32:53,618 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/131419/1/W.P._No.2168-2021_637847539638237644.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:35:29,876 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/135947/1/Crl._Rev._No.68-2021_%26_Crl._Rev._No.69-2021_637708457505926651.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:35:29,878 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/135947/1/Crl._Rev._No.68-2021_%26_Crl._Rev._No.69-2021_637708457505926651.pdf
+2026-10-25 14:39:44,900 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/128938/2/Crl._Misc._313_of_2021_BAA%2C_Us_3_%26_4_Prohibition_(Enforcement_of_HADD)%2C_Allowed_637550285493732330.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:39:44,900 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/128938/2/Crl._Misc._313_of_2021_BAA%2C_Us_3_%26_4_Prohibition_(Enforcement_of_HADD)%2C_Allowed_637550285493732330.pdf
+2026-10-25 14:40:47,322 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124872/1/Criminal-Misc-05-2021________________________637460550224104024.pdf
+2026-10-25 14:41:53,984 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/130074/1/Amir_Mahmood_%26_17_others_v_President_National_Bank_of_Pakistan_etc_WP_No_1698_of_2021_638206122583454230.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:41:53,986 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/130074/1/Amir_Mahmood_%26_17_others_v_President_National_Bank_of_Pakistan_etc_WP_No_1698_of_2021_638206122583454230.pdf
+2026-10-25 14:43:18,633 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/138047/2/W.P.No.4301_of_2021_Abdul_Qadeer_Awan_Vs._Director%2C_Excise_%26_Taxation%2C_ICT_(FINAL_PRINT)_637928097033876131.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:43:18,635 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/138047/2/W.P.No.4301_of_2021_Abdul_Qadeer_Awan_Vs._Director%2C_Excise_%26_Taxation%2C_ICT_(FINAL_PRINT)_637928097033876131.pdf
+2026-10-25 14:44:53,595 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/124917/1/W.P._No.24-2021_%26_W.P._No.103-2021_637772413699208223.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:44:53,597 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124917/1/W.P._No.24-2021_%26_W.P._No.103-2021_637772413699208223.pdf
+2026-10-25 14:44:56,425 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/125198/1/W.P._No.103-2021_637772414609910115.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 14:46:58,351 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/130823/2/W.P.No.1947_of_2021_Bukhari_Gas_%26_Oil_(Pvt.)_Ltd._Vs._Government_Holdings_(Pvt.)_Ltd._and_other_637612780177428903.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:46:58,352 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/130823/2/W.P.No.1947_of_2021_Bukhari_Gas_%26_Oil_(Pvt.)_Ltd._Vs._Government_Holdings_(Pvt.)_Ltd._and_other_637612780177428903.pdf
+2026-10-25 14:47:34,515 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/129872/2/Crl._Misc._424_of_2021%2C_Us_353%2C_186%2C_324%2C_%26_7ATA%2C_allowed_637571947637339620.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:47:34,516 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/129872/2/Crl._Misc._424_of_2021%2C_Us_353%2C_186%2C_324%2C_%26_7ATA%2C_allowed_637571947637339620.pdf
+2026-10-25 14:49:13,084 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/126780/2/W.P-591-2021____________________637487626048699091.pdf
+2026-10-25 14:49:19,815 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/124830/2/W.P-6-2021_______04-01-2021________________637453759782255879.pdf
+2026-10-25 14:57:06,063 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/141348/1/WP_656_of_22_Zakia_V._CDA_reserved_on_28.3.22_(final_%26_print)_637869186519566984.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 14:57:06,064 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/141348/1/WP_656_of_22_Zakia_V._CDA_reserved_on_28.3.22_(final_%26_print)_637869186519566984.pdf
+2026-10-25 15:00:43,759 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/140626/1/Jail_Appeal_No._34_%26_33_of_2022_638091989251877572.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 15:00:43,762 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/140626/1/Jail_Appeal_No._34_%26_33_of_2022_638091989251877572.pdf
+2026-10-25 15:04:20,958 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/143868/1/527_connected_637909863247273332.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 15:11:31,034 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/156157/1/156157_638821276532668597.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 15:15:23,497 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/158954/1/W.P_1066_AND_1850_of_2023_638562156007341696.pdf
+2026-10-25 15:20:03,116 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/159645/1/B__WP_1226-2023_Election-print_out_638181834573569292.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 15:25:58,744 | ERROR   | paklex.http | Unexpected error requesting https://mis.ihc.gov.pk/attachments/judgements/174402/2/Crl._MIsc.321-B_of_2024__BAA__dismissed__AFR__us_21_%26_24_PECA_(_objectionable_pictures__common_offence_in_society)_638447276591785580.pdf
+Traceback (most recent call last):
+  File "E:\FYP Work\pak lex dataset\PakLex\scripts\utils\http_client.py", line 178, in request
+    resp = self.session.request(method, url, timeout=current_timeout, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in send
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 724, in <listcomp>
+    history = [resp for resp in gen]
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\FYP Work\pak lex dataset\PakLex\.venv\Lib\site-packages\requests\sessions.py", line 191, in resolve_redirects
+    raise TooManyRedirects(
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.
+2026-10-25 15:25:58,745 | ERROR   | paklex.pdf | PDF download failed: https://mis.ihc.gov.pk/attachments/judgements/174402/2/Crl._MIsc.321-B_of_2024__BAA__dismissed__AFR__us_21_%26_24_PECA_(_objectionable_pictures__common_offence_in_society)_638447276591785580.pdf
+2026-10-25 15:26:39,916 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/175774/2/03.11.2025_34_638981025143443096.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 15:30:27,745 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/177759/1/W.P._1238-2024_638905202297427086.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)
+2026-10-25 15:37:03,510 | ERROR   | paklex.judgments | skipped judgment https://mis.ihc.gov.pk/attachments/judgements/206087/1/W.P_No._5371-2025__Tanvir_Sarfraz_Khan_Vs_FOP__etc_639016680563974039.pdf: scanned PDF and OCR is unavailable (--no-ocr run; rerun without it)

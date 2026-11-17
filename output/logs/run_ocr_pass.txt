@@ -1,0 +1,1174 @@
+﻿python.exe : INFO: LHC 2015: 205 judgments listed
+At line:1 char:384
++ ... NG='utf-8'; & .\.venv\Scripts\python.exe -W ignore scripts\01_scrape_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: LHC 2015: 205 judgments listed:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: LHC 2016: 114 judgments listed
+INFO: LHC 2017: 174 judgments listed
+INFO: LHC 2018: 185 judgments listed
+INFO: LHC 2019: 325 judgments listed
+INFO: LHC 2020: 203 judgments listed
+INFO: LHC 2021: 551 judgments listed
+INFO: LHC 2022: 504 judgments listed
+INFO: LHC 2023: 427 judgments listed
+INFO: LHC 2024: 438 judgments listed
+INFO: LHC 2025: 704 judgments listed
+INFO: LHC 2026: 553 judgments listed
+============================================================
+  PakLex Dataset Builder - Court Judgments
+  Supreme Court | Lahore HC | Sindh HC | Islamabad HC
+============================================================
+Resuming from previous session: 7113 URLs already completed
+
+LHC:   0%|          | 0/103 [00:00<?, ?it/s]INFO: OCR page 1: 210 words
+[2026-10-25 15:55:31,846] [    INFO] ocr_processor.py:72 - OCR page 1: 210 words
+INFO: OCR page 2: 297 words
+[2026-10-25 15:55:40,294] [    INFO] ocr_processor.py:72 - OCR page 2: 297 words
+INFO: OCR page 3: 335 words
+[2026-10-25 15:55:49,641] [    INFO] ocr_processor.py:72 - OCR page 3: 335 words
+INFO: OCR page 4: 334 words
+[2026-10-25 15:55:57,626] [    INFO] ocr_processor.py:72 - OCR page 4: 334 words
+INFO: OCR page 5: 288 words
+[2026-10-25 15:56:07,884] [    INFO] ocr_processor.py:72 - OCR page 5: 288 words
+INFO: OCR page 6: 313 words
+[2026-10-25 15:56:14,522] [    INFO] ocr_processor.py:72 - OCR page 6: 313 words
+INFO: OCR page 7: 280 words
+[2026-10-25 15:56:22,970] [    INFO] ocr_processor.py:72 - OCR page 7: 280 words
+INFO: OCR page 8: 332 words
+[2026-10-25 15:56:29,874] [    INFO] ocr_processor.py:72 - OCR page 8: 332 words
+INFO: OCR page 9: 340 words
+[2026-10-25 15:56:37,418] [    INFO] ocr_processor.py:72 - OCR page 9: 340 words
+INFO: OCR page 10: 409 words
+[2026-10-25 15:56:46,737] [    INFO] ocr_processor.py:72 - OCR page 10: 409 words
+INFO: OCR page 11: 336 words
+[2026-10-25 15:56:54,415] [    INFO] ocr_processor.py:72 - OCR page 11: 336 words
+INFO: OCR page 12: 341 words
+[2026-10-25 15:57:00,930] [    INFO] ocr_processor.py:72 - OCR page 12: 341 words
+INFO: OCR page 13: 337 words
+[2026-10-25 15:57:08,667] [    INFO] ocr_processor.py:72 - OCR page 13: 337 words
+INFO: OCR page 14: 371 words
+[2026-10-25 15:57:16,645] [    INFO] ocr_processor.py:72 - OCR page 14: 371 words
+INFO: OCR page 15: 125 words
+[2026-10-25 15:57:20,894] [    INFO] ocr_processor.py:72 - OCR page 15: 125 words
+INFO: OCR used (15 pages, 4708 words): https://sys.lhc.gov.pk/appjudgments/2015LHC1065.pdf
+[2026-10-25 15:57:20,897] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (15 pages, 4708 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC1065.pdf
+
+LHC:   1%|          | 1/103 [02:17<3:53:21, 137.27s/it]INFO: OCR page 1: 204 words
+[2026-10-25 15:57:33,035] [    INFO] ocr_processor.py:72 - OCR page 1: 204 words
+INFO: OCR page 2: 321 words
+[2026-10-25 15:57:41,227] [    INFO] ocr_processor.py:72 - OCR page 2: 321 words
+INFO: OCR page 3: 308 words
+[2026-10-25 15:57:47,734] [    INFO] ocr_processor.py:72 - OCR page 3: 308 words
+INFO: OCR page 4: 300 words
+[2026-10-25 15:57:54,945] [    INFO] ocr_processor.py:72 - OCR page 4: 300 words
+INFO: OCR page 5: 378 words
+[2026-10-25 15:58:02,971] [    INFO] ocr_processor.py:72 - OCR page 5: 378 words
+INFO: OCR page 6: 326 words
+[2026-10-25 15:58:10,808] [    INFO] ocr_processor.py:72 - OCR page 6: 326 words
+INFO: OCR page 7: 313 words
+[2026-10-25 15:58:19,354] [    INFO] ocr_processor.py:72 - OCR page 7: 313 words
+INFO: OCR page 8: 306 words
+[2026-10-25 15:58:26,772] [    INFO] ocr_processor.py:72 - OCR page 8: 306 words
+INFO: OCR page 9: 346 words
+[2026-10-25 15:58:34,247] [    INFO] ocr_processor.py:72 - OCR page 9: 346 words
+INFO: OCR page 10: 367 words
+[2026-10-25 15:58:42,251] [    INFO] ocr_processor.py:72 - OCR page 10: 367 words
+INFO: OCR page 11: 312 words
+[2026-10-25 15:58:49,555] [    INFO] ocr_processor.py:72 - OCR page 11: 312 words
+INFO: OCR page 12: 294 words
+[2026-10-25 15:58:57,222] [    INFO] ocr_processor.py:72 - OCR page 12: 294 words
+INFO: OCR page 13: 304 words
+[2026-10-25 15:59:05,288] [    INFO] ocr_processor.py:72 - OCR page 13: 304 words
+INFO: OCR page 14: 283 words
+[2026-10-25 15:59:13,928] [    INFO] ocr_processor.py:72 - OCR page 14: 283 words
+INFO: OCR page 15: 294 words
+[2026-10-25 15:59:22,839] [    INFO] ocr_processor.py:72 - OCR page 15: 294 words
+INFO: OCR page 16: 235 words
+[2026-10-25 15:59:29,506] [    INFO] ocr_processor.py:72 - OCR page 16: 235 words
+INFO: OCR used (16 pages, 4955 words): https://sys.lhc.gov.pk/appjudgments/2015LHC881.pdf
+[2026-10-25 15:59:29,508] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (16 pages, 4955 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC881.pdf
+
+LHC:   2%|▏         | 2/103 [04:26<3:42:38, 132.26s/it]INFO: OCR page 1: 203 words
+[2026-10-25 15:59:43,426] [    INFO] ocr_processor.py:72 - OCR page 1: 203 words
+INFO: OCR page 2: 306 words
+[2026-10-25 15:59:52,301] [    INFO] ocr_processor.py:72 - OCR page 2: 306 words
+INFO: OCR page 3: 305 words
+[2026-10-25 15:59:59,560] [    INFO] ocr_processor.py:72 - OCR page 3: 305 words
+INFO: OCR page 4: 284 words
+[2026-10-25 16:00:08,729] [    INFO] ocr_processor.py:72 - OCR page 4: 284 words
+INFO: OCR page 5: 301 words
+[2026-10-25 16:00:17,348] [    INFO] ocr_processor.py:72 - OCR page 5: 301 words
+INFO: OCR page 6: 303 words
+[2026-10-25 16:00:25,130] [    INFO] ocr_processor.py:72 - OCR page 6: 303 words
+INFO: OCR page 7: 314 words
+[2026-10-25 16:00:31,530] [    INFO] ocr_processor.py:72 - OCR page 7: 314 words
+INFO: OCR page 8: 325 words
+[2026-10-25 16:00:39,969] [    INFO] ocr_processor.py:72 - OCR page 8: 325 words
+INFO: OCR page 9: 309 words
+[2026-10-25 16:00:47,403] [    INFO] ocr_processor.py:72 - OCR page 9: 309 words
+INFO: OCR page 10: 347 words
+[2026-10-25 16:00:56,297] [    INFO] ocr_processor.py:72 - OCR page 10: 347 words
+INFO: OCR page 11: 464 words
+[2026-10-25 16:01:07,098] [    INFO] ocr_processor.py:72 - OCR page 11: 464 words
+INFO: OCR page 12: 466 words
+[2026-10-25 16:01:16,365] [    INFO] ocr_processor.py:72 - OCR page 12: 466 words
+INFO: OCR page 13: 323 words
+[2026-10-25 16:01:24,756] [    INFO] ocr_processor.py:72 - OCR page 13: 323 words
+INFO: OCR page 14: 313 words
+[2026-10-25 16:01:32,216] [    INFO] ocr_processor.py:72 - OCR page 14: 313 words
+INFO: OCR page 15: 346 words
+[2026-10-25 16:01:40,118] [    INFO] ocr_processor.py:72 - OCR page 15: 346 words
+INFO: OCR page 16: 397 words
+[2026-10-25 16:01:48,708] [    INFO] ocr_processor.py:72 - OCR page 16: 397 words
+INFO: OCR page 17: 114 words
+[2026-10-25 16:01:53,358] [    INFO] ocr_processor.py:72 - OCR page 17: 114 words
+INFO: OCR used (17 pages, 5488 words): https://sys.lhc.gov.pk/appjudgments/2015LHC505.pdf
+[2026-10-25 16:01:53,360] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (17 pages, 5488 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC505.pdf
+
+LHC:   3%|▎         | 3/103 [06:49<3:49:19, 137.60s/it]INFO: OCR page 1: 206 words
+[2026-10-25 16:02:07,322] [    INFO] ocr_processor.py:72 - OCR page 1: 206 words
+INFO: OCR page 2: 298 words
+[2026-10-25 16:02:14,323] [    INFO] ocr_processor.py:72 - OCR page 2: 298 words
+INFO: OCR page 3: 304 words
+[2026-10-25 16:02:20,681] [    INFO] ocr_processor.py:72 - OCR page 3: 304 words
+INFO: OCR page 4: 302 words
+[2026-10-25 16:02:28,078] [    INFO] ocr_processor.py:72 - OCR page 4: 302 words
+INFO: OCR page 5: 444 words
+[2026-10-25 16:02:39,237] [    INFO] ocr_processor.py:72 - OCR page 5: 444 words
+INFO: OCR page 6: 307 words
+[2026-10-25 16:02:47,286] [    INFO] ocr_processor.py:72 - OCR page 6: 307 words
+INFO: OCR page 7: 296 words
+[2026-10-25 16:02:56,654] [    INFO] ocr_processor.py:72 - OCR page 7: 296 words
+INFO: OCR page 8: 338 words
+[2026-10-25 16:03:03,296] [    INFO] ocr_processor.py:72 - OCR page 8: 338 words
+INFO: OCR page 9: 300 words
+[2026-10-25 16:03:10,080] [    INFO] ocr_processor.py:72 - OCR page 9: 300 words
+INFO: OCR page 10: 332 words
+[2026-10-25 16:03:17,418] [    INFO] ocr_processor.py:72 - OCR page 10: 332 words
+INFO: OCR page 11: 303 words
+[2026-10-25 16:03:24,312] [    INFO] ocr_processor.py:72 - OCR page 11: 303 words
+INFO: OCR page 12: 304 words
+[2026-10-25 16:03:30,897] [    INFO] ocr_processor.py:72 - OCR page 12: 304 words
+INFO: OCR page 13: 279 words
+[2026-10-25 16:03:38,462] [    INFO] ocr_processor.py:72 - OCR page 13: 279 words
+INFO: OCR page 14: 348 words
+[2026-10-25 16:03:45,353] [    INFO] ocr_processor.py:72 - OCR page 14: 348 words
+INFO: OCR page 15: 320 words
+[2026-10-25 16:03:52,642] [    INFO] ocr_processor.py:72 - OCR page 15: 320 words
+INFO: OCR page 16: 340 words
+[2026-10-25 16:04:00,576] [    INFO] ocr_processor.py:72 - OCR page 16: 340 words
+INFO: OCR page 17: 335 words
+[2026-10-25 16:04:08,154] [    INFO] ocr_processor.py:72 - OCR page 17: 335 words
+INFO: OCR page 18: 305 words
+[2026-10-25 16:04:15,787] [    INFO] ocr_processor.py:72 - OCR page 18: 305 words
+INFO: OCR page 19: 346 words
+[2026-10-25 16:04:23,473] [    INFO] ocr_processor.py:72 - OCR page 19: 346 words
+INFO: OCR page 20: 276 words
+[2026-10-25 16:04:29,653] [    INFO] ocr_processor.py:72 - OCR page 20: 276 words
+INFO: OCR used (20 pages, 6363 words): https://sys.lhc.gov.pk/appjudgments/2015LHC523.pdf
+[2026-10-25 16:04:29,656] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (20 pages, 6363 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC523.pdf
+
+LHC:   4%|▍         | 4/103 [09:26<3:59:19, 145.05s/it]INFO: OCR page 1: 200 words
+[2026-10-25 16:04:41,897] [    INFO] ocr_processor.py:72 - OCR page 1: 200 words
+INFO: OCR page 2: 302 words
+[2026-10-25 16:04:48,232] [    INFO] ocr_processor.py:72 - OCR page 2: 302 words
+INFO: OCR page 3: 271 words
+[2026-10-25 16:04:54,481] [    INFO] ocr_processor.py:72 - OCR page 3: 271 words
+INFO: OCR page 4: 299 words
+[2026-10-25 16:05:02,421] [    INFO] ocr_processor.py:72 - OCR page 4: 299 words
+INFO: OCR page 5: 305 words
+[2026-10-25 16:05:10,197] [    INFO] ocr_processor.py:72 - OCR page 5: 305 words
+INFO: OCR page 6: 280 words
+[2026-10-25 16:05:17,064] [    INFO] ocr_processor.py:72 - OCR page 6: 280 words
+INFO: OCR page 7: 322 words
+[2026-10-25 16:05:23,588] [    INFO] ocr_processor.py:72 - OCR page 7: 322 words
+INFO: OCR page 8: 345 words
+[2026-10-25 16:05:31,092] [    INFO] ocr_processor.py:72 - OCR page 8: 345 words
+INFO: OCR page 9: 402 words
+[2026-10-25 16:05:39,737] [    INFO] ocr_processor.py:72 - OCR page 9: 402 words
+INFO: OCR page 10: 271 words
+[2026-10-25 16:05:46,291] [    INFO] ocr_processor.py:72 - OCR page 10: 271 words
+INFO: OCR page 11: 319 words
+[2026-10-25 16:05:53,376] [    INFO] ocr_processor.py:72 - OCR page 11: 319 words
+INFO: OCR page 12: 324 words
+[2026-10-25 16:06:00,017] [    INFO] ocr_processor.py:72 - OCR page 12: 324 words
+INFO: OCR page 13: 394 words
+[2026-10-25 16:06:08,612] [    INFO] ocr_processor.py:72 - OCR page 13: 394 words
+INFO: OCR page 14: 150 words
+[2026-10-25 16:06:13,755] [    INFO] ocr_processor.py:72 - OCR page 14: 150 words
+INFO: OCR used (14 pages, 4240 words): https://sys.lhc.gov.pk/appjudgments/2015LHC232.pdf
+[2026-10-25 16:06:13,757] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (14 pages, 4240 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC232.pdf
+
+LHC:   5%|▍         | 5/103 [11:09<3:32:25, 130.05s/it]INFO: OCR page 1: 212 words
+[2026-10-25 16:06:24,594] [    INFO] ocr_processor.py:72 - OCR page 1: 212 words
+INFO: OCR page 2: 306 words
+[2026-10-25 16:06:32,384] [    INFO] ocr_processor.py:72 - OCR page 2: 306 words
+INFO: OCR page 3: 276 words
+[2026-10-25 16:06:39,232] [    INFO] ocr_processor.py:72 - OCR page 3: 276 words
+INFO: OCR page 4: 286 words
+[2026-10-25 16:06:46,421] [    INFO] ocr_processor.py:72 - OCR page 4: 286 words
+INFO: OCR page 5: 411 words
+[2026-10-25 16:06:56,043] [    INFO] ocr_processor.py:72 - OCR page 5: 411 words
+INFO: OCR page 6: 488 words
+[2026-10-25 16:07:09,053] [    INFO] ocr_processor.py:72 - OCR page 6: 488 words
+INFO: OCR page 7: 433 words
+[2026-10-25 16:07:18,580] [    INFO] ocr_processor.py:72 - OCR page 7: 433 words
+INFO: OCR page 8: 375 words
+[2026-10-25 16:07:26,861] [    INFO] ocr_processor.py:72 - OCR page 8: 375 words
+INFO: OCR page 9: 244 words
+[2026-10-25 16:07:32,966] [    INFO] ocr_processor.py:72 - OCR page 9: 244 words
+INFO: OCR page 10: 347 words
+[2026-10-25 16:07:40,267] [    INFO] ocr_processor.py:72 - OCR page 10: 347 words
+INFO: OCR page 11: 341 words
+[2026-10-25 16:07:48,530] [    INFO] ocr_processor.py:72 - OCR page 11: 341 words
+INFO: OCR page 12: 333 words
+[2026-10-25 16:07:55,442] [    INFO] ocr_processor.py:72 - OCR page 12: 333 words
+INFO: OCR page 13: 315 words
+[2026-10-25 16:08:02,109] [    INFO] ocr_processor.py:72 - OCR page 13: 315 words
+INFO: OCR page 14: 318 words
+[2026-10-25 16:08:09,949] [    INFO] ocr_processor.py:72 - OCR page 14: 318 words
+INFO: OCR page 15: 311 words
+[2026-10-25 16:08:17,885] [    INFO] ocr_processor.py:72 - OCR page 15: 311 words
+INFO: OCR page 16: 419 words
+[2026-10-25 16:08:27,170] [    INFO] ocr_processor.py:72 - OCR page 16: 419 words
+INFO: OCR page 17: 148 words
+[2026-10-25 16:08:32,167] [    INFO] ocr_processor.py:72 - OCR page 17: 148 words
+INFO: OCR used (17 pages, 5631 words): https://sys.lhc.gov.pk/appjudgments/2015LHC261.pdf
+[2026-10-25 16:08:32,169] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (17 pages, 5631 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC261.pdf
+
+LHC:   6%|▌         | 6/103 [13:28<3:34:53, 132.92s/it]INFO: OCR page 1: 197 words
+[2026-10-25 16:08:43,733] [    INFO] ocr_processor.py:72 - OCR page 1: 197 words
+INFO: OCR page 2: 287 words
+[2026-10-25 16:08:50,292] [    INFO] ocr_processor.py:72 - OCR page 2: 287 words
+INFO: OCR page 3: 287 words
+[2026-10-25 16:08:57,749] [    INFO] ocr_processor.py:72 - OCR page 3: 287 words
+INFO: OCR page 4: 292 words
+[2026-10-25 16:09:05,017] [    INFO] ocr_processor.py:72 - OCR page 4: 292 words
+INFO: OCR page 5: 329 words
+[2026-10-25 16:09:12,360] [    INFO] ocr_processor.py:72 - OCR page 5: 329 words
+INFO: OCR page 6: 372 words
+[2026-10-25 16:09:21,358] [    INFO] ocr_processor.py:72 - OCR page 6: 372 words
+INFO: OCR page 7: 414 words
+[2026-10-25 16:09:29,247] [    INFO] ocr_processor.py:72 - OCR page 7: 414 words
+INFO: OCR page 8: 316 words
+[2026-10-25 16:09:36,643] [    INFO] ocr_processor.py:72 - OCR page 8: 316 words
+INFO: OCR page 9: 320 words
+[2026-10-25 16:09:43,686] [    INFO] ocr_processor.py:72 - OCR page 9: 320 words
+INFO: OCR page 10: 328 words
+[2026-10-25 16:09:50,650] [    INFO] ocr_processor.py:72 - OCR page 10: 328 words
+INFO: OCR page 11: 284 words
+[2026-10-25 16:09:57,422] [    INFO] ocr_processor.py:72 - OCR page 11: 284 words
+INFO: OCR page 12: 209 words
+[2026-10-25 16:10:03,270] [    INFO] ocr_processor.py:72 - OCR page 12: 209 words
+INFO: OCR used (12 pages, 3683 words): https://sys.lhc.gov.pk/appjudgments/2015LHC90.pdf
+[2026-10-25 16:10:03,270] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (12 pages, 3683 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC90.pdf
+
+LHC:   7%|▋         | 7/103 [14:59<3:10:46, 119.24s/it]INFO: OCR page 1: 179 words
+[2026-10-25 16:10:15,165] [    INFO] ocr_processor.py:72 - OCR page 1: 179 words
+INFO: OCR page 2: 330 words
+[2026-10-25 16:10:21,560] [    INFO] ocr_processor.py:72 - OCR page 2: 330 words
+INFO: OCR page 3: 320 words
+[2026-10-25 16:10:28,427] [    INFO] ocr_processor.py:72 - OCR page 3: 320 words
+INFO: OCR page 4: 263 words
+[2026-10-25 16:10:35,395] [    INFO] ocr_processor.py:72 - OCR page 4: 263 words
+INFO: OCR page 5: 268 words
+[2026-10-25 16:10:42,270] [    INFO] ocr_processor.py:72 - OCR page 5: 268 words
+INFO: OCR page 6: 384 words
+[2026-10-25 16:10:52,022] [    INFO] ocr_processor.py:72 - OCR page 6: 384 words
+INFO: OCR page 7: 306 words
+[2026-10-25 16:11:00,639] [    INFO] ocr_processor.py:72 - OCR page 7: 306 words
+INFO: OCR page 8: 336 words
+[2026-10-25 16:11:08,746] [    INFO] ocr_processor.py:72 - OCR page 8: 336 words
+INFO: OCR page 9: 359 words
+[2026-10-25 16:11:17,598] [    INFO] ocr_processor.py:72 - OCR page 9: 359 words
+INFO: OCR page 10: 294 words
+[2026-10-25 16:11:25,629] [    INFO] ocr_processor.py:72 - OCR page 10: 294 words
+INFO: OCR page 11: 443 words
+[2026-10-25 16:11:35,767] [    INFO] ocr_processor.py:72 - OCR page 11: 443 words
+INFO: OCR page 12: 169 words
+[2026-10-25 16:11:41,521] [    INFO] ocr_processor.py:72 - OCR page 12: 169 words
+INFO: OCR used (12 pages, 3699 words): https://sys.lhc.gov.pk/appjudgments/2015LHC25.pdf
+[2026-10-25 16:11:41,523] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (12 pages, 3699 words): 
+https://sys.lhc.gov.pk/appjudgments/2015LHC25.pdf
+
+LHC:   8%|▊         | 8/103 [16:37<2:58:15, 112.58s/it]INFO: OCR page 1: 117 words
+[2026-10-25 16:11:52,504] [    INFO] ocr_processor.py:72 - OCR page 1: 117 words
+INFO: OCR page 2: 163 words
+[2026-10-25 16:11:58,126] [    INFO] ocr_processor.py:72 - OCR page 2: 163 words
+INFO: OCR page 3: 205 words
+[2026-10-25 16:12:03,506] [    INFO] ocr_processor.py:72 - OCR page 3: 205 words
+INFO: OCR page 4: 186 words
+[2026-10-25 16:12:09,973] [    INFO] ocr_processor.py:72 - OCR page 4: 186 words
+INFO: OCR page 5: 201 words
+[2026-10-25 16:12:15,602] [    INFO] ocr_processor.py:72 - OCR page 5: 201 words
+INFO: OCR page 6: 194 words
+[2026-10-25 16:12:21,369] [    INFO] ocr_processor.py:72 - OCR page 6: 194 words
+INFO: OCR page 7: 180 words
+[2026-10-25 16:12:26,869] [    INFO] ocr_processor.py:72 - OCR page 7: 180 words
+INFO: OCR page 8: 191 words
+[2026-10-25 16:12:32,903] [    INFO] ocr_processor.py:72 - OCR page 8: 191 words
+INFO: OCR page 9: 36 words
+[2026-10-25 16:12:34,965] [    INFO] ocr_processor.py:72 - OCR page 9: 36 words
+INFO: OCR used (9 pages, 1509 words): https://sys.lhc.gov.pk/appjudgments/2016LHC1190.pdf
+[2026-10-25 16:12:34,967] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (9 pages, 1509 words): 
+https://sys.lhc.gov.pk/appjudgments/2016LHC1190.pdf
+
+LHC:   9%|▊         | 9/103 [17:30<2:27:17, 94.02s/it] INFO: OCR page 1: 181 words
+[2026-10-25 16:12:51,786] [    INFO] ocr_processor.py:72 - OCR page 1: 181 words
+INFO: OCR page 2: 175 words
+[2026-10-25 16:12:57,540] [    INFO] ocr_processor.py:72 - OCR page 2: 175 words
+INFO: OCR page 3: 184 words
+[2026-10-25 16:13:04,344] [    INFO] ocr_processor.py:72 - OCR page 3: 184 words
+INFO: OCR page 4: 195 words
+[2026-10-25 16:13:10,101] [    INFO] ocr_processor.py:72 - OCR page 4: 195 words
+INFO: OCR page 5: 177 words
+[2026-10-25 16:13:16,656] [    INFO] ocr_processor.py:72 - OCR page 5: 177 words
+INFO: OCR page 6: 207 words
+[2026-10-25 16:13:21,362] [    INFO] ocr_processor.py:72 - OCR page 6: 207 words
+INFO: OCR page 7: 196 words
+[2026-10-25 16:13:26,180] [    INFO] ocr_processor.py:72 - OCR page 7: 196 words
+INFO: OCR page 8: 239 words
+[2026-10-25 16:13:31,166] [    INFO] ocr_processor.py:72 - OCR page 8: 239 words
+INFO: OCR page 9: 215 words
+[2026-10-25 16:13:37,216] [    INFO] ocr_processor.py:72 - OCR page 9: 215 words
+INFO: OCR page 10: 219 words
+[2026-10-25 16:13:42,928] [    INFO] ocr_processor.py:72 - OCR page 10: 219 words
+INFO: OCR page 11: 216 words
+[2026-10-25 16:13:47,726] [    INFO] ocr_processor.py:72 - OCR page 11: 216 words
+INFO: OCR page 12: 231 words
+[2026-10-25 16:13:53,812] [    INFO] ocr_processor.py:72 - OCR page 12: 231 words
+INFO: OCR page 13: 221 words
+[2026-10-25 16:13:59,786] [    INFO] ocr_processor.py:72 - OCR page 13: 221 words
+INFO: OCR page 14: 193 words
+[2026-10-25 16:14:06,357] [    INFO] ocr_processor.py:72 - OCR page 14: 193 words
+INFO: OCR page 15: 215 words
+[2026-10-25 16:14:11,318] [    INFO] ocr_processor.py:72 - OCR page 15: 215 words
+INFO: OCR page 16: 188 words
+[2026-10-25 16:14:17,404] [    INFO] ocr_processor.py:72 - OCR page 16: 188 words
+INFO: OCR page 17: 25 words
+[2026-10-25 16:14:19,662] [    INFO] ocr_processor.py:72 - OCR page 17: 25 words
+INFO: OCR used (17 pages, 3345 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5432.pdf
+[2026-10-25 16:14:19,685] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (17 pages, 3345 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5432.pdf
+
+LHC:  10%|▉         | 10/103 [19:16<2:31:05, 97.48s/it]INFO: OCR page 1: 228 words
+[2026-10-25 16:14:35,754] [    INFO] ocr_processor.py:72 - OCR page 1: 228 words
+INFO: OCR page 2: 268 words
+[2026-10-25 16:14:41,336] [    INFO] ocr_processor.py:72 - OCR page 2: 268 words
+INFO: OCR page 3: 299 words
+[2026-10-25 16:14:48,290] [    INFO] ocr_processor.py:72 - OCR page 3: 299 words
+INFO: OCR page 4: 304 words
+[2026-10-25 16:14:55,952] [    INFO] ocr_processor.py:72 - OCR page 4: 304 words
+INFO: OCR page 5: 325 words
+[2026-10-25 16:15:03,066] [    INFO] ocr_processor.py:72 - OCR page 5: 325 words
+INFO: OCR page 6: 308 words
+[2026-10-25 16:15:09,652] [    INFO] ocr_processor.py:72 - OCR page 6: 308 words
+INFO: OCR page 7: 304 words
+[2026-10-25 16:15:15,780] [    INFO] ocr_processor.py:72 - OCR page 7: 304 words
+INFO: OCR page 8: 178 words
+[2026-10-25 16:15:21,000] [    INFO] ocr_processor.py:72 - OCR page 8: 178 words
+INFO: OCR used (8 pages, 2246 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5726.pdf
+[2026-10-25 16:15:21,000] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (8 pages, 2246 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5726.pdf
+
+LHC:  11%|█         | 11/103 [20:17<2:12:15, 86.26s/it]INFO: OCR page 1: 179 words
+[2026-10-25 16:15:41,714] [    INFO] ocr_processor.py:72 - OCR page 1: 179 words
+INFO: OCR page 2: 186 words
+[2026-10-25 16:15:46,704] [    INFO] ocr_processor.py:72 - OCR page 2: 186 words
+INFO: OCR page 3: 198 words
+[2026-10-25 16:15:52,228] [    INFO] ocr_processor.py:72 - OCR page 3: 198 words
+INFO: OCR page 4: 163 words
+[2026-10-25 16:15:57,908] [    INFO] ocr_processor.py:72 - OCR page 4: 163 words
+INFO: OCR page 5: 206 words
+[2026-10-25 16:16:03,144] [    INFO] ocr_processor.py:72 - OCR page 5: 206 words
+INFO: OCR page 6: 225 words
+[2026-10-25 16:16:09,309] [    INFO] ocr_processor.py:72 - OCR page 6: 225 words
+INFO: OCR page 7: 244 words
+[2026-10-25 16:16:16,756] [    INFO] ocr_processor.py:72 - OCR page 7: 244 words
+INFO: OCR page 8: 235 words
+[2026-10-25 16:16:24,656] [    INFO] ocr_processor.py:72 - OCR page 8: 235 words
+INFO: OCR page 9: 201 words
+[2026-10-25 16:16:30,937] [    INFO] ocr_processor.py:72 - OCR page 9: 201 words
+INFO: OCR page 10: 222 words
+[2026-10-25 16:16:37,278] [    INFO] ocr_processor.py:72 - OCR page 10: 222 words
+INFO: OCR page 11: 127 words
+[2026-10-25 16:16:41,556] [    INFO] ocr_processor.py:72 - OCR page 11: 127 words
+INFO: OCR used (11 pages, 2230 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5914.pdf
+[2026-10-25 16:16:41,580] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (11 pages, 2230 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5914.pdf
+
+LHC:  12%|█▏        | 12/103 [21:37<2:08:12, 84.54s/it]INFO: OCR page 1: 170 words
+[2026-10-25 16:16:59,088] [    INFO] ocr_processor.py:72 - OCR page 1: 170 words
+INFO: OCR page 2: 217 words
+[2026-10-25 16:17:04,550] [    INFO] ocr_processor.py:72 - OCR page 2: 217 words
+INFO: OCR page 3: 151 words
+[2026-10-25 16:17:09,017] [    INFO] ocr_processor.py:72 - OCR page 3: 151 words
+INFO: OCR page 4: 152 words
+[2026-10-25 16:17:14,336] [    INFO] ocr_processor.py:72 - OCR page 4: 152 words
+INFO: OCR page 5: 159 words
+[2026-10-25 16:17:19,491] [    INFO] ocr_processor.py:72 - OCR page 5: 159 words
+INFO: OCR page 6: 189 words
+[2026-10-25 16:17:24,885] [    INFO] ocr_processor.py:72 - OCR page 6: 189 words
+INFO: OCR page 7: 220 words
+[2026-10-25 16:17:30,546] [    INFO] ocr_processor.py:72 - OCR page 7: 220 words
+INFO: OCR page 8: 211 words
+[2026-10-25 16:17:37,051] [    INFO] ocr_processor.py:72 - OCR page 8: 211 words
+INFO: OCR page 9: 207 words
+[2026-10-25 16:17:43,757] [    INFO] ocr_processor.py:72 - OCR page 9: 207 words
+INFO: OCR page 10: 140 words
+[2026-10-25 16:17:49,603] [    INFO] ocr_processor.py:72 - OCR page 10: 140 words
+INFO: OCR page 11: 25 words
+[2026-10-25 16:17:51,853] [    INFO] ocr_processor.py:72 - OCR page 11: 25 words
+INFO: OCR used (11 pages, 1885 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5663.pdf
+[2026-10-25 16:17:51,854] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (11 pages, 1885 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5663.pdf
+
+LHC:  13%|█▎        | 13/103 [22:47<2:00:19, 80.21s/it]INFO: OCR page 1: 169 words
+[2026-10-25 16:18:31,474] [    INFO] ocr_processor.py:72 - OCR page 1: 169 words
+INFO: OCR page 2: 185 words
+[2026-10-25 16:18:37,530] [    INFO] ocr_processor.py:72 - OCR page 2: 185 words
+INFO: OCR page 3: 206 words
+[2026-10-25 16:18:43,831] [    INFO] ocr_processor.py:72 - OCR page 3: 206 words
+INFO: OCR page 4: 191 words
+[2026-10-25 16:18:48,544] [    INFO] ocr_processor.py:72 - OCR page 4: 191 words
+INFO: OCR page 5: 201 words
+[2026-10-25 16:18:53,879] [    INFO] ocr_processor.py:72 - OCR page 5: 201 words
+INFO: OCR page 6: 171 words
+[2026-10-25 16:18:59,189] [    INFO] ocr_processor.py:72 - OCR page 6: 171 words
+INFO: OCR page 7: 188 words
+[2026-10-25 16:19:04,064] [    INFO] ocr_processor.py:72 - OCR page 7: 188 words
+INFO: OCR page 8: 194 words
+[2026-10-25 16:19:08,388] [    INFO] ocr_processor.py:72 - OCR page 8: 194 words
+INFO: OCR page 9: 219 words
+[2026-10-25 16:19:13,489] [    INFO] ocr_processor.py:72 - OCR page 9: 219 words
+INFO: OCR page 10: 202 words
+[2026-10-25 16:19:18,437] [    INFO] ocr_processor.py:72 - OCR page 10: 202 words
+INFO: OCR page 11: 195 words
+[2026-10-25 16:19:22,957] [    INFO] ocr_processor.py:72 - OCR page 11: 195 words
+INFO: OCR page 12: 210 words
+[2026-10-25 16:19:27,573] [    INFO] ocr_processor.py:72 - OCR page 12: 210 words
+INFO: OCR page 13: 205 words
+[2026-10-25 16:19:32,418] [    INFO] ocr_processor.py:72 - OCR page 13: 205 words
+INFO: OCR page 14: 115 words
+[2026-10-25 16:19:36,607] [    INFO] ocr_processor.py:72 - OCR page 14: 115 words
+INFO: OCR used (14 pages, 2707 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5674.pdf
+[2026-10-25 16:19:36,607] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (14 pages, 2707 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5674.pdf
+
+LHC:  14%|█▎        | 14/103 [24:32<2:09:59, 87.63s/it]INFO: OCR page 1: 221 words
+[2026-10-25 16:19:50,835] [    INFO] ocr_processor.py:72 - OCR page 1: 221 words
+INFO: OCR page 2: 220 words
+[2026-10-25 16:19:56,411] [    INFO] ocr_processor.py:72 - OCR page 2: 220 words
+INFO: OCR page 3: 232 words
+[2026-10-25 16:20:02,531] [    INFO] ocr_processor.py:72 - OCR page 3: 232 words
+INFO: OCR page 4: 226 words
+[2026-10-25 16:20:10,191] [    INFO] ocr_processor.py:72 - OCR page 4: 226 words
+INFO: OCR used (4 pages, 915 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5943.pdf
+[2026-10-25 16:20:10,192] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 915 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5943.pdf
+
+LHC:  15%|█▍        | 15/103 [25:06<1:44:37, 71.34s/it]INFO: OCR page 1: 173 words
+[2026-10-25 16:20:28,371] [    INFO] ocr_processor.py:72 - OCR page 1: 173 words
+INFO: OCR page 2: 192 words
+[2026-10-25 16:20:33,828] [    INFO] ocr_processor.py:72 - OCR page 2: 192 words
+INFO: OCR page 3: 170 words
+[2026-10-25 16:20:38,852] [    INFO] ocr_processor.py:72 - OCR page 3: 170 words
+INFO: OCR page 4: 171 words
+[2026-10-25 16:20:44,142] [    INFO] ocr_processor.py:72 - OCR page 4: 171 words
+INFO: OCR page 5: 162 words
+[2026-10-25 16:20:49,015] [    INFO] ocr_processor.py:72 - OCR page 5: 162 words
+INFO: OCR page 6: 184 words
+[2026-10-25 16:20:54,638] [    INFO] ocr_processor.py:72 - OCR page 6: 184 words
+INFO: OCR page 7: 183 words
+[2026-10-25 16:20:59,064] [    INFO] ocr_processor.py:72 - OCR page 7: 183 words
+INFO: OCR page 8: 169 words
+[2026-10-25 16:21:05,569] [    INFO] ocr_processor.py:72 - OCR page 8: 169 words
+INFO: OCR page 9: 205 words
+[2026-10-25 16:21:10,627] [    INFO] ocr_processor.py:72 - OCR page 9: 205 words
+INFO: OCR page 10: 79 words
+[2026-10-25 16:21:13,773] [    INFO] ocr_processor.py:72 - OCR page 10: 79 words
+INFO: OCR used (10 pages, 1728 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5640.pdf
+[2026-10-25 16:21:13,774] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (10 pages, 1728 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5640.pdf
+
+LHC:  16%|█▌        | 16/103 [26:09<1:40:04, 69.02s/it]INFO: OCR page 1: 226 words
+[2026-10-25 16:21:28,137] [    INFO] ocr_processor.py:72 - OCR page 1: 226 words
+INFO: OCR page 2: 282 words
+[2026-10-25 16:21:35,515] [    INFO] ocr_processor.py:72 - OCR page 2: 282 words
+INFO: OCR page 3: 282 words
+[2026-10-25 16:21:42,785] [    INFO] ocr_processor.py:72 - OCR page 3: 282 words
+INFO: OCR page 4: 215 words
+[2026-10-25 16:21:48,609] [    INFO] ocr_processor.py:72 - OCR page 4: 215 words
+INFO: OCR used (4 pages, 1021 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5559.pdf
+[2026-10-25 16:21:48,611] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 1021 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5559.pdf
+
+LHC:  17%|█▋        | 17/103 [26:44<1:24:07, 58.69s/it]INFO: OCR page 1: 210 words
+[2026-10-25 16:22:04,964] [    INFO] ocr_processor.py:72 - OCR page 1: 210 words
+INFO: OCR page 2: 295 words
+[2026-10-25 16:22:13,132] [    INFO] ocr_processor.py:72 - OCR page 2: 295 words
+INFO: OCR page 3: 321 words
+[2026-10-25 16:22:21,845] [    INFO] ocr_processor.py:72 - OCR page 3: 321 words
+INFO: OCR page 4: 339 words
+[2026-10-25 16:22:33,966] [    INFO] ocr_processor.py:72 - OCR page 4: 339 words
+INFO: OCR page 5: 314 words
+[2026-10-25 16:22:43,819] [    INFO] ocr_processor.py:72 - OCR page 5: 314 words
+INFO: OCR page 6: 295 words
+[2026-10-25 16:22:52,349] [    INFO] ocr_processor.py:72 - OCR page 6: 295 words
+INFO: OCR page 7: 296 words
+[2026-10-25 16:23:00,586] [    INFO] ocr_processor.py:72 - OCR page 7: 296 words
+INFO: OCR page 8: 269 words
+[2026-10-25 16:23:08,701] [    INFO] ocr_processor.py:72 - OCR page 8: 269 words
+INFO: OCR page 9: 270 words
+[2026-10-25 16:23:15,731] [    INFO] ocr_processor.py:72 - OCR page 9: 270 words
+INFO: OCR page 10: 257 words
+[2026-10-25 16:23:27,277] [    INFO] ocr_processor.py:72 - OCR page 10: 257 words
+INFO: OCR page 11: 318 words
+[2026-10-25 16:23:36,751] [    INFO] ocr_processor.py:72 - OCR page 11: 318 words
+INFO: OCR page 12: 315 words
+[2026-10-25 16:23:44,634] [    INFO] ocr_processor.py:72 - OCR page 12: 315 words
+INFO: OCR page 13: 308 words
+[2026-10-25 16:23:52,157] [    INFO] ocr_processor.py:72 - OCR page 13: 308 words
+INFO: OCR page 14: 263 words
+[2026-10-25 16:24:00,462] [    INFO] ocr_processor.py:72 - OCR page 14: 263 words
+INFO: OCR page 15: 316 words
+[2026-10-25 16:24:09,439] [    INFO] ocr_processor.py:72 - OCR page 15: 316 words
+INFO: OCR page 16: 308 words
+[2026-10-25 16:24:17,537] [    INFO] ocr_processor.py:72 - OCR page 16: 308 words
+INFO: OCR page 17: 347 words
+[2026-10-25 16:24:29,315] [    INFO] ocr_processor.py:72 - OCR page 17: 347 words
+INFO: OCR page 18: 284 words
+[2026-10-25 16:24:36,761] [    INFO] ocr_processor.py:72 - OCR page 18: 284 words
+INFO: OCR page 19: 30 words
+[2026-10-25 16:24:41,258] [    INFO] ocr_processor.py:72 - OCR page 19: 30 words
+INFO: OCR used (19 pages, 5431 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5413.pdf
+[2026-10-25 16:24:41,284] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (19 pages, 5431 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5413.pdf
+
+LHC:  17%|█▋        | 18/103 [29:37<2:11:49, 93.05s/it]INFO: OCR page 1: 189 words
+[2026-10-25 16:24:58,734] [    INFO] ocr_processor.py:72 - OCR page 1: 189 words
+INFO: OCR page 2: 179 words
+[2026-10-25 16:25:04,210] [    INFO] ocr_processor.py:72 - OCR page 2: 179 words
+INFO: OCR page 3: 202 words
+[2026-10-25 16:25:09,660] [    INFO] ocr_processor.py:72 - OCR page 3: 202 words
+INFO: OCR page 4: 169 words
+[2026-10-25 16:25:16,712] [    INFO] ocr_processor.py:72 - OCR page 4: 169 words
+INFO: OCR page 5: 216 words
+[2026-10-25 16:25:22,704] [    INFO] ocr_processor.py:72 - OCR page 5: 216 words
+INFO: OCR page 6: 187 words
+[2026-10-25 16:25:28,773] [    INFO] ocr_processor.py:72 - OCR page 6: 187 words
+INFO: OCR page 7: 166 words
+[2026-10-25 16:25:35,077] [    INFO] ocr_processor.py:72 - OCR page 7: 166 words
+INFO: OCR page 8: 219 words
+[2026-10-25 16:25:41,157] [    INFO] ocr_processor.py:72 - OCR page 8: 219 words
+INFO: OCR page 9: 201 words
+[2026-10-25 16:25:46,709] [    INFO] ocr_processor.py:72 - OCR page 9: 201 words
+INFO: OCR page 10: 229 words
+[2026-10-25 16:25:52,951] [    INFO] ocr_processor.py:72 - OCR page 10: 229 words
+INFO: OCR page 11: 208 words
+[2026-10-25 16:25:59,087] [    INFO] ocr_processor.py:72 - OCR page 11: 208 words
+INFO: OCR page 12: 231 words
+[2026-10-25 16:26:05,627] [    INFO] ocr_processor.py:72 - OCR page 12: 231 words
+INFO: OCR page 13: 193 words
+[2026-10-25 16:26:11,009] [    INFO] ocr_processor.py:72 - OCR page 13: 193 words
+INFO: OCR page 14: 109 words
+[2026-10-25 16:26:16,220] [    INFO] ocr_processor.py:72 - OCR page 14: 109 words
+INFO: OCR used (14 pages, 2754 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5449.pdf
+[2026-10-25 16:26:16,220] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (14 pages, 2754 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5449.pdf
+
+LHC:  18%|█▊        | 19/103 [31:12<2:10:59, 93.56s/it]INFO: OCR page 1: 197 words
+[2026-10-25 16:26:30,805] [    INFO] ocr_processor.py:72 - OCR page 1: 197 words
+INFO: OCR page 2: 210 words
+[2026-10-25 16:26:37,044] [    INFO] ocr_processor.py:72 - OCR page 2: 210 words
+INFO: OCR page 3: 204 words
+[2026-10-25 16:26:43,503] [    INFO] ocr_processor.py:72 - OCR page 3: 204 words
+INFO: OCR page 4: 238 words
+[2026-10-25 16:26:50,023] [    INFO] ocr_processor.py:72 - OCR page 4: 238 words
+INFO: OCR page 5: 228 words
+[2026-10-25 16:26:56,185] [    INFO] ocr_processor.py:72 - OCR page 5: 228 words
+INFO: OCR page 6: 231 words
+[2026-10-25 16:27:02,705] [    INFO] ocr_processor.py:72 - OCR page 6: 231 words
+INFO: OCR page 7: 221 words
+[2026-10-25 16:27:09,852] [    INFO] ocr_processor.py:72 - OCR page 7: 221 words
+INFO: OCR page 8: 278 words
+[2026-10-25 16:27:18,160] [    INFO] ocr_processor.py:72 - OCR page 8: 278 words
+INFO: OCR page 9: 155 words
+[2026-10-25 16:27:24,775] [    INFO] ocr_processor.py:72 - OCR page 9: 155 words
+INFO: OCR used (9 pages, 1998 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5530.pdf
+[2026-10-25 16:27:24,775] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (9 pages, 1998 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5530.pdf
+
+LHC:  19%|█▉        | 20/103 [32:20<1:59:01, 86.04s/it]INFO: OCR page 1: 218 words
+[2026-10-25 16:27:40,607] [    INFO] ocr_processor.py:72 - OCR page 1: 218 words
+INFO: OCR page 2: 319 words
+[2026-10-25 16:27:49,613] [    INFO] ocr_processor.py:72 - OCR page 2: 319 words
+INFO: OCR page 3: 315 words
+[2026-10-25 16:27:58,601] [    INFO] ocr_processor.py:72 - OCR page 3: 315 words
+INFO: OCR page 4: 339 words
+[2026-10-25 16:28:09,342] [    INFO] ocr_processor.py:72 - OCR page 4: 339 words
+INFO: OCR page 5: 385 words
+[2026-10-25 16:28:19,179] [    INFO] ocr_processor.py:72 - OCR page 5: 385 words
+INFO: OCR page 6: 403 words
+[2026-10-25 16:28:29,193] [    INFO] ocr_processor.py:72 - OCR page 6: 403 words
+INFO: OCR page 7: 245 words
+[2026-10-25 16:28:38,693] [    INFO] ocr_processor.py:72 - OCR page 7: 245 words
+INFO: OCR used (7 pages, 2252 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5936.pdf
+[2026-10-25 16:28:38,693] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (7 pages, 2252 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5936.pdf
+
+LHC:  20%|██        | 21/103 [33:34<1:52:36, 82.40s/it]INFO: OCR page 1: 165 words
+[2026-10-25 16:28:50,732] [    INFO] ocr_processor.py:72 - OCR page 1: 165 words
+INFO: OCR page 2: 292 words
+[2026-10-25 16:28:59,259] [    INFO] ocr_processor.py:72 - OCR page 2: 292 words
+INFO: OCR page 3: 314 words
+[2026-10-25 16:29:08,625] [    INFO] ocr_processor.py:72 - OCR page 3: 314 words
+INFO: OCR page 4: 291 words
+[2026-10-25 16:29:20,340] [    INFO] ocr_processor.py:72 - OCR page 4: 291 words
+INFO: OCR page 5: 313 words
+[2026-10-25 16:29:30,765] [    INFO] ocr_processor.py:72 - OCR page 5: 313 words
+INFO: OCR page 6: 240 words
+[2026-10-25 16:29:45,459] [    INFO] ocr_processor.py:72 - OCR page 6: 240 words
+INFO: OCR used (6 pages, 1639 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5782.pdf
+[2026-10-25 16:29:45,459] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1639 words): 
+https://sys.lhc.gov.pk/appjudgments/2017LHC5782.pdf
+
+LHC:  21%|██▏       | 22/103 [34:41<1:44:59, 77.77s/it]INFO: OCR page 1: 267 words
+[2026-10-25 16:30:01,553] [    INFO] ocr_processor.py:72 - OCR page 1: 267 words
+INFO: OCR page 2: 260 words
+[2026-10-25 16:30:12,405] [    INFO] ocr_processor.py:72 - OCR page 2: 260 words
+INFO: OCR page 3: 415 words
+[2026-10-25 16:30:26,552] [    INFO] ocr_processor.py:72 - OCR page 3: 415 words
+INFO: OCR page 4: 308 words
+[2026-10-25 16:30:35,224] [    INFO] ocr_processor.py:72 - OCR page 4: 308 words
+INFO: OCR page 5: 243 words
+[2026-10-25 16:30:43,912] [    INFO] ocr_processor.py:72 - OCR page 5: 243 words
+INFO: OCR used (5 pages, 1513 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4035.pdf
+[2026-10-25 16:30:43,914] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 1513 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4035.pdf
+
+LHC:  22%|██▏       | 23/103 [35:40<1:35:53, 71.92s/it]INFO: OCR page 1: 227 words
+[2026-10-25 16:31:05,347] [    INFO] ocr_processor.py:72 - OCR page 1: 227 words
+INFO: OCR page 2: 496 words
+[2026-10-25 16:31:19,141] [    INFO] ocr_processor.py:72 - OCR page 2: 496 words
+INFO: OCR page 3: 492 words
+[2026-10-25 16:31:35,815] [    INFO] ocr_processor.py:72 - OCR page 3: 492 words
+INFO: OCR page 4: 383 words
+[2026-10-25 16:31:46,775] [    INFO] ocr_processor.py:72 - OCR page 4: 383 words
+INFO: OCR page 5: 263 words
+[2026-10-25 16:31:57,267] [    INFO] ocr_processor.py:72 - OCR page 5: 263 words
+INFO: OCR page 6: 350 words
+[2026-10-25 16:32:06,133] [    INFO] ocr_processor.py:72 - OCR page 6: 350 words
+INFO: OCR page 7: 389 words
+[2026-10-25 16:32:21,462] [    INFO] ocr_processor.py:72 - OCR page 7: 389 words
+INFO: OCR page 8: 347 words
+[2026-10-25 16:32:31,793] [    INFO] ocr_processor.py:72 - OCR page 8: 347 words
+INFO: OCR page 9: 394 words
+[2026-10-25 16:32:41,415] [    INFO] ocr_processor.py:72 - OCR page 9: 394 words
+INFO: OCR page 10: 241 words
+[2026-10-25 16:32:48,261] [    INFO] ocr_processor.py:72 - OCR page 10: 241 words
+INFO: OCR used (10 pages, 3622 words): https://sys.lhc.gov.pk/appjudgments/2018LHC2490.pdf
+[2026-10-25 16:32:48,263] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (10 pages, 3622 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC2490.pdf
+
+LHC:  23%|██▎       | 24/103 [37:44<1:55:33, 87.76s/it]INFO: OCR page 1: 185 words
+[2026-10-25 16:33:01,999] [    INFO] ocr_processor.py:72 - OCR page 1: 185 words
+INFO: OCR page 2: 194 words
+[2026-10-25 16:33:09,622] [    INFO] ocr_processor.py:72 - OCR page 2: 194 words
+INFO: OCR page 3: 219 words
+[2026-10-25 16:33:18,567] [    INFO] ocr_processor.py:72 - OCR page 3: 219 words
+INFO: OCR page 4: 161 words
+[2026-10-25 16:33:25,936] [    INFO] ocr_processor.py:72 - OCR page 4: 161 words
+INFO: OCR page 5: 284 words
+[2026-10-25 16:33:34,642] [    INFO] ocr_processor.py:72 - OCR page 5: 284 words
+INFO: OCR page 6: 255 words
+[2026-10-25 16:33:42,531] [    INFO] ocr_processor.py:72 - OCR page 6: 255 words
+INFO: OCR page 7: 270 words
+[2026-10-25 16:33:49,940] [    INFO] ocr_processor.py:72 - OCR page 7: 270 words
+INFO: OCR page 8: 76 words
+[2026-10-25 16:33:54,559] [    INFO] ocr_processor.py:72 - OCR page 8: 76 words
+INFO: OCR used (8 pages, 1676 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1920.pdf
+[2026-10-25 16:33:54,559] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (8 pages, 1676 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC1920.pdf
+
+LHC:  24%|██▍       | 25/103 [38:50<1:45:34, 81.21s/it]INFO: OCR page 1: 188 words
+[2026-10-25 16:34:07,974] [    INFO] ocr_processor.py:72 - OCR page 1: 188 words
+INFO: OCR page 2: 167 words
+[2026-10-25 16:34:17,357] [    INFO] ocr_processor.py:72 - OCR page 2: 167 words
+INFO: OCR page 3: 266 words
+[2026-10-25 16:34:24,778] [    INFO] ocr_processor.py:72 - OCR page 3: 266 words
+INFO: OCR page 4: 270 words
+[2026-10-25 16:34:32,652] [    INFO] ocr_processor.py:72 - OCR page 4: 270 words
+INFO: OCR page 5: 357 words
+[2026-10-25 16:34:42,619] [    INFO] ocr_processor.py:72 - OCR page 5: 357 words
+INFO: OCR page 6: 305 words
+[2026-10-25 16:34:49,551] [    INFO] ocr_processor.py:72 - OCR page 6: 305 words
+INFO: OCR page 7: 289 words
+[2026-10-25 16:34:57,352] [    INFO] ocr_processor.py:72 - OCR page 7: 289 words
+INFO: OCR page 8: 294 words
+[2026-10-25 16:35:05,078] [    INFO] ocr_processor.py:72 - OCR page 8: 294 words
+INFO: OCR page 9: 273 words
+[2026-10-25 16:35:12,908] [    INFO] ocr_processor.py:72 - OCR page 9: 273 words
+INFO: OCR page 10: 142 words
+[2026-10-25 16:35:18,319] [    INFO] ocr_processor.py:72 - OCR page 10: 142 words
+INFO: OCR used (10 pages, 2591 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1928.pdf
+[2026-10-25 16:35:18,321] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (10 pages, 2591 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC1928.pdf
+
+LHC:  25%|██▌       | 26/103 [40:14<1:45:21, 82.10s/it]INFO: OCR page 1: 193 words
+[2026-10-25 16:35:32,445] [    INFO] ocr_processor.py:72 - OCR page 1: 193 words
+INFO: OCR page 2: 304 words
+[2026-10-25 16:35:42,764] [    INFO] ocr_processor.py:72 - OCR page 2: 304 words
+INFO: OCR page 3: 314 words
+[2026-10-25 16:35:50,952] [    INFO] ocr_processor.py:72 - OCR page 3: 314 words
+INFO: OCR page 4: 318 words
+[2026-10-25 16:35:58,846] [    INFO] ocr_processor.py:72 - OCR page 4: 318 words
+INFO: OCR page 5: 81 words
+[2026-10-25 16:36:03,050] [    INFO] ocr_processor.py:72 - OCR page 5: 81 words
+INFO: OCR used (5 pages, 1230 words): https://sys.lhc.gov.pk/appjudgments/2018LHC3999.pdf
+[2026-10-25 16:36:03,051] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 1230 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC3999.pdf
+
+LHC:  26%|██▌       | 27/103 [40:59<1:29:35, 70.73s/it]INFO: OCR page 1: 174 words
+[2026-10-25 16:36:15,420] [    INFO] ocr_processor.py:72 - OCR page 1: 174 words
+INFO: OCR page 2: 250 words
+[2026-10-25 16:36:23,676] [    INFO] ocr_processor.py:72 - OCR page 2: 250 words
+INFO: OCR page 3: 312 words
+[2026-10-25 16:36:32,744] [    INFO] ocr_processor.py:72 - OCR page 3: 312 words
+INFO: OCR page 4: 308 words
+[2026-10-25 16:36:41,334] [    INFO] ocr_processor.py:72 - OCR page 4: 308 words
+INFO: OCR page 5: 314 words
+[2026-10-25 16:36:49,392] [    INFO] ocr_processor.py:72 - OCR page 5: 314 words
+INFO: OCR page 6: 294 words
+[2026-10-25 16:36:58,789] [    INFO] ocr_processor.py:72 - OCR page 6: 294 words
+INFO: OCR page 7: 339 words
+[2026-10-25 16:37:07,674] [    INFO] ocr_processor.py:72 - OCR page 7: 339 words
+INFO: OCR page 8: 282 words
+[2026-10-25 16:37:16,237] [    INFO] ocr_processor.py:72 - OCR page 8: 282 words
+INFO: OCR page 9: 334 words
+[2026-10-25 16:37:24,679] [    INFO] ocr_processor.py:72 - OCR page 9: 334 words
+INFO: OCR page 10: 210 words
+[2026-10-25 16:37:30,940] [    INFO] ocr_processor.py:72 - OCR page 10: 210 words
+INFO: OCR used (10 pages, 2857 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1357.pdf
+[2026-10-25 16:37:30,941] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (10 pages, 2857 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC1357.pdf
+
+LHC:  27%|██▋       | 28/103 [42:27<1:34:53, 75.91s/it]INFO: OCR page 1: 199 words
+[2026-10-25 16:37:43,117] [    INFO] ocr_processor.py:72 - OCR page 1: 199 words
+INFO: OCR page 2: 251 words
+[2026-10-25 16:37:52,162] [    INFO] ocr_processor.py:72 - OCR page 2: 251 words
+INFO: OCR page 3: 261 words
+[2026-10-25 16:37:59,965] [    INFO] ocr_processor.py:72 - OCR page 3: 261 words
+INFO: OCR page 4: 285 words
+[2026-10-25 16:38:06,911] [    INFO] ocr_processor.py:72 - OCR page 4: 285 words
+INFO: OCR page 5: 287 words
+[2026-10-25 16:38:13,805] [    INFO] ocr_processor.py:72 - OCR page 5: 287 words
+INFO: OCR page 6: 299 words
+[2026-10-25 16:38:22,399] [    INFO] ocr_processor.py:72 - OCR page 6: 299 words
+INFO: OCR page 7: 310 words
+[2026-10-25 16:38:29,774] [    INFO] ocr_processor.py:72 - OCR page 7: 310 words
+INFO: OCR page 8: 295 words
+[2026-10-25 16:38:36,235] [    INFO] ocr_processor.py:72 - OCR page 8: 295 words
+INFO: OCR page 9: 62 words
+[2026-10-25 16:38:40,027] [    INFO] ocr_processor.py:72 - OCR page 9: 62 words
+INFO: OCR used (9 pages, 2285 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1342.pdf
+[2026-10-25 16:38:40,028] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (9 pages, 2285 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC1342.pdf
+
+LHC:  28%|██▊       | 29/103 [43:36<1:31:05, 73.85s/it]INFO: OCR page 1: 243 words
+[2026-10-25 16:38:53,455] [    INFO] ocr_processor.py:72 - OCR page 1: 243 words
+INFO: OCR page 2: 316 words
+[2026-10-25 16:39:01,318] [    INFO] ocr_processor.py:72 - OCR page 2: 316 words
+INFO: OCR page 3: 346 words
+[2026-10-25 16:39:08,902] [    INFO] ocr_processor.py:72 - OCR page 3: 346 words
+INFO: OCR page 4: 295 words
+[2026-10-25 16:39:16,406] [    INFO] ocr_processor.py:72 - OCR page 4: 295 words
+INFO: OCR page 5: 260 words
+[2026-10-25 16:39:24,279] [    INFO] ocr_processor.py:72 - OCR page 5: 260 words
+INFO: OCR page 6: 282 words
+[2026-10-25 16:39:30,904] [    INFO] ocr_processor.py:72 - OCR page 6: 282 words
+INFO: OCR page 7: 382 words
+[2026-10-25 16:39:39,061] [    INFO] ocr_processor.py:72 - OCR page 7: 382 words
+INFO: OCR page 8: 323 words
+[2026-10-25 16:39:47,679] [    INFO] ocr_processor.py:72 - OCR page 8: 323 words
+INFO: OCR page 9: 372 words
+[2026-10-25 16:39:55,195] [    INFO] ocr_processor.py:72 - OCR page 9: 372 words
+INFO: OCR page 10: 354 words
+[2026-10-25 16:40:03,479] [    INFO] ocr_processor.py:72 - OCR page 10: 354 words
+INFO: OCR page 11: 340 words
+[2026-10-25 16:40:13,512] [    INFO] ocr_processor.py:72 - OCR page 11: 340 words
+INFO: OCR page 12: 369 words
+[2026-10-25 16:40:22,048] [    INFO] ocr_processor.py:72 - OCR page 12: 369 words
+INFO: OCR page 13: 232 words
+[2026-10-25 16:40:30,656] [    INFO] ocr_processor.py:72 - OCR page 13: 232 words
+INFO: OCR used (13 pages, 4166 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4284.pdf
+[2026-10-25 16:40:30,658] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (13 pages, 4166 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4284.pdf
+
+LHC:  29%|██▉       | 30/103 [45:27<1:43:26, 85.03s/it]INFO: OCR page 1: 190 words
+[2026-10-25 16:40:49,056] [    INFO] ocr_processor.py:72 - OCR page 1: 190 words
+INFO: OCR page 2: 212 words
+[2026-10-25 16:40:59,650] [    INFO] ocr_processor.py:72 - OCR page 2: 212 words
+INFO: OCR page 3: 225 words
+[2026-10-25 16:41:10,998] [    INFO] ocr_processor.py:72 - OCR page 3: 225 words
+INFO: OCR page 4: 267 words
+[2026-10-25 16:41:22,443] [    INFO] ocr_processor.py:72 - OCR page 4: 267 words
+INFO: OCR page 5: 301 words
+[2026-10-25 16:41:33,411] [    INFO] ocr_processor.py:72 - OCR page 5: 301 words
+INFO: OCR page 6: 164 words
+[2026-10-25 16:41:42,285] [    INFO] ocr_processor.py:72 - OCR page 6: 164 words
+INFO: OCR used (6 pages, 1383 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4079.pdf
+[2026-10-25 16:41:42,287] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1383 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4079.pdf
+
+LHC:  30%|███       | 31/103 [46:38<1:37:02, 80.86s/it]INFO: OCR page 1: 238 words
+[2026-10-25 16:42:01,331] [    INFO] ocr_processor.py:72 - OCR page 1: 238 words
+INFO: OCR page 2: 288 words
+[2026-10-25 16:42:14,294] [    INFO] ocr_processor.py:72 - OCR page 2: 288 words
+INFO: OCR page 3: 322 words
+[2026-10-25 16:42:24,096] [    INFO] ocr_processor.py:72 - OCR page 3: 322 words
+INFO: OCR page 4: 317 words
+[2026-10-25 16:42:35,096] [    INFO] ocr_processor.py:72 - OCR page 4: 317 words
+INFO: OCR page 5: 307 words
+[2026-10-25 16:42:45,602] [    INFO] ocr_processor.py:72 - OCR page 5: 307 words
+INFO: OCR page 6: 206 words
+[2026-10-25 16:42:55,195] [    INFO] ocr_processor.py:72 - OCR page 6: 206 words
+INFO: OCR used (6 pages, 1702 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4260.pdf
+[2026-10-25 16:42:55,197] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1702 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4260.pdf
+
+LHC:  31%|███       | 32/103 [47:51<1:32:54, 78.51s/it]INFO: OCR page 1: 239 words
+[2026-10-25 16:43:13,154] [    INFO] ocr_processor.py:72 - OCR page 1: 239 words
+INFO: OCR page 2: 275 words
+[2026-10-25 16:43:23,199] [    INFO] ocr_processor.py:72 - OCR page 2: 275 words
+INFO: OCR page 3: 319 words
+[2026-10-25 16:43:33,823] [    INFO] ocr_processor.py:72 - OCR page 3: 319 words
+INFO: OCR page 4: 334 words
+[2026-10-25 16:43:45,009] [    INFO] ocr_processor.py:72 - OCR page 4: 334 words
+INFO: OCR page 5: 318 words
+[2026-10-25 16:43:52,496] [    INFO] ocr_processor.py:72 - OCR page 5: 318 words
+INFO: OCR page 6: 240 words
+[2026-10-25 16:43:58,139] [    INFO] ocr_processor.py:72 - OCR page 6: 240 words
+INFO: OCR used (6 pages, 1749 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1351.pdf
+[2026-10-25 16:43:58,140] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1749 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC1351.pdf
+
+LHC:  32%|███▏      | 33/103 [48:54<1:26:08, 73.84s/it]INFO: OCR page 1: 162 words
+[2026-10-25 16:44:08,312] [    INFO] ocr_processor.py:72 - OCR page 1: 162 words
+INFO: OCR page 2: 181 words
+[2026-10-25 16:44:14,034] [    INFO] ocr_processor.py:72 - OCR page 2: 181 words
+INFO: OCR page 3: 173 words
+[2026-10-25 16:44:18,476] [    INFO] ocr_processor.py:72 - OCR page 3: 173 words
+INFO: OCR page 4: 182 words
+[2026-10-25 16:44:24,459] [    INFO] ocr_processor.py:72 - OCR page 4: 182 words
+INFO: OCR page 5: 158 words
+[2026-10-25 16:44:30,434] [    INFO] ocr_processor.py:72 - OCR page 5: 158 words
+INFO: OCR page 6: 201 words
+[2026-10-25 16:44:36,707] [    INFO] ocr_processor.py:72 - OCR page 6: 201 words
+INFO: OCR page 7: 214 words
+[2026-10-25 16:44:43,371] [    INFO] ocr_processor.py:72 - OCR page 7: 214 words
+INFO: OCR page 8: 210 words
+[2026-10-25 16:44:49,844] [    INFO] ocr_processor.py:72 - OCR page 8: 210 words
+INFO: OCR page 9: 73 words
+[2026-10-25 16:44:53,745] [    INFO] ocr_processor.py:72 - OCR page 9: 73 words
+INFO: OCR used (9 pages, 1590 words): https://sys.lhc.gov.pk/appjudgments/2018LHC3875.pdf
+[2026-10-25 16:44:53,746] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (9 pages, 1590 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC3875.pdf
+
+LHC:  33%|███▎      | 34/103 [49:49<1:18:34, 68.32s/it]INFO: OCR page 1: 152 words
+[2026-10-25 16:45:05,014] [    INFO] ocr_processor.py:72 - OCR page 1: 152 words
+INFO: OCR page 2: 251 words
+[2026-10-25 16:45:11,422] [    INFO] ocr_processor.py:72 - OCR page 2: 251 words
+INFO: OCR page 3: 264 words
+[2026-10-25 16:45:18,727] [    INFO] ocr_processor.py:72 - OCR page 3: 264 words
+INFO: OCR page 4: 256 words
+[2026-10-25 16:45:26,632] [    INFO] ocr_processor.py:72 - OCR page 4: 256 words
+INFO: OCR page 5: 166 words
+[2026-10-25 16:45:31,829] [    INFO] ocr_processor.py:72 - OCR page 5: 166 words
+INFO: OCR used (5 pages, 1109 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4312.pdf
+[2026-10-25 16:45:31,830] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 1109 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4312.pdf
+
+LHC:  34%|███▍      | 35/103 [50:27<1:07:08, 59.24s/it]INFO: OCR page 1: 221 words
+[2026-10-25 16:45:44,255] [    INFO] ocr_processor.py:72 - OCR page 1: 221 words
+INFO: OCR page 2: 267 words
+[2026-10-25 16:45:52,833] [    INFO] ocr_processor.py:72 - OCR page 2: 267 words
+INFO: OCR page 3: 293 words
+[2026-10-25 16:45:59,685] [    INFO] ocr_processor.py:72 - OCR page 3: 293 words
+INFO: OCR page 4: 257 words
+[2026-10-25 16:46:06,758] [    INFO] ocr_processor.py:72 - OCR page 4: 257 words
+INFO: OCR page 5: 273 words
+[2026-10-25 16:46:13,533] [    INFO] ocr_processor.py:72 - OCR page 5: 273 words
+INFO: OCR page 6: 312 words
+[2026-10-25 16:46:19,976] [    INFO] ocr_processor.py:72 - OCR page 6: 312 words
+INFO: OCR page 7: 305 words
+[2026-10-25 16:46:25,735] [    INFO] ocr_processor.py:72 - OCR page 7: 305 words
+INFO: OCR page 8: 262 words
+[2026-10-25 16:46:32,117] [    INFO] ocr_processor.py:72 - OCR page 8: 262 words
+INFO: OCR page 9: 256 words
+[2026-10-25 16:46:40,318] [    INFO] ocr_processor.py:72 - OCR page 9: 256 words
+INFO: OCR page 10: 270 words
+[2026-10-25 16:46:46,335] [    INFO] ocr_processor.py:72 - OCR page 10: 270 words
+INFO: OCR page 11: 59 words
+[2026-10-25 16:46:48,872] [    INFO] ocr_processor.py:72 - OCR page 11: 59 words
+INFO: OCR used (11 pages, 2819 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4244.pdf
+[2026-10-25 16:46:48,874] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (11 pages, 2819 words): 
+https://sys.lhc.gov.pk/appjudgments/2018LHC4244.pdf
+
+LHC:  35%|███▍      | 36/103 [51:44<1:12:09, 64.62s/it]INFO: OCR page 1: 199 words
+[2026-10-25 16:46:58,312] [    INFO] ocr_processor.py:72 - OCR page 1: 199 words
+INFO: OCR page 2: 238 words
+[2026-10-25 16:47:05,360] [    INFO] ocr_processor.py:72 - OCR page 2: 238 words
+INFO: OCR page 3: 222 words
+[2026-10-25 16:47:11,784] [    INFO] ocr_processor.py:72 - OCR page 3: 222 words
+INFO: OCR used (3 pages, 671 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4992.pdf
+[2026-10-25 16:47:11,785] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 671 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4992.pdf
+
+LHC:  36%|███▌      | 37/103 [52:07<57:15, 52.06s/it]  INFO: OCR page 1: 179 words
+[2026-10-25 16:47:21,380] [    INFO] ocr_processor.py:72 - OCR page 1: 179 words
+INFO: OCR page 2: 318 words
+[2026-10-25 16:47:29,837] [    INFO] ocr_processor.py:72 - OCR page 2: 318 words
+INFO: OCR page 3: 189 words
+[2026-10-25 16:47:36,894] [    INFO] ocr_processor.py:72 - OCR page 3: 189 words
+INFO: OCR used (3 pages, 698 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4989.pdf
+[2026-10-25 16:47:36,895] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 698 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4989.pdf
+
+LHC:  37%|███▋      | 38/103 [52:32<47:38, 43.97s/it]INFO: OCR page 1: 202 words
+[2026-10-25 16:47:45,705] [    INFO] ocr_processor.py:72 - OCR page 1: 202 words
+INFO: OCR page 2: 233 words
+[2026-10-25 16:47:51,472] [    INFO] ocr_processor.py:72 - OCR page 2: 233 words
+INFO: OCR page 3: 161 words
+[2026-10-25 16:47:56,938] [    INFO] ocr_processor.py:72 - OCR page 3: 161 words
+INFO: OCR used (3 pages, 608 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5262.pdf
+[2026-10-25 16:47:56,939] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 608 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5262.pdf
+
+LHC:  38%|███▊      | 39/103 [52:52<39:14, 36.79s/it]INFO: OCR page 1: 201 words
+[2026-10-25 16:48:07,992] [    INFO] ocr_processor.py:72 - OCR page 1: 201 words
+INFO: OCR page 2: 265 words
+[2026-10-25 16:48:16,013] [    INFO] ocr_processor.py:72 - OCR page 2: 265 words
+INFO: OCR page 3: 236 words
+[2026-10-25 16:48:23,172] [    INFO] ocr_processor.py:72 - OCR page 3: 236 words
+INFO: OCR page 4: 238 words
+[2026-10-25 16:48:30,159] [    INFO] ocr_processor.py:72 - OCR page 4: 238 words
+INFO: OCR page 5: 207 words
+[2026-10-25 16:48:37,804] [    INFO] ocr_processor.py:72 - OCR page 5: 207 words
+INFO: OCR used (5 pages, 1167 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5265.pdf
+[2026-10-25 16:48:37,808] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 1167 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5265.pdf
+
+LHC:  39%|███▉      | 40/103 [53:33<39:56, 38.04s/it]INFO: OCR page 1: 221 words
+[2026-10-25 16:48:52,397] [    INFO] ocr_processor.py:72 - OCR page 1: 221 words
+INFO: OCR page 2: 262 words
+[2026-10-25 16:48:59,523] [    INFO] ocr_processor.py:72 - OCR page 2: 262 words
+INFO: OCR page 3: 192 words
+[2026-10-25 16:49:05,866] [    INFO] ocr_processor.py:72 - OCR page 3: 192 words
+INFO: OCR used (3 pages, 687 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5270.pdf
+[2026-10-25 16:49:05,866] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 687 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5270.pdf
+
+LHC:  40%|███▉      | 41/103 [54:01<36:11, 35.03s/it]INFO: OCR page 1: 184 words
+[2026-10-25 16:49:16,362] [    INFO] ocr_processor.py:72 - OCR page 1: 184 words
+INFO: OCR page 2: 310 words
+[2026-10-25 16:49:24,015] [    INFO] ocr_processor.py:72 - OCR page 2: 310 words
+INFO: OCR page 3: 309 words
+[2026-10-25 16:49:33,404] [    INFO] ocr_processor.py:72 - OCR page 3: 309 words
+INFO: OCR page 4: 257 words
+[2026-10-25 16:49:41,141] [    INFO] ocr_processor.py:72 - OCR page 4: 257 words
+INFO: OCR used (4 pages, 1076 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4985.pdf
+[2026-10-25 16:49:41,142] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 1076 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4985.pdf
+
+LHC:  41%|████      | 42/103 [54:37<35:41, 35.11s/it]INFO: OCR page 1: 190 words
+[2026-10-25 16:49:50,159] [    INFO] ocr_processor.py:72 - OCR page 1: 190 words
+INFO: OCR page 2: 235 words
+[2026-10-25 16:49:56,664] [    INFO] ocr_processor.py:72 - OCR page 2: 235 words
+INFO: OCR page 3: 10 words
+[2026-10-25 16:49:58,532] [    INFO] ocr_processor.py:72 - OCR page 3: 10 words
+INFO: OCR used (3 pages, 447 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5149.pdf
+[2026-10-25 16:49:58,532] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 447 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5149.pdf
+
+LHC:  42%|████▏     | 43/103 [54:54<29:46, 29.78s/it]INFO: OCR page 1: 230 words
+[2026-10-25 16:50:12,684] [    INFO] ocr_processor.py:72 - OCR page 1: 230 words
+INFO: OCR page 2: 233 words
+[2026-10-25 16:50:19,785] [    INFO] ocr_processor.py:72 - OCR page 2: 233 words
+INFO: OCR page 3: 319 words
+[2026-10-25 16:50:27,738] [    INFO] ocr_processor.py:72 - OCR page 3: 319 words
+INFO: OCR page 4: 290 words
+[2026-10-25 16:50:35,246] [    INFO] ocr_processor.py:72 - OCR page 4: 290 words
+INFO: OCR page 5: 289 words
+[2026-10-25 16:50:41,777] [    INFO] ocr_processor.py:72 - OCR page 5: 289 words
+INFO: OCR page 6: 59 words
+[2026-10-25 16:50:45,439] [    INFO] ocr_processor.py:72 - OCR page 6: 59 words
+INFO: OCR used (6 pages, 1444 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4917.pdf
+[2026-10-25 16:50:45,440] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1444 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4917.pdf
+
+LHC:  43%|████▎     | 44/103 [55:41<34:21, 34.94s/it]INFO: OCR page 1: 230 words
+[2026-10-25 16:50:59,886] [    INFO] ocr_processor.py:72 - OCR page 1: 230 words
+INFO: OCR page 2: 244 words
+[2026-10-25 16:51:07,760] [    INFO] ocr_processor.py:72 - OCR page 2: 244 words
+INFO: OCR page 3: 259 words
+[2026-10-25 16:51:16,293] [    INFO] ocr_processor.py:72 - OCR page 3: 259 words
+INFO: OCR page 4: 276 words
+[2026-10-25 16:51:24,298] [    INFO] ocr_processor.py:72 - OCR page 4: 276 words
+INFO: OCR page 5: 273 words
+[2026-10-25 16:51:32,182] [    INFO] ocr_processor.py:72 - OCR page 5: 273 words
+INFO: OCR page 6: 216 words
+[2026-10-25 16:51:38,695] [    INFO] ocr_processor.py:72 - OCR page 6: 216 words
+INFO: OCR used (6 pages, 1522 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5040.pdf
+[2026-10-25 16:51:38,696] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (6 pages, 1522 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5040.pdf
+
+LHC:  44%|████▎     | 45/103 [56:34<39:05, 40.43s/it]INFO: OCR page 1: 228 words
+[2026-10-25 16:51:50,167] [    INFO] ocr_processor.py:72 - OCR page 1: 228 words
+INFO: OCR page 2: 279 words
+[2026-10-25 16:51:57,360] [    INFO] ocr_processor.py:72 - OCR page 2: 279 words
+INFO: OCR page 3: 244 words
+[2026-10-25 16:52:04,494] [    INFO] ocr_processor.py:72 - OCR page 3: 244 words
+INFO: OCR page 4: 89 words
+[2026-10-25 16:52:09,792] [    INFO] ocr_processor.py:72 - OCR page 4: 89 words
+INFO: OCR used (4 pages, 856 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5046.pdf
+[2026-10-25 16:52:09,793] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 856 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5046.pdf
+
+LHC:  45%|████▍     | 46/103 [57:05<35:44, 37.63s/it]INFO: OCR page 1: 178 words
+[2026-10-25 16:52:22,705] [    INFO] ocr_processor.py:72 - OCR page 1: 178 words
+INFO: OCR page 2: 189 words
+[2026-10-25 16:52:30,078] [    INFO] ocr_processor.py:72 - OCR page 2: 189 words
+INFO: OCR page 3: 189 words
+[2026-10-25 16:52:37,398] [    INFO] ocr_processor.py:72 - OCR page 3: 189 words
+INFO: OCR page 4: 193 words
+[2026-10-25 16:52:44,119] [    INFO] ocr_processor.py:72 - OCR page 4: 193 words
+INFO: OCR page 5: 29 words
+[2026-10-25 16:52:48,089] [    INFO] ocr_processor.py:72 - OCR page 5: 29 words
+INFO: OCR used (5 pages, 798 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5167.pdf
+[2026-10-25 16:52:48,089] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 798 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5167.pdf
+
+LHC:  46%|████▌     | 47/103 [57:44<35:19, 37.84s/it]INFO: OCR page 1: 247 words
+[2026-10-25 16:53:02,148] [    INFO] ocr_processor.py:72 - OCR page 1: 247 words
+INFO: OCR page 2: 260 words
+[2026-10-25 16:53:11,499] [    INFO] ocr_processor.py:72 - OCR page 2: 260 words
+INFO: OCR page 3: 213 words
+[2026-10-25 16:53:19,160] [    INFO] ocr_processor.py:72 - OCR page 3: 213 words
+INFO: OCR used (3 pages, 732 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4911.pdf
+[2026-10-25 16:53:19,161] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 732 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4911.pdf
+
+LHC:  47%|████▋     | 48/103 [58:15<32:48, 35.79s/it]INFO: OCR page 1: 175 words
+[2026-10-25 16:53:31,788] [    INFO] ocr_processor.py:72 - OCR page 1: 175 words
+INFO: OCR page 2: 274 words
+[2026-10-25 16:53:40,721] [    INFO] ocr_processor.py:72 - OCR page 2: 274 words
+INFO: OCR page 3: 323 words
+[2026-10-25 16:53:49,990] [    INFO] ocr_processor.py:72 - OCR page 3: 323 words
+INFO: OCR page 4: 282 words
+[2026-10-25 16:53:58,944] [    INFO] ocr_processor.py:72 - OCR page 4: 282 words
+INFO: OCR page 5: 287 words
+[2026-10-25 16:54:08,275] [    INFO] ocr_processor.py:72 - OCR page 5: 287 words
+INFO: OCR page 6: 294 words
+[2026-10-25 16:54:16,190] [    INFO] ocr_processor.py:72 - OCR page 6: 294 words
+INFO: OCR page 7: 245 words
+[2026-10-25 16:54:24,259] [    INFO] ocr_processor.py:72 - OCR page 7: 245 words
+INFO: OCR page 8: 304 words
+[2026-10-25 16:54:31,604] [    INFO] ocr_processor.py:72 - OCR page 8: 304 words
+INFO: OCR page 9: 305 words
+[2026-10-25 16:54:39,820] [    INFO] ocr_processor.py:72 - OCR page 9: 305 words
+INFO: OCR page 10: 287 words
+[2026-10-25 16:54:48,058] [    INFO] ocr_processor.py:72 - OCR page 10: 287 words
+INFO: OCR page 11: 222 words
+[2026-10-25 16:54:56,410] [    INFO] ocr_processor.py:72 - OCR page 11: 222 words
+INFO: OCR used (11 pages, 3042 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4923.pdf
+[2026-10-25 16:54:56,412] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (11 pages, 3042 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4923.pdf
+
+LHC:  48%|████▊     | 49/103 [59:52<48:50, 54.27s/it]INFO: OCR page 1: 161 words
+[2026-10-25 16:55:05,660] [    INFO] ocr_processor.py:72 - OCR page 1: 161 words
+INFO: OCR page 2: 293 words
+[2026-10-25 16:55:13,842] [    INFO] ocr_processor.py:72 - OCR page 2: 293 words
+INFO: OCR page 3: 124 words
+[2026-10-25 16:55:19,722] [    INFO] ocr_processor.py:72 - OCR page 3: 124 words
+INFO: OCR used (3 pages, 590 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4908.pdf
+[2026-10-25 16:55:19,722] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 590 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC4908.pdf
+
+LHC:  49%|████▊     | 50/103 [1:00:15<39:42, 44.95s/it]INFO: Pausing 15s after 50 requests to sys.lhc.gov.pk
+[2026-10-25 16:55:23,530] [    INFO] http_client.py:154 - Pausing 15s after 50 requests to sys.lhc.gov.pk
+INFO: OCR page 1: 222 words
+[2026-10-25 16:55:45,719] [    INFO] ocr_processor.py:72 - OCR page 1: 222 words
+INFO: OCR page 2: 239 words
+[2026-10-25 16:55:50,467] [    INFO] ocr_processor.py:72 - OCR page 2: 239 words
+INFO: OCR used (2 pages, 469 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5114.pdf
+[2026-10-25 16:55:50,468] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (2 pages, 469 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5114.pdf
+
+LHC:  50%|████▉     | 51/103 [1:00:46<35:14, 40.67s/it]INFO: OCR page 1: 160 words
+[2026-10-25 16:56:01,754] [    INFO] ocr_processor.py:72 - OCR page 1: 160 words
+INFO: OCR page 2: 223 words
+[2026-10-25 16:56:09,024] [    INFO] ocr_processor.py:72 - OCR page 2: 223 words
+INFO: OCR page 3: 279 words
+[2026-10-25 16:56:17,819] [    INFO] ocr_processor.py:72 - OCR page 3: 279 words
+INFO: OCR page 4: 147 words
+[2026-10-25 16:56:23,052] [    INFO] ocr_processor.py:72 - OCR page 4: 147 words
+INFO: OCR used (4 pages, 825 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5250.pdf
+[2026-10-25 16:56:23,053] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 825 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5250.pdf
+
+LHC:  50%|█████     | 52/103 [1:01:18<32:31, 38.26s/it]INFO: OCR page 1: 216 words
+[2026-10-25 16:56:33,284] [    INFO] ocr_processor.py:72 - OCR page 1: 216 words
+INFO: OCR page 2: 237 words
+[2026-10-25 16:56:41,253] [    INFO] ocr_processor.py:72 - OCR page 2: 237 words
+INFO: OCR used (2 pages, 461 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5053.pdf
+[2026-10-25 16:56:41,253] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (2 pages, 461 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5053.pdf
+
+LHC:  51%|█████▏    | 53/103 [1:01:37<26:51, 32.23s/it]INFO: OCR page 1: 212 words
+[2026-10-25 16:56:51,900] [    INFO] ocr_processor.py:72 - OCR page 1: 212 words
+INFO: OCR page 2: 293 words
+[2026-10-25 16:56:59,209] [    INFO] ocr_processor.py:72 - OCR page 2: 293 words
+INFO: OCR page 3: 279 words
+[2026-10-25 16:57:06,974] [    INFO] ocr_processor.py:72 - OCR page 3: 279 words
+INFO: OCR page 4: 87 words
+[2026-10-25 16:57:12,530] [    INFO] ocr_processor.py:72 - OCR page 4: 87 words
+INFO: OCR used (4 pages, 887 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5156.pdf
+[2026-10-25 16:57:12,531] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (4 pages, 887 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5156.pdf
+
+LHC:  52%|█████▏    | 54/103 [1:02:08<26:05, 31.95s/it]INFO: OCR page 1: 227 words
+[2026-10-25 16:57:24,559] [    INFO] ocr_processor.py:72 - OCR page 1: 227 words
+INFO: OCR page 2: 243 words
+[2026-10-25 16:57:32,727] [    INFO] ocr_processor.py:72 - OCR page 2: 243 words
+INFO: OCR page 3: 211 words
+[2026-10-25 16:57:40,022] [    INFO] ocr_processor.py:72 - OCR page 3: 211 words
+INFO: OCR used (3 pages, 693 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5247.pdf
+[2026-10-25 16:57:40,024] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (3 pages, 693 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5247.pdf
+
+LHC:  53%|█████▎    | 55/103 [1:02:35<24:29, 30.61s/it]INFO: OCR page 1: 210 words
+[2026-10-25 16:57:52,491] [    INFO] ocr_processor.py:72 - OCR page 1: 210 words
+INFO: OCR page 2: 261 words
+[2026-10-25 16:57:59,510] [    INFO] ocr_processor.py:72 - OCR page 2: 261 words
+INFO: OCR page 3: 237 words
+[2026-10-25 16:58:07,704] [    INFO] ocr_processor.py:72 - OCR page 3: 237 words
+INFO: OCR page 4: 302 words
+[2026-10-25 16:58:15,688] [    INFO] ocr_processor.py:72 - OCR page 4: 302 words
+INFO: OCR page 5: 41 words
+[2026-10-25 16:58:19,552] [    INFO] ocr_processor.py:72 - OCR page 5: 41 words
+INFO: OCR used (5 pages, 1071 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5016.pdf
+[2026-10-25 16:58:19,553] [    INFO] 01_scrape_court_judgments.py:159 - OCR used (5 pages, 1071 words): 
+https://sys.lhc.gov.pk/appjudgments/2019LHC5016.pdf
+
+LHC:  54%|█████▍    | 56/103 [1:03:15<26:04, 33.29s/it]INFO: OCR page 1: 214 words
+[2026-10-25 16:58:31,599] [    INFO] ocr_processor.py:72 - OCR page 1: 214 words

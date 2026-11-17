@@ -1,0 +1,1298 @@
+﻿.\.venv\Scripts\python.exe : WARNING: Priority Acts not found on Pakistan Code: West Pakistan Urban Rent Restriction 
+Ordinance 1959; Consumer Protection Act 2019; Personal Data Protection Act 2023
+At line:1 char:302
++ ... tch {} } }; .\.venv\Scripts\python.exe -W ignore scripts\02_scrape_st ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: Priori...ection Act 2023:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+============================================================
+PakLex - Statutory sections (Pakistan Code)
+============================================================
+Resuming from previous session: 968 URLs already completed
+Loaded 1017 Act URLs from data\act_urls.json
+Acts queued: 1017
+
+Acts:   0%|          | 0/1017 [00:00<?, ?it/s]INFO: Skipped Agricultural Development Bank Ordinance 1961 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:   4%|▍         | 43/1017 [00:04<01:36, 10.06it/s]INFO: Skipped Arbitration (Protocol And Convention Act 1923 
+(valid 25-03-10 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:   7%|▋         | 69/1017 [00:11<02:53,  5.47it/s]INFO: Skipped Banking Companies (Recovery of Loans Advances 
+Credits and Finances)Act 1997 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:   8%|▊         | 86/1017 [00:18<03:54,  3.98it/s]INFO: Skipped Capital Issues(Continuance of Control)Act 1947 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  11%|█         | 114/1017 [00:25<03:50,  3.91it/s]INFO: Skipped Carriage By Air(International Convention)Act No. 
+IX of 1966 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  12%|█▏        | 118/1017 [00:32<05:20,  2.81it/s]INFO: Skipped Carriage By Air(Supplementary Convention) Act 
+1968 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  12%|█▏        | 119/1017 [00:37<07:23,  2.02it/s]INFO: Skipped Central Excises And Salt Act 1944: repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  12%|█▏        | 127/1017 [00:44<08:37,  1.72it/s]INFO: Skipped Control of Shipping Ordinance 1959 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  17%|█▋        | 168/1017 [00:51<04:28,  3.16it/s]INFO: Skipped Dangerous Drugs(Act II-1930) (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  20%|█▉        | 200/1017 [00:59<03:57,  3.44it/s]ERROR: Act failed: Defence Industrial Production and 
+Regulatory Authority of Pakistan Ordinance 2026 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tpbw%3D%3D-sg-jjjjjjjjjjjjj): no sections 
+recognised in PDF
+
+Acts:  20%|██        | 206/1017 [01:07<05:17,  2.55it/s]INFO: Skipped Ehtesab Act 1997 (Repealed): repealed: Pakistan 
+Code publishes only a 'law has been repealed' notice
+
+Acts:  24%|██▎       | 240/1017 [01:14<04:08,  3.12it/s]INFO: Skipped Employment of Children Act 1938 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  25%|██▍       | 253/1017 [01:21<04:29,  2.83it/s]INFO: Skipped Equity Participation Fund Ordinance 1970 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  26%|██▌       | 262/1017 [01:28<05:26,  2.31it/s]INFO: OCR used for statute: Federal Court Act 2014 (Repealed)
+[2026-10-25 02:56:32,110] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: Federal Court Act 2014 
+(Repealed)
+
+                                                        
+
+Acts:  26%|██▌       | 262/1017 [01:56<05:26,  2.31it/s]
+Acts:  29%|██▊       | 291/1017 [01:56<07:57,  1.52it/s]INFO: Skipped General Statistics Act 1975 (Repealed by Act XIV 
+of 2011 s.63 w.e.f (31-05-2011)) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:56:49,097] [    INFO] 02_scrape_statutes.py:385 - Skipped General Statistics Act 1975 (Repealed by Act 
+XIV of 2011 s.63 w.e.f (31-05-2011)) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' 
+notice
+
+Acts:  33%|███▎      | 335/1017 [02:04<04:49,  2.35it/s]INFO: OCR used for statute: House Building Finance Corporation 
+Act 2018 (Repealed)
+[2026-10-25 02:56:54,829] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: House Building Finance 
+Corporation Act 2018 (Repealed)
+
+                                                        
+
+Acts:  33%|███▎      | 335/1017 [02:18<04:49,  2.35it/s]
+Acts:  36%|███▌      | 366/1017 [02:18<04:41,  2.31it/s]INFO: Skipped Industrial Relation Ordinance 1969 (Repealed by 
+Ord.91/02 s.2 ) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:57:10,396] [    INFO] 02_scrape_statutes.py:385 - Skipped Industrial Relation Ordinance 1969 (Repealed 
+by Ord.91/02 s.2 ) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  37%|███▋      | 381/1017 [02:25<04:42,  2.25it/s]INFO: Skipped Insurance Act 1938 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:57:17,304] [    INFO] 02_scrape_statutes.py:385 - Skipped Insurance Act 1938 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  39%|███▊      | 394/1017 [02:32<04:46,  2.17it/s]INFO: Skipped Islamabad Capital Territory Local Government 
+Ordinance 2002 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:57:23,833] [    INFO] 02_scrape_statutes.py:385 - Skipped Islamabad Capital Territory Local Government 
+Ordinance 2002 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  41%|████      | 417/1017 [02:38<04:02,  2.48it/s]INFO: OCR used for statute: Jute Ordinance 1983 (Repealed)
+[2026-10-25 02:57:30,794] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: Jute Ordinance 1983 (Repealed)
+
+                                                        
+
+Acts:  41%|████      | 417/1017 [02:56<04:02,  2.48it/s]
+Acts:  43%|████▎     | 442/1017 [02:56<04:48,  1.99it/s]INFO: Skipped Khushali Bank Ordinance 2000 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:57:47,491] [    INFO] 02_scrape_statutes.py:385 - Skipped Khushali Bank Ordinance 2000 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  45%|████▍     | 453/1017 [03:02<04:48,  1.95it/s]INFO: Skipped Lunacy(Act IV-1912) (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:57:54,036] [    INFO] 02_scrape_statutes.py:385 - Skipped Lunacy(Act IV-1912) (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  48%|████▊     | 486/1017 [03:09<03:21,  2.64it/s][2026-10-25 02:58:00,913] [   DEBUG] http_client.py:225 - HTTP 
+404 not found: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+ERROR: PDF download failed: https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+[2026-10-25 02:58:00,914] [   ERROR] pdf_extractor.py:75 - PDF download failed: 
+https://pakistancode.gov.pk/pdffiles/administrator3a905072090c7de7a69b842bc3f73df3.pdf
+ERROR: Act failed: Marriage Functions (Ostentatious Displays) Ordinance 1999 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): PDF download failed
+[2026-10-25 02:58:00,914] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Marriage Functions (Ostentatious 
+Displays) Ordinance 1999 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUbA%3D%3D-sg-jjjjjjjjjjjjj): 
+PDF download failed
+
+Acts:  49%|████▊     | 495/1017 [03:16<03:46,  2.31it/s]INFO: OCR used for statute: Martial Law Regulation No. 60 Act 
+1989 (Repealed)
+[2026-10-25 02:58:08,854] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: Martial Law Regulation No. 60 
+Act 1989 (Repealed)
+
+                                                        
+
+Acts:  49%|████▊     | 495/1017 [03:32<03:46,  2.31it/s]
+Acts:  49%|████▉     | 499/1017 [03:32<06:20,  1.36it/s]INFO: Skipped Merchant Shipping Act 1923 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:58:23,585] [    INFO] 02_scrape_statutes.py:385 - Skipped Merchant Shipping Act 1923 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  51%|█████     | 514/1017 [03:38<05:21,  1.56it/s]INFO: Skipped Merchant Shipping(National Colours)Act No.V-1949 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:58:29,854] [    INFO] 02_scrape_statutes.py:385 - Skipped Merchant Shipping(National Colours)Act 
+No.V-1949 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  51%|█████     | 515/1017 [03:45<06:41,  1.25it/s]INFO: Skipped Monopolies And Restrictive Trade Practices 
+(Control And Prevention Ordinance 1970(Repealed by SRO/075(1)07 dt 23/10/07 And Rep. by Ord.III of 07 s.59) 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:58:37,287] [    INFO] 02_scrape_statutes.py:385 - Skipped Monopolies And Restrictive Trade Practices 
+(Control And Prevention Ordinance 1970(Repealed by SRO/075(1)07 dt 23/10/07 And Rep. by Ord.III of 07 s.59) 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  52%|█████▏    | 525/1017 [03:52<06:25,  1.28it/s][2026-10-25 02:58:43,917] [   DEBUG] http_client.py:225 - HTTP 
+404 not found: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+ERROR: PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+[2026-10-25 02:58:43,917] [   ERROR] pdf_extractor.py:75 - PDF download failed: 
+https://pakistancode.gov.pk/pdffiles/administratorffd5200d97fd575370fa1e16d3ccd896.pdf
+ERROR: Act failed: Motor Vehicles Ordinance 1942 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+[2026-10-25 02:58:43,919] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Motor Vehicles Ordinance 1942 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJid-sg-jjjjjjjjjjjjj): PDF download failed
+
+Acts:  52%|█████▏    | 528/1017 [03:59<07:39,  1.06it/s]INFO: Skipped National Registration Act 1973 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:58:50,465] [    INFO] 02_scrape_statutes.py:385 - Skipped National Registration Act 1973 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  57%|█████▋    | 580/1017 [04:05<02:30,  2.90it/s]INFO: Skipped Oil And Gas Development Corporation Ordinance 
+1961 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:58:57,680] [    INFO] 02_scrape_statutes.py:385 - Skipped Oil And Gas Development Corporation Ordinance 
+1961 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  61%|██████    | 618/1017 [04:12<01:50,  3.60it/s]
+                                                        
+
+Acts:  61%|██████    | 618/1017 [04:22<01:50,  3.60it/s]
+Acts:  62%|██████▏   | 635/1017 [04:22<02:10,  2.94it/s]INFO: Skipped Pakistan Environmental Protection Ordinance 1983 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:59:13,007] [    INFO] 02_scrape_statutes.py:385 - Skipped Pakistan Environmental Protection Ordinance 
+1983 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  65%|██████▍   | 660/1017 [04:28<01:48,  3.28it/s]INFO: Skipped Pakistan Nuclear Safety And Radiation Protection 
+Ordinance 1984 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:59:19,211] [    INFO] 02_scrape_statutes.py:385 - Skipped Pakistan Nuclear Safety And Radiation 
+Protection Ordinance 1984 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  69%|██████▉   | 704/1017 [04:34<01:12,  4.30it/s]ERROR: Act failed: Pakistan Nursing and Midwifery Council 
+Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no 
+sections recognised in PDF
+[2026-10-25 02:59:25,597] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Pakistan Nursing and Midwifery Council 
+Ordinance 2025 (https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5tnbA%3D%3D-sg-jjjjjjjjjjjjj): no 
+sections recognised in PDF
+
+Acts:  70%|██████▉   | 707/1017 [04:40<01:36,  3.22it/s]INFO: Skipped Pakistan Standards Institution(Certification 
+Marks) Ordinance 1961 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:59:33,156] [    INFO] 02_scrape_statutes.py:385 - Skipped Pakistan Standards Institution(Certification 
+Marks) Ordinance 1961 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  71%|███████   | 718/1017 [04:48<01:52,  2.65it/s]INFO: Skipped Political Parties Act 1962 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:59:41,428] [    INFO] 02_scrape_statutes.py:385 - Skipped Political Parties Act 1962 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  73%|███████▎  | 746/1017 [04:56<01:33,  2.90it/s]ERROR: Act failed: Recusant Witnesses Act 1853 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+[2026-10-25 02:59:48,487] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Recusant Witnesses Act 1853 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bw%3D%3D-sg-jjjjjjjjjjjjj): no sections recognised in PDF
+
+Acts:  80%|████████  | 818/1017 [05:03<00:39,  5.02it/s]INFO: Skipped Removal from Service (Special Powers) Ordinance 
+2000 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 02:59:55,616] [    INFO] 02_scrape_statutes.py:385 - Skipped Removal from Service (Special Powers) 
+Ordinance 2000 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  82%|████████▏ | 829/1017 [05:10<00:47,  3.99it/s][2026-10-25 03:00:02,527] [   DEBUG] http_client.py:225 - HTTP 
+404 not found: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+ERROR: PDF download failed: https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+[2026-10-25 03:00:02,527] [   ERROR] pdf_extractor.py:75 - PDF download failed: 
+https://pakistancode.gov.pk/pdffiles/administratorb8c1fa3b5997ade7acfc53651e5b71b2.pdf
+ERROR: Act failed: Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+[2026-10-25 03:00:02,527] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Representation Of People Act 
+1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed) 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npb5w%3D-sg-jjjjjjjjjjjjj): PDF download failed
+
+Acts:  82%|████████▏ | 832/1017 [05:17<01:02,  2.96it/s]INFO: Skipped Small Business Finance Corporation Act 1972 
+(Repealed by Ord.LVI of 2001 s.14 w.e.f (01-01-02)) (Repealed): repealed: Pakistan Code publishes only a 'law has been 
+repealed' notice
+[2026-10-25 03:00:09,513] [    INFO] 02_scrape_statutes.py:385 - Skipped Small Business Finance Corporation Act 1972 
+(Repealed by Ord.LVI of 2001 s.14 w.e.f (01-01-02)) (Repealed): repealed: Pakistan Code publishes only a 'law has been 
+repealed' notice
+
+Acts:  85%|████████▌ | 869/1017 [05:24<00:40,  3.65it/s]INFO: Skipped Suppression of Terrorist Activities(Special 
+Courts Act 1975) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:00:16,314] [    INFO] 02_scrape_statutes.py:385 - Skipped Suppression of Terrorist Activities(Special 
+Courts Act 1975) (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  88%|████████▊ | 895/1017 [05:31<00:32,  3.70it/s]ERROR: Act failed: Supreme Court and High Court (Extension of 
+Jurisdiction to Federally Administered Tribal Areas) Act 2018 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised 
+in PDF
+[2026-10-25 03:00:23,630] [   ERROR] 02_scrape_statutes.py:388 - Act failed: Supreme Court and High Court (Extension 
+of Jurisdiction to Federally Administered Tribal Areas) Act 2018 
+(https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NobZc%3D-sg-jjjjjjjjjjjjj): no sections recognised 
+in PDF
+
+Acts:  88%|████████▊ | 899/1017 [05:38<00:43,  2.73it/s]INFO: Skipped Trade Marks Act 1940 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:00:29,716] [    INFO] 02_scrape_statutes.py:385 - Skipped Trade Marks Act 1940 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  90%|█████████ | 920/1017 [05:44<00:33,  2.92it/s]INFO: Skipped Trade Organizations Ordinance 1961 (Repealed): 
+repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:00:36,024] [    INFO] 02_scrape_statutes.py:385 - Skipped Trade Organizations Ordinance 1961 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  91%|█████████ | 923/1017 [05:51<00:42,  2.22it/s]INFO: OCR used for statute: Transfer of Railways Ordinance 2025
+[2026-10-25 03:00:43,902] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: Transfer of Railways Ordinance 
+2025
+
+                                                        
+
+Acts:  91%|█████████ | 923/1017 [06:55<00:42,  2.22it/s]
+Acts:  92%|█████████▏| 931/1017 [06:55<02:42,  1.89s/it]INFO: Skipped University Grants Commission Act 1974 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:01:46,398] [    INFO] 02_scrape_statutes.py:385 - Skipped University Grants Commission Act 1974 
+(Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  93%|█████████▎| 941/1017 [07:01<01:58,  1.56s/it]INFO: Skipped Wealth-Tax Act 1963 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:01:53,354] [    INFO] 02_scrape_statutes.py:385 - Skipped Wealth-Tax Act 1963 (Repealed): repealed: 
+Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts:  94%|█████████▍| 955/1017 [07:08<01:14,  1.20s/it]INFO: OCR used for statute: West Pakistan Juvenile Smoking Act 
+2018 (Repealed)
+[2026-10-25 03:01:59,120] [    INFO] 02_scrape_statutes.py:306 - OCR used for statute: West Pakistan Juvenile Smoking 
+Act 2018 (Repealed)
+
+                                                        
+
+Acts:  94%|█████████▍| 955/1017 [07:22<01:14,  1.20s/it]
+Acts:  96%|█████████▋| 980/1017 [07:22<00:33,  1.10it/s]INFO: Skipped provincial small cause courts(Act IX-1887w.e.f 
+15-07-04 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+[2026-10-25 03:02:13,118] [    INFO] 02_scrape_statutes.py:385 - Skipped provincial small cause courts(Act 
+IX-1887w.e.f 15-07-04 (Repealed): repealed: Pakistan Code publishes only a 'law has been repealed' notice
+
+Acts: 100%|██████████| 1017/1017 [07:28<00:00,  1.87it/s]
+Acts: 100%|██████████| 1017/1017 [07:28<00:00,  2.27it/s]
+  Federal Court Act 2014 (Repealed): 2 sections
+  House Building Finance Corporation Act 2018 (Repealed): 2 sections
+  Jute Ordinance 1983 (Repealed): 2 sections
+  Martial Law Regulation No. 60 Act 1989 (Repealed): 1 sections
+  Pakistan Arms Ordinance 1965: 30 sections
+  Transfer of Railways Ordinance 2025: 6 sections
+  West Pakistan Juvenile Smoking Act 2018 (Repealed): 1 sections
+
+============================================================
+STATUTE EXTRACTION COMPLETE
+============================================================
+Total sections collected: 28844
+Acts covered:             975
+
+Per Act section counts:
+  Code of Civil Procedure 1908                                   819
+  Pakistan Penal Code 1860                                       613
+  Pakistan Merchant Shipping Ordinance 2001                      575
+  Code of Criminal Procedure 1898                                517
+  Companies Act 2017                                             517
+  Succession Act 1925                                            394
+  Income Tax Ordinance 2001                                      377
+  Cantonments Act 1924                                           327
+  Cantonments Ordinance 2002                                     291
+  Elections Act 2017                                             243
+  Customs Act 1969                                               222
+  Pakistan Army Act 1952                                         212
+  Pakistan Air Force Act 1953                                    199
+  Contract Act 1872                                              197
+  Police Order 2002                                              188
+  West Pakistan Land-Revenue Act 1967                            185
+  Securities Act 2015                                            178
+  Pakistan Navy Ordinance 1961                                   168
+  Qanun-e-Shahadat Order 1984                                    166
+  Banking Companies Ordinance 1962                               156
+  Pakistan Civil Aviation Act 2023                               155
+  Negotiable Instruments Act 1881                                154
+  Trade Marks Ordinance 2001                                     146
+  Transfer of Property Act 1882                                  143
+  Provincial Motor Vehicles Ordinance 1965                       141
+  Islamabad Capital Territory Local Government Act 2015          136
+  Insolvancy (Karachi Division) Act 1909                         131
+  Futures Market Act 2016                                        124
+  Capital Territory Local Government Ordinance 1979              122
+  Railways Act 1890                                              115
+  Islamabad Capital Territory Trust Act 2020                     112
+  Factories Act 1934                                             110
+  National Highways Safety Ordinance 2000                        109
+  Sind Co-operative Societies Act 1925                           108
+  Patents Ordinance 2000                                         105
+  Copyright Ordinance 1962                                        99
+  Trust Act 1882                                                  98
+  Marine Insurance Act 2018                                       97
+  Registration Act 1908                                           96
+  Inland Mechanically Propelled Vessels Act 1917                  93
+  Industrial Relations Act 2012                                   93
+  Christian Marriage Act 1872                                     91
+  Provincial Insolvency Act 1920                                  89
+  Dekkhan Agriculturists Relief Act 1879                          89
+  Karachi Port Trust Act 1886                                     89
+  Forest Act 1927                                                 89
+  Securities and Exchange Commission of Pakistan Act 1997         89
+  Islamabad Real Estate (Regulation and Development) Act 2020     87
+  Senate Act 1975 (Repeal by No.F.8(9)/2017 dated 23-10-2017)     85
+  Provincial Employees' Social Security Ordinance 1965            84
+  Legal Practitioners and Bar Councils Act 1973                   84
+  Post Office Act 1898                                            83
+  Control of Narcotic Substances Act 1997                         83
+  Stamp Act 1899                                                  82
+  Prevention of Electronic Crimes Act 2016                        81
+  Anti-Dumping Duties Act 2015                                    81
+  Regulation of Generation Transmission and Distribution of Electric Power Act 1997    81
+  Employees' Social Insurance Ordinance 1962                      81
+  Industrial Relations Act 2008                                   80
+  Canal and Drainage Act 1873                                     77
+  Anti-Dumping Duties Ordinance 2000                              77
+  Gwadar Port Authority Ordinance 2002                            77
+  Port Qasim Authority Act 1973                                   75
+  Arbitration (International Investment Disputes) Act 2011        75
+  Partnership Act 1932                                            75
+  Virtual Assets Act 2026                                         75
+  Pakistan Airports Authority Act 2023                            74
+  Payment Systems and Electronic Fund Transfers Act 2007          73
+  Ports Act 1908                                                  72
+  Financial Institutions (Secured Transactions) Act 2016          70
+  Electricity Act 1910                                            68
+  Sale of Goods Act 1930                                          67
+  Easements Act 1882                                              65
+  Divorce Act 1869                                                64
+  Competition Act 2010                                            62
+  Trade Dispute Resolution Act 2022                               62
+  Anti-Money Laundering Act 2010                                  62
+  State Bank of Pakistan Act 1956                                 62
+  Excise Duty on Minerals (Labour Welfare) Act 1967               61
+  Naya Pakistan Housing and Development Authority Act 2020        61
+  Administrator General's Act 1913                                61
+  Mental Health Ordinance 2001                                    60
+  Pakistan Nuclear Regulatory Authority Ordinance 2001            60
+  Prisons Act 1894                                                60
+  Limited Liability Partnership Act 2017                          58
+  Cooperative Farming Act 1976                                    57
+  Pakistan Medical and Dental Council Act 2022                    57
+  Establishment of the Federal Bank for Cooperatives and Regulation of cooperative Banking Act 1977    57
+  National and Provincial Assemblies (Elections to Reserved Seats) Act 1976    57
+  King Hamad University of Nursing and Associated Medical Sciences Act 2025    56
+  Parsi Marriage and Divorce Act 1936                             55
+  Geographical Indications (Registration and Protection) Act 2020    55
+  Quaid-e-Azam University Act 1973                                55
+  Pakistan Land Port Authority Act 2025                           55
+  Land Acquisition Act 1894                                       55
+  Pakistan Insurance Corporation Act 1952                         54
+  Guardians and Wards Act 1890                                    53
+  Specific Relief Act 1877                                        53
+  Pakistan Nursing and Midwifery Council Act 2026                 52
+  Pakistan Sovereign Wealth Fund Act 2023                         52
+  Prevention of Smuggling Act 1977                                52
+  Companies Ordinance 1984                                        52
+  Mines Act 1923                                                  52
+  Akhuwat Institute Kasur Act 2026                                51
+  Life Insurance (Nationalisation) Order 1972                     51
+  Islamabad Healthcare Regulation Act 2018                        51
+  Public Finance Management Act 2019                              50
+  National Database and Registration Authority Ordinance 2000     50
+  Pakistan Medical Commission Act 2020 (Repealed by Act no. IV of 2023 section 51 )    50
+  Countervailing Duties Ordinance 2001                            50
+  Co-operative Societies Act 1912                                 50
+  Oil and Gas Regulatory Authority Ordinance 2002                 49
+  Tramways Act 1886                                               49
+  Plant Breeders´ Rights Act 2016                                 49
+  Women's University Ordinance 1985                               49
+  Privatization Commission Ordinance 2000                         49
+  Pakistan Institute of Research and Registration of Quality Assurance Act 2023    48
+  Smart Institute of Science and Technology Act 2022              48
+  National Disaster Management Act 2010                           48
+  Arbitration Act 1940                                            48
+  Police Act 1861                                                 48
+  Court-Fees Act 1870                                             48
+  Drug Regulatory Authority Act 2012                              48
+  National Institute of Technology Act 2025                       47
+  Islamabad Capital Territory Food Safety Act 2021                47
+  Modaraba Companies and Modaraba (Floatation and Control) Ordinance 1980    46
+  COMSATS University Islamabad Act 2018                           46
+  International Institute of Science Arts and Technology Act 2022    46
+  Industrial Relations Ordinance 2002                             46
+  Ibadat International University Islamabad Act 2021              46
+  Electronic Transactions Ordinance 2002                          46
+  Employees' Old-Age Benefits Act 1976                            46
+  Press Newspapers News Agencies and Books Registration Ordinance 2002    46
+  Daanish University Islamabad Act 2026                           45
+  Degree Awarding Status to Dawood College of Engineering and Technology Karachi Act 2010    45
+  Institute For Art and Culture Act 2018                          45
+  House Building Finance Corporation Act 1952                     45
+  Workmen's Compensation Act 1923                                 45
+  Kalam Bibi International Women Institute Bannu Act 2023         45
+  Export-Import Bank of Pakistan Act 2022                         45
+  Nippon Institute of Advanced Sciences Act 2026                  45
+  Pakistan Institute of Development Economics Act 2010            45
+  Federal Universities Ordinance 2002                             45
+  Air University Ordinance 2002                                   44
+  NFC Institute of Engineering and Technology Multan Act 2012     44
+  Works of Defence Act 1903                                       44
+  Al-Karam International Institute Act 2021                       44
+  University of Islamabad Act 2021                                44
+  Tea Plantations Labour Ordinance 1962                           44
+  Pakistan Institute of Fashion and Design Act 2011               44
+  Telegraphs Act 1885                                             44
+  Islamabad Wildlife (Protection Preservation Conservation and Management) Ordinance 1979 (Repealed by Act no. XVI of 2024 section 41 )    44
+  Health Services Academy (Restructuring) Act 2018                44
+  Ghurki Institute of Science and Technology Act 2026             44
+  National Accountability Ordinance 1999                          43
+  Chartered Accountant Ordinance 1961                             43
+  Federal Urdu University of Arts Sciences and Technology Islamabad Ordinance 2002    43
+  Countervailing Duties Act 2015                                  43
+  National Excellence Institute Act 2025                          43
+  Pakistan Air Safety Investigation Act 2023                      43
+  Institute of Space Technology Act 2010                          43
+  Investigation for fair Trial Act 2013                           43
+  Institute of Management Sciences and Technology Act 2026        43
+  National College of Arts Institute Act 2021                     43
+  Shaheed Zulfiqar Ali Bhutto Medical University Islamabad Act 2013    43
+  PAF Air War College Institute Act 2021                          43
+  Corporate Rehabilitation Act 2018                               43
+  National Defense University Act 2011                            42
+  Shifa Tameer-e-Millat University Act 2012                       42
+  National Agri-trade and Food Safety Authority Act 2026          42
+  Allied Health Professionals Council Act 2022                    42
+  Small Claims and Minor Offences Courts Ordinance 2002           42
+  Islamabad Nature Conservation and Wildlife Management Act 2024    42
+  Cantonments Local Government (Elections) Ordinance 2002         42
+  Islamabad Capital Territory Agricultural Produce Markets Ordinance 2002    41
+  Seed Act 1976                                                   41
+  Allama Iqbal Open University Act 1974                           41
+  Pakistan Halal Authority Act 2016                               41
+  Institute Of Science And Technology Bahawalpur Act 2018         41
+  Securities and Exchange Ordinance 1969                          41
+  Special Technology Zones Authority Act 2021                     40
+  Federal Excise Act 2005                                         40
+  Small and Medium Exterprises Development Authority Ordinance 2002    40
+  Corporate Industrial Restructuring Corporation Ordinance 2000    40
+  Establishment of the Office of Wafaqi Mohtasib (Ombudsman) Order 1983    40
+  Federal Ziauddin University Act 2024                            39
+  Establishment of the Office of Federal Tax Ombudsman Ordinance 2000    39
+  Sindh Incumbered Estates Act 1896                               39
+  Ferries Act 1878                                                39
+  Trade Development authority of Pakistan Act 2013                39
+  Bahria University Ordinance 2000                                39
+  Antiquities Act 1975                                            39
+  Dar-ul-Madina International University Islamabad Act 2013       39
+  Capital University of Science and Technology Act 2015           38
+  Boilers and Pressure Vessels Ordinance 2002                     38
+  Pakistan Global Institute Act 2023                              38
+  National University of Pakistan Act 2023                        38
+  Investment Corporation of Pakistan Ordinance 1966               37
+  Hydrogenated Vegetable Oil Industry (Control and Development) Act 1973    37
+  Central Depositories Act 1997                                   37
+  Public Private Partnership Authority Act 2017                   37
+  Foreign Exchange Regulation Act 1947                            37
+  Virtual University Ordinance 2002                               36
+  Intellectual Property Organization of Pakistan Act 2012         36
+  Punjab Laws Act 1872                                            36
+  Provincial Industrial Development Corporation (West Pakistan) Ordinance 1962    36
+  Islamabad Capital Territory Domestic Workers Act 2022           36
+  National University of Modern Languages Ordinance 2000          36
+  Boilers Act 1923                                                36
+  ICT Rights of Persons with Disability Act 2020                  36
+  Registered Designs Ordinance 2000                               36
+  Trade Organizations Act 2013                                    36
+  Arms Act 1878                                                   36
+  South Asian Strategic Stability Institute University Islamabad Act 2013    35
+  Cost and Management Accountants Act 1966                        35
+  Cantonments Pure Food Act 1966                                  35
+  Official Trustee's Act 1913                                     35
+  My University Islamabad Act 2013                                35
+  Births Deaths and Marriages Registration Act 1886               35
+  West Pakistan Shops and Establishments Ordinance 1969           35
+  Cannabis Control and Regulatory Authority Act 2024              35
+  Board of Investment Ordinance 2001                              35
+  Private Power and Infrastructure Board Act 2012                 35
+  THE MARKETING OF PETROLEUM PRODUCTS (FEDERAL CONTROL) ACT 1974    35
+  National Institute of Health (Re-organization) Act 2021         34
+  National Commission for Minorities Rights Act 2025              34
+  Cantonments Rent Restriction Act 1963                           34
+  Prisoners Act 1900                                              34
+  Pakistan Maritime Zones Act 2023                                34
+  Cantonments (House-Accommodation) Act 1923                      34
+  Tea (Control of Prices Distribution and Movement) Ordinance 1960    34
+  Pakistan Agricultural Research Council Ordinance 1981           34
+  Pakistan Electronic Media Regulatory Authority Ordinance 2002    34
+  National Bank of Pakistan Ordinance 1949                        34
+  Pakistan Council of Architects and Town Planners Ordinance 1983    34
+  Pharmacy Act 1967                                               34
+  Pakistan Nursing Council Act 1973 (Repealed by Act No. XXXVII of 2026 s. 53 )    34
+  Microfinance Institutions Ordinance 2001                        33
+  Pakistan Environmental Protection Act 1997                      33
+  Petroleum Act 1934                                              33
+  Land Reforms Act 1977                                           33
+  National Commission for Human Rights Act 2012                   33
+  Listed Companies (Substantial Acquisition of Voting Shares and Takes-Overs) Ordinance 2002    33
+  Tea Ordinance 1959                                              33
+  Deposit Protection Corporation Act 2016                         33
+  Sales Tax Act 1990                                              33
+  Anti-Rape (Investigation and Trial) Act 2021                    33
+  The International Islamic Institute for Peace Act 2024          33
+  Korangi Fisheries Harbour Authority Ordinance 1982              33
+  Prohibition (Enforcement of Hadd) Order 1979                    33
+  Pakistan Standards and Quality Control Authority Act 1996       33
+  Electoral Rolls Act 1974(Repeal by No.F.8(9)/2017 dated 23-10-2017)    33
+  Pakistan Water and Power Development Authority Act 1958         32
+  Federal Government Employees Housing Authority Act 2020         32
+  Agricultural Pesticides Ordinance 1971                          32
+  Civil Servants Act 1973                                         32
+  Islamabad Capital Territory Child Protection Act 2018           31
+  Limitation Act 1908                                             31
+  General Clauses Act 1897                                        31
+  Gas (Theft Control and Recovery) Act. 2016                      31
+  Abandoned Properties (Management) Act 1975                      31
+  Regional Development Finance Corporation Ordinance 1985(Repeal by ord.LVi of 2001 s.14 )    31
+  Pakistan Postal Services Management Board Ordinance 2002        31
+  Hajj and Umrah (Regulation) Act 2024                            31
+  Chemical Weapons Convention Implementation Ordinance 2000       31
+  National University of Medical Sciences Act 2015                31
+  Hyderabad Institute for Technology and Management Sciences Act 2021    31
+  Special Economic Zones Act 2012                                 31
+  Earthquake Reconstruction and Rehabilitation Authority Act 2011    31
+  National Tariff Commission Act 2015                             31
+  West Pakistan Consolidation of Holdings Ordinance 1960          31
+  West Pakistan Fisheries Ordinance 1961                          30
+  Financial Institutions (Recovery of Finances) Ordinance 2001    30
+  Railway Regulatory Authority Ordinance 2002                     30
+  National Logistics Corporation Act 2023                         30
+  Foundation University Ordinance 2002                            30
+  Pakistan Arms Ordinance 1965                                    30
+  Weights and Measures (International System) Act 1967            30
+  Pakistan Council of Research in Water Resources Act 2007        29
+  Frontier Corps Ordinance 1959                                   29
+  Right to Free and Compulsory Education Act 2012                 29
+  Right of Access to Information Act 2017                         29
+  Reformatory Schools Act 1897                                    29
+  Banks (Nationalization) Act 1974                                29
+  Public Debt Act 1944                                            29
+  Karachi Rent Restriction Act 1953                               29
+  Islamabad Capital Territory Charities Registration regulation and Facilitation Act 2021    29
+  Islamabad Capital Territory Waqf Properties Act 2020            29
+  Public Procurement Regulatory Authority Ordinance 2002          29
+  Pakistan Trade Control of Wiled Fauna and Flora Act 2012        29
+  Riphah International University Ordinance 2002                  29
+  National Institute of Oceanography Act 2007                     29
+  National Insurance Corporation Act 1976(Repeal by ord.37 of 200 s.9(when notified))    29
+  West Pakistan Civil Courts Ordinance 1962                       29
+  Evacuee Trust Properties (Management and Disposal) Act 1975     29
+  National Information Technology Board Act 2022                  29
+  China Pakistan Economic Corridor Authority Act 2021             28
+  Federal Medical Teaching Institutes Act 2021                    28
+  Federal Employees Benevolent Fund and Group Insurance Act 1969    28
+  Islamabad Capital Territory Senior Citizens Act 2021            28
+  Cattle-trespass Act 1871                                        28
+  National Energy Efficiency and Conservation Act 2016            28
+  Pakistan Medical And Dental Council Ordinance 1962 (Repealed by Act no. XXXIII of 2020 section 50    28
+  Terrorist Affected Areas (Special Courts) Act 1992              28
+  Export Processing Zones Authority Ordinance 1980                28
+  COMSATS Institute of Information Technology Ordinance 2000      28
+  Pakistan National Accreditation Council Act 2017                27
+  National University of Science and Technology Act 1997          27
+  West Pakistan Vagrancy Ordinance 1958                           27
+  Islamabad Rent Restriction Ordinance 2001                       27
+  Alternative Dispute Resolution Act 2017                         27
+  Protection of Pakistan Act 2014                                 27
+  Securities Act 1920                                             27
+  Pakistan Rangers Ordinance 1959                                 27
+  Pakistan Citizenship Act 1951                                   27
+  Stock Exchange (Corporatisation Demutualization and Integration) Act 2012    26
+  Pakistan Bait-ul-Maal Act 1991                                  26
+  National Forensics Agency Act 2024                              26
+  War Risks Insurance Ordinance 1971                              26
+  Asaan Karobar Act 2025                                          26
+  Civil Pioneer Force Ordinance 1965                              26
+  National Metrology Institute of Pakistan Act 2022               26
+  Special Marriage Act 1872                                       26
+  Payment of Wages Act 1936                                       26
+  Publication of Laws of Pakistan Act 2016                        26
+  National University of Computer and Emerging Sciences Ordinance 2000    26
+  Legal Aid and Justice Authority Act 2020                        26
+  Pakistan Tobacco Board Ordinance 1968                           26
+  Federal Constitutional Court Judges (Leave Pension and Privileges) Order 2025    26
+  Explosives Act 1884                                             26
+  Offences Against Property (Enforcement of Hudood) Ordinance 1979    26
+  Federal Ministers and Ministers of State (Salaries Allowances and Privileges) Act 1975    26
+  Waste Lands Act 1863                                            25
+  Surveying and Mapping Act 2014                                  25
+  West Pakistan Redemption and Restitution of Mortgaged Lands Act 1964    25
+  Protection of Journalists and Media Professionals Act 2021      25
+  National Institute of Health Ordinance 1980 (Repealed by ACT No. XIII OF 2021 section 33 )    25
+  Hindu Marriage Act 2017                                         25
+  Federal Ombudsmen Institutional Reform Act 2013                 25
+  Global Climate-Change Impact Studies Centre Act 2013            25
+  Pir Roshaan Institute of Progressive Sciences and Technologies Miranshah Act 2023    25
+  Domestic Violence (Prevention and Protection) Act 2026          25
+  Press Council of Pakistan Ordinance 2002                        25
+  Civil Aviation Ordinance 1960                                   25
+  Defence Housing Authority Islamabad Act 2013                    25
+  Auditor General´s (Functions Powers Terms and Conditions of Service) Ordinance 2001    25
+  Extradition Act 1972                                            25
+  Benazir Income Support Programme Act 2010                       25
+  West Pakistan Urban Immovable Property Tax Act 1958             25
+  Workers' Welfare Fund Ordinance 1971                            24
+  Pakistan Single Window Act 2021                                 24
+  Deputy Chairman and Deputy Speaker (Salaries Allowances and Privileges) Act 1975    24
+  National Command Authority Act 2010                             24
+  Export Development Fund Act 1999                                24
+  Pakistan Institute for Parliamentary Services Act 2008          24
+  West Pakistan Private Colleges (Management and Control) Ordinance 1970    24
+  Hydrocarbon Development Institute of Pakistan Act 2006          24
+  Pakistan Institute of Engineering and Applied Science Ordinance 2000    24
+  State-owned Enterprises (Governance and Operations) Act 2023    24
+  Iqbal Academy Ordinance 1962                                    24
+  Federal Board of Revenue Act 2007                               24
+  Pakistan International Airlines Corporation Act 1956            24
+  Senate Secretariat Services Act 2017                            24
+  Pakistan Academy of Letters' Act 2013                           24
+  Land Control (Karachi Division) Act 1952                        24
+  Prevention of Cruelty to Animals Act 1890                       23
+  Pakistan Council of Scientific and Industrial Research Act 1973    23
+  West Pakistan Graveyards (Preservation and Maintenance) Act 1958    23
+  Pakistan Health Research Council Act 2016 (Repealed by ACT No. XIII OF 2021 section 33 )    23
+  Alternative Energy Development Board Act 2010                   23
+  Newspaper Employees (Conditions of Service) Act 1973            23
+  Karachi Port Security Force Ordinance 2002                      23
+  National Commission For Human Development Ordinance 2002        23
+  National Commission on the Status of Women Act 2012             23
+  Establishment of Special Court (Overseas Pakistanis Property) Act 2024    23
+  National Commission on the Rights of Child Act 2017             23
+  Karachi Hotels and Lodging-houses Act 1950                      23
+  National Anti-Money Laundering and Counter Financing of Terrorism Authority Act 2023    23
+  Stage-Carriages Act 1861                                        23
+  Pakistan Council for Science and Technology Act 2017            23
+  National Highway Authority Act 1991                             23
+  Security of Pakistan Act 1952                                   23
+  National Vocational and Technical Training Commission Act 2011    23
+  Federal Prosecution Service Act 2023                            23
+  Lighthouse Act 1927                                             23
+  West Pakistan Maintenance of Public Order Ordinance 1960        23
+  Members of Parliament (Salaries and Allowances) Act 1974        22
+  National Institute of Cardiovascular Diseases (Administration) Ordinance 1979    22
+  Pakistan Railways Police Act 1977                               22
+  Pakistan Madrasah Education (Establishment and Affiliation of Model Dini Madaris) Board Ordinance 2001    22
+  North-West Frontier Constabulary Act 1915                       22
+  Pakistan Atomic Energy Commission Ordinance 1965                22
+  Pakistan General Cosmetics Act 2023                             22
+  National Textile University Ordinance 2002                      22
+  Pakistan Coast Guards Act 1973                                  22
+  Inter-Boards Coordination Commission Act 2023                   22
+  Conciliation Courts Ordinance 1961                              22
+  Foreigners Act 1946                                             22
+  Societies Registration Act 1860                                 22
+  Indus River System Authority Act 1992                           22
+  Enforcement of Shari'ah Act 1991                                22
+  Disabled Persons (Employment and Rehabilitation) Ordinance 1981    22
+  Registered Layout-Designs of Integrated Circuits Ordinance 2000    22
+  Freedom of Information Ordinance 2002                           22
+  Associated Press of Pakistan Corporation Ordinance 2002         22
+  Bonded Labour System (Abolition) Act 1992                       21
+  National College of Arts Ordinance 1985                         21
+  Higher Education Commission Ordinance 2002                      21
+  Sacked Employees (Re-instatement) Act 2010                      21
+  Esso Undertakings Act 1976                                      21
+  Pakistan Civil Aviation Authority Ordinance 1982                21
+  Motion Pictures Ordinance 1979                                  21
+  West Pakistan Tolls on Roads and Bridges Ordinance 1962         21
+  Employment of Children Act 1991                                 21
+  National Counter Terrorism Authority Act 2013                   21
+  Prevention of Anti-National Activities Act 1974                 21
+  National Rahmatul-Lil-Aalameen Wa Khatamun Nabiyyin Authority Act 2022    21
+  Private Security Companies Ordinance 2001                       21
+  Pakistan (Exchange of Prisoners) Ordinance 1948                 20
+  THE CENSUS ORDINANCE 1959(Repealed by Act XiV of 2011 section 63    20
+  Assets Declaration Act 2019                                     20
+  Agricultural Produce Cess Act 1940                              20
+  Contempt of Court Ordinance 2003                                20
+  Sarais Act 1867                                                 20
+  Pakistan Territorial Force Act 1950                             20
+  Maritime Security Agency Act 1994                               20
+  National Skills University Islamabad Act 2018                   20
+  Pakistan Coinage Act 1906                                       20
+  Pakistan Climate Change Act 2017                                20
+  Non-Performing Assets and Rehabilitation of Industrial Undertaking (Legal Proceedings) Ordinance 2000    20
+  Torture and Custodial Death (Prevention and Punishment) Act 2022    20
+  Health Services Academy Ordinance 2002                          20
+  Protection of Breast Feeding and Child Nutrition Ordinance 2002    20
+  Foreign Investment (Promotion and Protection) Act 2022          19
+  West Pakistan Government Educational and Training Institutions Ordinance 1960    19
+  Natural Gas Regulatory Authority Ordinance 2000                 19
+  Fiscal Responsibility and Debt Limitation Act 2005              19
+  Pakistan Science Foundation Act 1973                            19
+  Banks (Transfer of Assets and Liabilities) Act 1974             19
+  Public Gambling Act 1867                                        19
+  Charitable Funds (Regulation of Collections) Act 1953           19
+  Merchandise Marks Act 1889                                      19
+  Vagrancy (Capital of the Federation) Act 1950                   19
+  Voluntary Social Welfare Agencies (Registration and Control) Ordinance 1961    19
+  Pakistan Commissions of Inquiry Act 2017                        19
+  Official Secrets Act 1923                                       19
+  Access to the Media Persons Act 2022                            19
+  Lepers Act 1898                                                 19
+  Cotton Act 1957                                                 18
+  Mines Maternity Benefit Act 1941                                18
+  Voluntary Declaration of Domestic Assets Act 2018               18
+  West Pakistan Prohibition of Opium Smoking Ordinance 1960       18
+  Minimum Wages Ordinance 1961                                    18
+  West Pakistan Agricultural Pests Ordinance 1959                 18
+  West Pakistan Motor Vehicles Taxation Act 1958                  18
+  Cotton Cess Act 1923                                            18
+  Enemy Agents Ordinance 1943                                     18
+  Transplantation of Human Organs and Tissue Act 2010             18
+  State Immunity Ordinance 1981                                   18
+  Mutual Legal Assistance (Criminal Matters) Act 2020             18
+  Daanish Schools Authority Act 2026                              18
+  Anti Narcotics Force Act (ANF 1997)                             18
+  Karachi Essential Articles (Price Control and Antl-Hoarding) Act 1953    18
+  Oath Act 1873                                                   18
+  Glanders and Farcy Act 1899                                     18
+  Riot and Civil Commotion Risks Insurance Ordinance 1947         18
+  Pakistan Fish Inspection and Quality Control Act 1997           18
+  Islamabad Capital Territory Prohibition of Interest of Private Loans Act 2023    18
+  Prime Minister's Salary Allowances and Privileges Act 1975      18
+  Laws Local Extent Act 1874                                      17
+  Control of Employment Ordinance 1965                            17
+  Provident Funds Act 1925                                        17
+  Lawyers Welfare and Protection Act 2023                         17
+  Land Acquisition Act 1885                                       17
+  Digital Nation Pakistan Act 2025                                17
+  Prohibitation of Smoking and Protection of Non-Smokers Health Ordinance 2002    17
+  Federal Board of Intermediate and Secondary Education Act 1975    17
+  Zainab Alert Response and Recovery Act 2020                     17
+  Foreign Cultural Associations (Regulation of Functioning) Act 1975    17
+  Foreign Assets (Declaration and Repatriation) Act 2018          17
+  COVID-19 (Prevention of Hoarding) 2021                          17
+  Sir Syed-CASE (Center for Advanced Studies in Engineering) lnstitute of Technology Islamabad Act 2018    17
+  Pakistan National Service Ordinance 1970                        17
+  Sindh Revenue Jurisdiction Act 1876                             17
+  Sind Textile Board Ordinance 1949                               17
+  Probation of Offenders Ordinance 1960                           17
+  Price Control and Prevention of Profiteering and Hoarding Act 1977    16
+  Unani Ayurvedic and Homoeopathic Practitioners Act 1965         16
+  Carriage by Air Act 2012                                        16
+  Companies (Appointment of Trustees) Act 1972                    16
+  Coconut Committee Act 1944                                      16
+  Prevention of Trafficking In Persons Act 2018                   16
+  West Pakistan Requisitioning of Stage Carriages (Temporary) Ordinance 1970    16
+  Charitable Endowments Act 1890                                  16
+  West Pakistan Relief of Indebtedness Ordinance 1960             16
+  Islamabad Capital Territory Local Government Ordinance 2026     16
+  Gun and Country Club Act 2023                                   16
+  Defamation Ordinance 2002                                       16
+  Exclusive Fishery Zone (Regulation of Fishing) Act 1975         16
+  Pensions Act 1871                                               16
+  Soldiers (Litigation) Act 1925                                  16
+  Medical Tribunal Act 2020                                       16
+  Islamabad High Court Act 2010                                   16
+  Dourine Act 1910                                                16
+  President's Salary Allowances and Privileges Act 1975           16
+  Prevention Of Smuggling Of Migrants Act 2018                    16
+  Naval Armaments Act 1923                                        15
+  West Pakistan Foodstuffs Act 1958                               15
+  Biological and Toxin Weapons Convention (Implementation) Act 2026    15
+  Federal Public Service Commission Ordinance 1977                15
+  National Training Ordinance 1980                                15
+  Pakistan Ordinance Factories Board Ordinance 1961               15
+  Industrial Development Bank of Pakistan Ordinance 1961(Repeal by ord.XXXViii of 2009 s.14 )    15
+  Federal Judicial Academy Act 1997                               15
+  West Pakistan Maternity Benefit Ordinance 1958                  15
+  Travel Agencies Act 1976                                        15
+  Islamabad (Preservation of Landscape) Ordinance 1966            15
+  Pakistan Industrial Development Corporation (Transfer of Projects and Companies) Act 1974    15
+  Oil Seeds Committee Act 1946                                    15
+  Pakistan Aeronautical Complex Board Ordinance 2000              15
+  Government Savings Banks Act 1873                               15
+  Corporate Restructuring Companies Act 2016                      15
+  Pakistan Banking and Finance Services Commission Act 1992       15
+  Pakistan Criminal Law Amendment Act 1958                        15
+  Pakistan Animal Quarantine (Import and Export of Animals and Animal Products) Ordinance 1979    15
+  Industrial Development Bank of Pakistan (Reorganization and Conversion) Act 2011    15
+  Passports Act 1974                                              15
+  Road Transport Workers Ordinance 1961                           15
+  Agricultural Census Act 1958 (Repealed by Act XiV of 2011 s.3 )    14
+  West Pakistan Tobacco Vend Act 1958                             14
+  Manoeuvres Field Firing and Artillery Practice Act 1938         14
+  West Pakistan Vaccination Ordinance 1958                        14
+  Public Health (Emergency Provision) Ordinance 1944              14
+  Protection Against Harassment of Women at the Work Place Act 2010    14
+  Obstructions in Fairways Act 1881                               14
+  Flour Milling Control and Development Ordinance 1977            14
+  Imports and Exports Act 1950                                    14
+  Offences in Respect of Banks (Special Courts) Ordinance 1984    14
+  Pakistan Space and Upper Atmosphere Research Commission Ordinance 1981    14
+  Cotton Cloth Act 1918                                           14
+  War Injuries (Compensation Insurance) Act 1943                  14
+  Criminal Law Amendment (Special Court) Act 1976                 14
+  Territorial Waters and Maritime Zones Act 1976                  14
+  Cotton Ginning Control and Development Ordinance 1977           14
+  Pakistan Junior Cadet Corps Act 1953                            14
+  Compulsory Service in the Armed Forces Ordinance 1971           14
+  Pakistan Maritime Shipping (Transfer of Managed Establishments) Ordinance 1980    14
+  National Education Foundation Ordinance 2002                    14
+  Transfer of Evacuee Deposits Act 1956                           14
+  West Pakistan Industries (Control on Establishment and Enlargement) Ordinance 1963    14
+  Indecent Advertisements prohibition Act 1963                    14
+  Transfer of Offenders Ordinance 2002                            14
+  Chairman and Speaker (Salaries Allowances and Privileges) Act 1975    14
+  National Institute of Electronics Ordinance 1979                14
+  Pakistan Commissions of Inquiry Act 1956                        13
+  Railways Order 1962                                             13
+  Pakistan Study Centres Act 1976                                 13
+  Jammu and Kashmir (Administration of property) Ordinance 1961    13
+  Cotton Standardization Ordinance 2002                           13
+  Islamabad Transfusion of Safe Blood Ordinance 2002              13
+  National Guards Act 1973                                        13
+  Regional Development Finance Corporation and Small Business Finance Corporation (Amalgamation and Conversion) Ordinance 2001    13
+  Letters of Administration and Succession Certificates Act 2020    13
+  Injured Persons (Medical Aid) Act 2004                          13
+  Industrial and Commercial Employment (Standing Orders) Ordinance 1968    13
+  West Pakistan National Calamities (Prevention and Relief) Act 1958    13
+  Military College of Engineering Risalpur Ordinance 1962         13
+  West Pakistan Animals Slaughter Control Act 1963                13
+  Essential Personnel (Registration) Ordinance 1948               13
+  West Pakistan Registration of Unrecognized Educational Institutions Ordinance 1962    13
+  Federal Government Lands and Buildings (Recovery of Possession) Ordinance 1965    13
+  West Pakistan Horse-race Betting Tax Act 1958                   13
+  West Pakistan Goats (Restriction) Ordinance 1959                13
+  West Pakistan Undesirable Companies Ordinance 1959              13
+  Witness Protection Security and Benefit Act 2017                13
+  Mussalman Wakaf Act 1923                                        13
+  Islamabad Capital Territory Child Marriage Restraint Act 2025    13
+  Dramatic Performances Act 1876                                  13
+  National Archives Act 1993                                      13
+  Controller General of Accounts (Appointment Functions and Powers) Ordinance 2001    13
+  Lac Cess Act 1930                                               13
+  Publication of the Holy Quran (Elimination of Printing Errors) Act 1973    12
+  Suits Valuation Act 1887                                        12
+  Gas Infrastructure Development Cess Act 2015                    12
+  Protection of Economic Reforms Act 1992                         12
+  Revenue Recovery Act 1890                                       12
+  Surrender of Illicit Arms Act 1991                              12
+  Prevention and Control of Human Trafficking Ordinance 2002      12
+  Pakistan Industrial Development Corporation (Dissolution) Ordinance 1984    12
+  National Assembly Secretariat Employees Act 2018                12
+  Karachi Electricity Control Act 1952                            12
+  Agricultural Development Bank of Pakistan (Reorganization and Conversion) Ordinance 2002    12
+  Employment (Record of Services) Act 1951                        12
+  Employees Cost of Living Act 1974                               12
+  Fee-Charging Employment Agencies (Regulation) Act 1976          12
+  Dowry and Bridal Gifts (Restriction) Act 1976                   12
+  Dock Labourers Act 1934                                         12
+  Delimitation of Constituencies Act 1974                         12
+  Dangerous Cargoes Act 1953                                      12
+  Criminal Law Amendment Act 1908                                 12
+  Land Improvement Loans Act 1883                                 12
+  Charitable and Religious Trusts Act 1920                        12
+  Local Authorities Loans Act 1914                                12
+  Maintenance Orders Enforcement Act 1921                         12
+  Associated Cement Act 1974                                      12
+  National Institute of Folk and Traditional Heritage (Lok Virsa) Ordinance 2002    12
+  Enforcement of Women's Property Rights Act 2020                 12
+  Newsprint Control Ordinance 1971                                12
+  West Pakistan Essential Services (Maintenance) Act 1958         11
+  Offence of Zina (Enforcement of Hudood) Ordinance 1979          11
+  Islamabad Consumers Protection Act 1995                         11
+  Area Study centres Act 1975                                     11
+  Members of Majlis-e-Shoora (Parliament) Immunities and Privileges Act 2023    11
+  Pakistan Plant Quarantine Act 1976                              11
+  Medical and Dental Degrees Ordinance 1982                       11
+  Anti Terrorism Act 1997                                         11
+  Civil Defence Act 1952                                          11
+  Juvenile Justice System Act 2018                                11
+  Prevention of Gambling Act 1977                                 11
+  Married Women's Property Act 1874                               11
+  Pakistan National Council of the Arts Act 1973                  11
+  Carriers Act 1865                                               11
+  West Pakistan Requistioned Land (Continuance) Act 1958          11
+  Port Authorities Lands And Buildings (Recovery Of Possession) Ordinance 1962    11
+  Pakistan Tourist Guides Act 1976                                11
+  Population Welfare Planning Programme (Appointment and Temination of Service) Ordinance 1981    11
+  Pakistan Veterinary Medical Council Act 1996                    11
+  Notaries Ordinance 1961                                         11
+  Capital Development Authority Ordinance 1960                    11
+  Off the Grid (Captive Power Plants) Levy Act 2025               11
+  Women in Distress and Detention Fund Act 1996                   11
+  Islamabad Club (Administration) Ordinance 1978                  11
+  Companies Profits (Workers Participation) Act 1968              11
+  Wireless Telegraphy Act 1933                                    11
+  Export Control on Goods Technologies Material and Equipment related to nuclear and Biological Weapons and their Delivery Systems Act 2004    11
+  Pakistan Banking (Prevention of Default and Evasion of labilities) Ordinance 1947    11
+  Supreme Court (Practice and Procedure) Act 2023                 11
+  Drugs Act 1976                                                  11
+  Religious Societies Act 1880                                    11
+  Sugar Export Subsidy Fund Ordinance 1970                        11
+  Allopathic System (Prevention of Misuse) Ordinance 1962         11
+  Public Investments (Financial Safeguards) Ordinance 1960        11
+  Cutting of Trees (Prohibition) Act 1992                         11
+  Hackney-carriage Act 1879                                       11
+  Dyslexia Special Measures Act 2022                              11
+  Treasure-trove Act 1878                                         11
+  Ehtram-e-Ramazan Ordinance 1981                                 10
+  Pakistan (Army and Air Force) Reserves Act 1950                 10
+  Elephants' Preservation Act 1879                                10
+  Poisons Act 1919                                                10
+  Excise Act 1863                                                 10
+  Wild Birds and Animals Protection Act 1912                      10
+  Law Reports Act 1875                                            10
+  Inspection Agencies (Registration and Regulation) Ordinance 1981    10
+  Requisitioned Land (Continuance of Powers) Ordinance 1969       10
+  Pakistan Essential Services (Maintenance) Act 1952              10
+  Industrial Statistics Act 1942                                  10
+  Development of Industries (Federal Control) Ordinance 1979      10
+  Quaid-e-Azam's Mazar (Protection and Maintenance) Ordinance 1971    10
+  Illegal Dispossession Act 2005                                  10
+  Islamabad Subordinate Judiciary Service Tribunal Act 2016       10
+  Import of Goods (Price Equalization Surcharge) Act 1967         10
+  West Pakistan Anti-Corruption Establishment Ordinance 1961      10
+  Peaceful Assembly and Public Order Act 2024                     10
+  Inter-Governmental Commercial Transactions Act 2022             10
+  Vaccination Act 1880                                            10
+  Tolls Act 1851                                                  10
+  Child Marriage Restraint Act 1929                               10
+  Service Tribunals Act 1973                                      10
+  Coasting-Vessels Act (Repeal by 52 of 2001 s.610 & sch (pp-1-5    10
+  Agha Khan University Examination Board Ordinance 2002           10
+  National School of Public Policy Ordinance 2002                 10
+  Archival Material (Preservation and Export Control) Act 1975    10
+  Pakistan Institute of International Affairs (Administration) Ordinance 1980    10
+  Partition Act 1893                                              10
+  National Fund for Cultural Heritage Act 1994                    10
+  Associated Press of Pakistan (Taking over Ordinance 1961        10
+  AirCraft (Removal of Danger to Safety) Ordinance 1965           10
+  Regulation of Mines and Oil Fields and Mineral Development (Federal Control) Act 1948     9
+  Government Tenants (North-West Frontier) Act 1893                9
+  Islamabad Real Estate Agents and Motor Vehicles Dealers (Regulation of Business) Ordinance 1984     9
+  National Investment Trust Ordinance 1965                         9
+  Registration of Foreigners Act 1939                              9
+  Government Management of Private Estates Act 1892                9
+  Electricity Control Ordinance 1965                               9
+  Companies (Appointment of Legal Advisers) Act 1974               9
+  National Insurance Corporation (Reorganization) Ordinance 2000     9
+  Islamabad Capital Territory Private Education Institution (Registration and Regulation) Act 2013     9
+  Requisitioned Land (Continuanceof Powers) Ordinance 1977         9
+  International Monetary Fund and Bank Act 1950                    9
+  Protection of Ports (Special Measures) Act 1948                  9
+  Heavy Industries Taxila Board Act 1997                           9
+  Cotton Transport Act 1923                                        9
+  Metal Tokens Act 1889                                            9
+  Pakistan Names and Emblems (Prevention of Unauthorized Use) Act 1957     9
+  Tolls (Army and Air Force) Act 1901                              9
+  Digital Presence Proceeds Tax Act 2025                           9
+  Power Alcohol Ordinance 1959                                     9
+  Muslim Family Laws Ordinance 1961                                9
+  Pakistan Armed Forces Nursing Service Act 1952                   9
+  Emigration Ordinance 1979                                        9
+  Natural Gas (Development Surcharge) Ordinance 1967               9
+  Admiralty Jurisdiction of High Courts Ordinance 1980             9
+  National Judicial (Policy Making) Committee Ordinance 2002       9
+  identification of Prisoners Act 1920                             9
+  Flying Clubs (Appointment of Administrators) Ordinance 1978      9
+  Dock Workers (Regulation of Employment) Act 1974                 9
+  National Book Foundation Act 1972                                9
+  Prevention of Seditious Meetings Act 1911                        9
+  Foreign Private Investment (Promotion and Protection) Act 1976     9
+  Diplomatic and Consular Officers (Oaths and Fees) Act 1948       9
+  Medical Colleges (Governing Bodies) Ordinance 1961               9
+  Rice Milling Control and Development Ordinance 1977              9
+  Rulers of Acceding States (Abolition of Privy Purses and Privileges) Order 1972     8
+  Pakistan International Airlines Corporation - PIA (Conversion) Act 2016     8
+  Staple Cotton (Excise Duty) Ordinance 1978                       8
+  Day Care Centres Act 2023                                        8
+  Decorations Act 1975                                             8
+  Defense Forces of Pakistan Act 2026                              8
+  Trained Paramedical Staff Facility Act 2023                      8
+  Foreign Exchange (Prevention of Payments) Act 1972               8
+  Explosive Substances Act 1908                                    8
+  National Security Council Act 2004                               8
+  SugarCane Act 1934                                               8
+  Diplomatic and Consular Privileges Act 1972                      8
+  Municipal Taxation Act 1881                                      8
+  Survey for Documentation of National Economy Ordinance 2000      8
+  Diplomatic Immunities (Common wealth Countries Representatives) Act 1957     8
+  Offence of Qazf (Enforcement of Hadd) Ordinance 1979             8
+  West Pakistan Survey and Rectangulation of Lands Ordinance 1959     8
+  Cotton Industry (Statistics) Act 1926                            8
+  Chemical Fertilizers (Development Surcharge) Act 1973            8
+  Hindu Widows´ Re-marriage Act 1856                               8
+  West Pakistan and Control of Loudspeakers sound Amplifiers 1965     8
+  West Pakistan Government Servants Benevolent Fund Ordinance 1960     8
+  Maternity and Paternity Leave Act 2023                           8
+  Apprenticeship Ordinance 1962                                    8
+  West Pakistan Muslim Personal Law Application Act 1962           8
+  Islamabad Capital Territory Prohibition of Corporal Punishment Act 2021     8
+  Carriage of Goods by Sea Act 1925                                8
+  Credit Bureaus Act 2015                                          8
+  Supreme Court Act 2023                                           7
+  West Pakistan Historical Mosques and Shrines Fund Cess Ordinance 1960     7
+  Fisheries Act 1897                                               7
+  Central Law Officers Ordinance 1970                              7
+  Law Commission Ordinance 1979                                    7
+  Federal Supervision of Curricula Text-books and Maintenance of Standards of Education Act 1976     7
+  Asian Development Bank Ordinance 1971                            7
+  Pakistan Telecommunication (Re-organization) Act 1996            7
+  Federal Investigation Agency Act 1974                            7
+  Agriculturists Loans Act 1884                                    7
+  Marketing Of Petroleum Products (Federal Control) Ordinance 2002     7
+  Pakistan Insurance Corporation (Re-Organization) Ordinance 2000     7
+  Managed Cement Establishments (Payment to Corporation) Ordinance 1979     7
+  West Pakistan Rice (Restrictions on Cultivation) Ordinance 1959     7
+  Workers' Children (Education) Ordinance 1972                     7
+  Execution of the Punishment of Whipping Ordinance 1979           7
+  West Pakistan Usurious Loans Ordinance 1959                      7
+  Bankers' Books Evidence Act 1891                                 7
+  Enemy Property (Continuance of Emergency Provisions) Ordinance 1969     7
+  Measures of Length Act 1889                                      7
+  Agricultural Produce (Grading and Marketing) Act 1937            7
+  Development of Industries (Government Control) Act 1949          7
+  Minimum Wages for Unskilled Workers Ordinance 1969               7
+  Traffic Offences (Special Courts) Ordinance 1981                 7
+  Toshakhana (Management and Regulation) Act 2024                  7
+  Transfer of Population Welfare Programme (Field Activities) Ordinance 1983     7
+  Destruction of Record Act 1917                                   7
+  Public Accountants´ Default Act 1850                             7
+  Oil and Gas Development Corporation (Re-Organization) Ordinance 2001     7
+  West Pakistan Control of Goondas Ordinance 1959                  7
+  Multi-unit Co-operative Societies Act 1942                       7
+  Railways (Transport of Goods) Act 1947                           7
+  Medical Qualifications (Information) Ordinance 1960              7
+  Islamic Development Bank Ordinance 1978                          7
+  New Energy Vehicles Adoption Levy Act 2025                       7
+  Acceding State Order 1961                                        7
+  Cigarettes (Printing of Warning) Ordinance 1979                  7
+  Public Order Ordinance 1958                                      7
+  Apostille Act 2024                                               6
+  Standards of Weight Act 1939                                     6
+  White Phosphorous Matches Prohibition Act 1913                   6
+  Pakistan Institute of Medical Sciences Act 2023                  6
+  Pakistan Girl Guides Association Ordinance 1960                  6
+  Enemy Property (Continuance of Emergency Provisions) Ordinance 1977     6
+  West Pakistan Agriculturists’ Loans Act 1958                     6
+  Defence Services (Special Provisions) Ordinance 1969             6
+  Dissolution of Muslim Marriages Act 1939                         6
+  Eye Surgery (Restriction) ordinance 1960                         6
+  Diplomatic Immunities (Conferences with Common wealth Countries) Act 1963     6
+  Coal Mines (Fixation of Rates of Wages) Ordinance 1960           6
+  Claims for Maintenance (Recovery Abroad) Ordinance 1959          6
+  Transfer of Railways Ordinance 2025                              6
+  Centres of Excellence Act 1974                                   6
+  System of Sardari (Abolition) Act 1976                           6
+  Disturbed Areas (Special Powers) Ordinance 1962                  6
+  Chief Election Commissioner (Salary Allowances and Privileges) Act 1975     6
+  United Nations (Declaration of Death of Missing Persons) Act 1956     6
+  Pakistan Broadcasting Corporation Act 1973                       6
+  Marriage Functions (Prohibition of Ostentatious Displays and Wasteful Expenses) Ordinance 2000     6
+  International Islamic University Ordinance 1985                  6
+  Islamabad Capital Territory (Prohibition of Plastic Book Covers) Act 2026     6
+  Protection of Communal Properties of Minorities Ordinance 2001     6
+  Law and Justice Commission of Pakistan Ordinance 1979            6
+  International Finance Corporation Act 1956                       6
+  International Development Association Ordinance 1960             6
+  Geneva Convention Implementing Act 1936                          6
+  Loans for Agricultural Commercial and Industrial Purposes Act 1973     6
+  Pakistan Boy Scouts Association Ordinance 1959                   6
+  Provisional Collection of Taxes Act 1931                         6
+  Law Reforms Ordinance 1972                                       6
+  Post Office National Savings Certificates Ordinance 1944         6
+  Public Order (Political Uniforms) Ordinance 1958                 6
+  Representation Of People Act 1976                                6
+  Petroleum Products (Petroleum Levy) and Climate Support Levy Ordinance 1961     6
+  Evacuee Property and Displaced Persons Laws Act 1975             6
+  Powers-of-Attorney Act 1882                                      6
+  Naturalization Act 1926                                          6
+  Organization of the Islamic Conference (Immunities and Privileges) Act 1977     6
+  Foreign Currency Accounts (Protection) Ordinance 2001            6
+  Police (Incitement to Disaffection) Act 1922                     5
+  Hindu Women s Rights to Property Act 1937                        5
+  President's Pension Act 1974                                     5
+  Cotton Ginning and Pressing Factories Act 1925                   5
+  Pakistan Naval Academy (Award of Degrees) Ordinance 1965         5
+  Legal Practitioners Act 1926                                     5
+  Hindu Disposition of Property Act 1916                           5
+  Islamabad Capital Territory Shops Business and Industrial Establishments Ordinance 2000     5
+  National Press Trust (Appointment of Chairman) Act 1972          5
+  Private Military Organizations (Abolition and Prohibition) Act 1973     5
+  West Pakistan Departmental Inquiries Act 1958                    5
+  West Pakistan Epidemic Diseases Act 1958                         5
+  Mussalman Wakf Validating Act 1913                               5
+  Anand Marriage Act 1909                                          5
+  West Pakistan Government Dues Recovery Ordinance 1962            5
+  Airports Security Force Act 1975                                 5
+  International Court of Justice Act 2021                          5
+  West Pakistan Hindu Women’s Rights to Agricultural Land Ordinance 1959     5
+  Children (Pledging of Labour) Act 1933                           5
+  Acting as Agents of Moallims (Prohibition) Ordinance 1980        5
+  Pakistan Military Academy (Degrees and Certificates) Ordinance 1959     5
+  Pakistan Refugees Rehabilitation Finance Corporation (Dissolution) Ordinance 1980     5
+  Reservists (Reinstatement in Civil Employment) Ordinance 1965     5
+  Foreign Exchange (Temporary Restrictions) Act 1998               5
+  Safeguard Measures Ordinance 2002                                5
+  Majority Act 1875                                                5
+  Members of the Election Commission (Salary Allowances Perks and Privileges) Act 2016     5
+  Marriages Validation Act 1892                                    5
+  Armed Forces Civil General Transport Companies and Requisition of Civil Transport Ordinance 2002     5
+  Exit from Pakistan Ordinance 1981                                5
+  Pakistan Currency Act 1950                                       5
+  State Bank of Pakistan Banking Services Corporation Ordinance 2001     5
+  Ex-Employees of the Former Government of East Pakistan (Appointment to Federal Posts) Ordinance 1983     5
+  Compulsory Teaching of the Holy Quran Act 2017                   5
+  Sports (Development and Control) Ordinance 1962                  5
+  Employer's Liability Act 1938                                    5
+  Members Of The National Assembly (Exemption From Preventive Detention And Personal Appearance) Ordinance 1963     4
+  Pay-As-You-Earn Scheme Act 1973                                  4
+  Medical Officers (Regularization of Appointments) Act 1992       4
+  Zakat and Ushr Ordinance 1980                                    4
+  Professions Tax Limitation Act 1941                              4
+  Finance Ordinance 2001                                           4
+  Kazis Act 1880                                                   4
+  Local Authorities Pensions and Gratuities Act 1919               4
+  West Pakistan Agricultural Development Finance Corporation (Recovery of Arrears) Act 1958     4
+  Railways (Local Authorities Taxation) Act 1941                   4
+  Cooperative Societies (Repayment of Loans) Ordinance 1960        4
+  United Nations (Privileges and Immunities) Act 1948              4
+  Abolition of the Punishment of Whipping Act 1996                 4
+  Literacy Ordinance 1985                                          4
+  ICT (Tax on Services) Ordinance 2001                             4
+  The Family Courts Act 1964                                       4
+  Cutchi Memons Act 1938                                           4
+  Hindu Gains of Learning Act 1930                                 4
+  Transfer of Evacuee Land (Katchi Abadi) Act 1972                 4
+  Corporation Employees (Special Powers) Ordinance 1978            4
+  United Nations (Security Council) Act 1948                       4
+  Government Buildings Act 1899                                    4
+  Usurious Loans Act 1918                                          4
+  National Zakat Foundation (Merger in Bait-ul-Mal) Ordinance 2001     4
+  Capital Development Authority (Abatement of Arbitration Proceedings) Act 1975     4
+  Funds Vesting in the President Act 1973                          4
+  Auqaf (Federal Control) Ordinance 1979                           4
+  Discontinuance of Medical Reimbursement Act 1972                 4
+  Police Act 1888                                                  4
+  West Pakistan Small Industries Corporation (Dissolution) Act 1972     4
+  War Injuries Ordinance 1941                                      4
+  Abolition of the Discretionary Quotas in Housing Schemes Act 2013     4
+  Hindu Inheritance (Removal of Disabilities) Act 1928             3
+  Legal Tender (Inscribed Notes) Ordinance 1977                    3
+  Gwadur (Application of Central Laws) Ordinance 1960              3
+  Bills of Lading Act 1856                                         3
+  Cantonments (Requisitioning of Immoveable Property) Ordinance 1948     3
+  Capital of the Republic (Determination of Area) Ordinance 1963     3
+  Armed Forces (Emergency Duties) Act 1947                         3
+  Lansdowne Bridge Act 1892                                        3
+  Supreme Court and High Court (Extension of Jurisdiction to certain Tribal Areas) Act 1973     3
+  Secretariat Allowance (Rescission of Orders etc) Ordinance 2000     3
+  Dormant Funds (Administration) Act 1966                          3
+  General Statistics (Recorganization) Act 2011                    3
+  Fatal Accidents Act 1855                                         3
+  Net work Analyser Study Centre (Transfer to WAPD) Ordinance 1983     3
+  Government Grants Act 1895                                       3
+  Settlement Commissioners (Validation of Orders) Act 1972         3
+  High Treason (Punishment) Act 1973                               3
+  Hindu Married Women's Right to Separate Residence and Maintenance Act 1946     3
+  Tribal Areas (Restoration of Judisdiction) Act 1964              3
+  Drugs and Medicines (lndemnity) Act 1957                         3
+  Import of Goods (Development Surcharge) Ordinance 1984           3
+  Short Titles Act 1973                                            3
+  Validation of Laws Act 1975                                      3
+  Sikh Gurdwaras (Supplementary) Act 1925                          3
+  Costs of Litigation Act 2017                                     3
+  Members of Parliament and Provincial Assemblies (Exemption of Advisers from Disqualification) Act 1976     3
+  West Pakistan Agricultural Bank (Recovery of Dues) Ordinance 1959     3
+  Islamabad University of Health Sciences and Emerging Technologies Islamabad Act 2024     3
+  Oil and Gas Regulatory Authority Ordinance 2026                  3
+  Islambad Capital Territory Local Government Elections Ordinance 2002     3
+  CiviI Commotion Compensation Fund Act 1972                       3
+  Prevention of Corruption Act 1947                                3
+  Church of Scotland Kirk Sessions Act 1899                        3
+  Jute Ordinance 1983                                              2
+  House Building Finance Corporation Act 2018                      2
+  Federal Court Act 2014                                           2
+  Pakistan Navy (Extension of Service) Act 1950                    2
+  Mesne Profits and Improvements Act 1855                          2
+  Supreme Court (Number of Judges) Act 1997                        2
+  Standard Time (Interpretation of References) Ordinance 1943      2
+  Motor Vehicles Act 1939                                          2
+  Pakistan National Shipping Corporation Ordinance 1979            2
+  National Sports Trust Ordinance 1980                             2
+  Pakistan International Airlines Corporation (Conversion) Act 2026     2
+  Pakistan International Airlines Corporation (Conversion) Ordinance 2026     2
+  National Development Volunteer Programme Ordinance 1980          2
+  Special Courts for Speedy Trials Act 1996                        2
+  Karachi Electric Supply Corporation (Removal from Service) Ordinance 1999     2
+  Arya Marriage Validation Act 1937                                2
+  Commercial Documents Evidence Act 1939                           2
+  Equity Participation Fund Act 2016                               2
+  Establishment of the Federal Bank for Cooperatives and Regulation of Cooperative Banking Act 2018     2
+  Ex-Government Servants (Employment with Foreign Governments) (Prohibition) Act 1966     2
+  Rules and Regulations Continuance Act 1937                       2
+  Royal Pakistan Navy (Extension of Service) Act 1950              2
+  Removal of Accused Persons Act 1973                              2
+  Removal from Service (Special Powers) Act 2010                   2
+  Recognition and Enforcement (Arbitration Agreement and Foreign Arbitral) Act 2011     2
+  Railway Stores (Unlawful Possession) Ordinance 1944              2
+  Hindu Marriage Disabilities Removal Act 1946                     2
+  Provincial Service Tribunals (Extension of Provisions of the Constitution) Act 1974     2
+  Malaria Eradication Board Act 1975                               2
+  Cotton Cloth and Yarn (Contracts) Ordinance 1944                 2
+  Interest Act 1839                                                2
+  Privy Purses (Charged Expenditure) Act 1968                      2
+  Chairman and Members of Federal Land Commission (Validation of Orders) Ordinance 1981     2
+  Banking Tribunals (Validation of Orders) Act 1994                2
+  Benami Transactions (Prohibition) Act 2017                       2
+  Legal Representatives´ Suits Act 1855                            2
+  Civil Services (Qualification for appointment as High Court Judge) Act 1965     2
+  President to hold Another Office Act 2004                        2
+  Central Excise Duty on Sugar (Validation) Ordinance 1979         2
+  Land Reforms Regulation (Validation of Orders) Ordinance 1978     2
+  Epidemic Diseases Act 1897                                       2
+  Judicial Officers´ Protection Act 1850                           2
+  Civil Servants (Validation of Rules) Ordinance 2001              2
+  Government Trading Taxation Act 1926                             1
+  Pakistan Hotels and Restaurants Act 1976                         1
+  Revocation of Privileges Act 1992                                1
+  Caste Disabilities Removal Act 1850                              1
+  Pakistan Engineering Council Act 1975                            1
+  Federal Public Service Commission (Validation of Rules) Act 2021     1
+  Superior Courts (Court Dress and Mode of Address) Order Act 2020     1
+  Martial Law Regulation No. 60 Act 1989                           1
+  Pakistan International Airline Corporation (Suspension of Trade Unions and Existing Agreements) Order Act 2008     1
+  Limitation (Emergency and War Conditions) Act 1965               1
+  West Pakistan Juvenile Smoking Act 2018                          1
+
+Per legal area:
+  Contract Law           1978
+  Criminal Law           4673
+  Civil Procedure        2285
+  Property Law           2238
+  Tenancy Law             244
+  Employment Law         1774
+  Corporate Law          3588
+  Tax Law                1477
+  Data Protection         251
+  Family Law              860
+  Evidence Law            615
+  Constitutional Law     1807
+  Consumer Law            113
+  Other                  6941
+
+Acts that failed (retry manually):
+  - West Pakistan Urban Rent Restriction Ordinance 1959: not listed on Pakistan Code (federal) index
+  - Consumer Protection Act 2019: not listed on Pakistan Code (federal) index
+  - Personal Data Protection Act 2023: not listed on Pakistan Code (federal) index
+  - Defence Industrial Production and Regulatory Authority of Pakistan Ordinance 2026: no sections recognised in PDF
+  - Marriage Functions (Ostentatious Displays) Ordinance 1999: PDF download failed
+  - Motor Vehicles Ordinance 1942: PDF download failed
+  - Pakistan Nursing and Midwifery Council Ordinance 2025: no sections recognised in PDF
+  - Recusant Witnesses Act 1853: no sections recognised in PDF
+  - Representation Of People Act 1976(Repealed by No.F.8(9)/2017 dated.23-10-17) (Repealed): PDF download failed
+  - Supreme Court and High Court (Extension of Jurisdiction to Federally Administered Tribal Areas) Act 2018: no sections recognised in PDF
+(also written to output\logs\failed_acts.txt)

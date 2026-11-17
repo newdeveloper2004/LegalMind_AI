@@ -1,0 +1,61 @@
+PakLex template Q&A report
+========================================
+Total pairs: 9382
+
+By type:
+  law_lookup        6474
+  laws_applied      1500
+  legal_issue       1408
+
+By language:
+  English           8480
+  Roman Urdu         902
+
+By source type:
+  statute           5216
+  judgment          2908
+  constitution      1258
+
+By legal area:
+  Criminal Law           2170
+  Constitutional Law     1646
+  Civil Procedure        1022
+  Corporate Law           905
+  Contract Law            846
+  Tax Law                 770
+  Employment Law          634
+  Property Law            499
+  Evidence Law            286
+  Family Law              251
+  Other                   152
+  Data Protection         105
+  Tenancy Law              75
+  Consumer Law             21
+
+legal_issue answered by:
+  stated issue + conclusion                   792
+  final order (single-issue judgment)         487
+  framed issue / question of law              129
+
+Skipped candidates:
+  issue list: item not taken up as 'Issue No.k'   1734
+  statute: non-numeric section               1144
+  issue: no conclusion by the court found     649
+  statute: omitted/no title                   640
+  issue list: in quotation                    526
+  issue: in quotation/header                  378
+  issue: belongs to cited case/illustration    207
+  issue list: no conclusion for this item     199
+  issue list: belongs to cited case/illustration    101
+  issue list: discussed together with an earlier item     87
+  issue: clause length                         79
+  issue: weak reasoning window                 54
+  issue: quoted statutory provision            32
+  issue list: weak reasoning window            18
+  constitution: omitted/no title               15
+  duplicate question                           12
+  issue list: clause length                    11
+  issue: negated ('no question arises')         5
+  issue list: question put to a witness/accused      3
+  laws_applied: no source snippet               3
+  issue: no sentence end                        2

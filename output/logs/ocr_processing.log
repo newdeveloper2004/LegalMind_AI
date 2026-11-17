@@ -1,0 +1,839 @@
+2026-10-25 00:19:33,576 | ERROR   | paklex.ocr | PaddleOCR import failed, OCR disabled: No module named 'paddleocr'
+2026-10-25 00:28:07,401 | ERROR   | paklex.ocr | PaddleOCR import failed, OCR disabled: No module named 'paddleocr'
+2026-10-25 02:32:53,613 | INFO    | paklex.ocr | OCR used for statute: Agricultural Development Bank Ordinance 1961 (Repealed)
+2026-10-25 02:33:25,797 | INFO    | paklex.ocr | OCR used for statute: Arbitration (Protocol And Convention Act 1923 (valid 25-03-10 (Repealed)
+2026-10-25 02:33:36,698 | INFO    | paklex.ocr | OCR used for statute: Banking Companies (Recovery of Loans Advances Credits and Finances)Act 1997 (Repealed)
+2026-10-25 02:33:52,821 | INFO    | paklex.ocr | OCR used for statute: Capital Issues(Continuance of Control)Act 1947 (Repealed)
+2026-10-25 02:34:02,546 | INFO    | paklex.ocr | OCR used for statute: Carriage By Air(International Convention)Act No. IX of 1966 (Repealed)
+2026-10-25 02:34:09,525 | INFO    | paklex.ocr | OCR used for statute: Carriage By Air(Supplementary Convention) Act 1968 (Repealed)
+2026-10-25 02:34:35,828 | INFO    | paklex.ocr | OCR used for statute: Central Excises And Salt Act 1944
+2026-10-25 02:35:07,540 | INFO    | paklex.ocr | OCR used for statute: Control of Shipping Ordinance 1959 (Repealed)
+2026-10-25 02:35:26,564 | INFO    | paklex.ocr | OCR used for statute: Dangerous Drugs(Act II-1930) (Repealed)
+2026-10-25 02:36:09,501 | INFO    | paklex.ocr | OCR used for statute: Ehtesab Act 1997 (Repealed)
+2026-10-25 02:36:23,497 | INFO    | paklex.ocr | OCR used for statute: Employment of Children Act 1938 (Repealed)
+2026-10-25 02:36:30,690 | INFO    | paklex.ocr | OCR used for statute: Equity Participation Fund Ordinance 1970 (Repealed)
+2026-10-25 02:36:52,410 | INFO    | paklex.ocr | OCR used for statute: Federal Court Act 2014 (Repealed)
+2026-10-25 02:37:23,288 | INFO    | paklex.ocr | OCR used for statute: General Statistics Act 1975 (Repealed by Act XIV of 2011 s.63 w.e.f (31-05-2011)) (Repealed)
+2026-10-25 02:37:55,368 | INFO    | paklex.ocr | OCR used for statute: House Building Finance Corporation Act 2018 (Repealed)
+2026-10-25 02:38:17,858 | INFO    | paklex.ocr | OCR used for statute: Industrial Relation Ordinance 1969 (Repealed by Ord.91/02 s.2 ) (Repealed)
+2026-10-25 02:38:26,766 | INFO    | paklex.ocr | OCR used for statute: Insurance Act 1938 (Repealed)
+2026-10-25 02:38:43,025 | INFO    | paklex.ocr | OCR used for statute: Islamabad Capital Territory Local Government Ordinance 2002 (Repealed)
+2026-10-25 02:38:58,304 | INFO    | paklex.ocr | OCR used for statute: Jute Ordinance 1983 (Repealed)
+2026-10-25 02:39:12,442 | INFO    | paklex.ocr | OCR used for statute: Khushali Bank Ordinance 2000 (Repealed)
+2026-10-25 02:39:28,335 | INFO    | paklex.ocr | OCR used for statute: Lunacy(Act IV-1912) (Repealed)
+2026-10-25 02:39:40,836 | INFO    | paklex.ocr | OCR used for statute: Martial Law Regulation No. 60 Act 1989 (Repealed)
+2026-10-25 02:39:54,450 | INFO    | paklex.ocr | OCR used for statute: Merchant Shipping Act 1923 (Repealed)
+2026-10-25 02:40:03,268 | INFO    | paklex.ocr | OCR used for statute: Merchant Shipping(National Colours)Act No.V-1949 (Repealed)
+2026-10-25 02:40:11,300 | INFO    | paklex.ocr | OCR used for statute: Monopolies And Restrictive Trade Practices (Control And Prevention Ordinance 1970(Repealed by SRO/075(1)07 dt 23/10/07 And Rep. by Ord.III of 07 s.59) (Repealed)
+2026-10-25 02:41:31,716 | INFO    | paklex.ocr | OCR used for statute: National Registration Act 1973 (Repealed)
+2026-10-25 02:41:47,793 | INFO    | paklex.ocr | OCR used for statute: Oil And Gas Development Corporation Ordinance 1961 (Repealed)
+2026-10-25 02:42:00,598 | INFO    | paklex.ocr | OCR used for statute: Pakistan Environmental Protection Ordinance 1983 (Repealed)
+2026-10-25 02:42:35,280 | INFO    | paklex.ocr | OCR used for statute: Pakistan Nuclear Safety And Radiation Protection Ordinance 1984 (Repealed)
+2026-10-25 02:43:01,168 | INFO    | paklex.ocr | OCR used for statute: Pakistan Standards Institution(Certification Marks) Ordinance 1961 (Repealed)
+2026-10-25 02:43:18,170 | INFO    | paklex.ocr | OCR used for statute: Political Parties Act 1962 (Repealed)
+2026-10-25 02:44:05,503 | INFO    | paklex.ocr | OCR used for statute: Removal from Service (Special Powers) Ordinance 2000 (Repealed)
+2026-10-25 02:44:20,040 | INFO    | paklex.ocr | OCR used for statute: Small Business Finance Corporation Act 1972 (Repealed by Ord.LVI of 2001 s.14 w.e.f (01-01-02)) (Repealed)
+2026-10-25 02:44:36,481 | INFO    | paklex.ocr | OCR used for statute: Suppression of Terrorist Activities(Special Courts Act 1975) (Repealed)
+2026-10-25 02:45:28,626 | INFO    | paklex.ocr | OCR used for statute: Trade Marks Act 1940 (Repealed)
+2026-10-25 02:46:14,877 | INFO    | paklex.ocr | OCR used for statute: Trade Organizations Ordinance 1961 (Repealed)
+2026-10-25 02:46:30,488 | INFO    | paklex.ocr | OCR used for statute: Transfer of Railways Ordinance 2025
+2026-10-25 02:47:26,553 | INFO    | paklex.ocr | OCR used for statute: University Grants Commission Act 1974 (Repealed)
+2026-10-25 02:47:35,432 | INFO    | paklex.ocr | OCR used for statute: Wealth-Tax Act 1963 (Repealed)
+2026-10-25 02:47:43,831 | INFO    | paklex.ocr | OCR used for statute: West Pakistan Juvenile Smoking Act 2018 (Repealed)
+2026-10-25 02:47:59,075 | INFO    | paklex.ocr | OCR used for statute: provincial small cause courts(Act IX-1887w.e.f 15-07-04 (Repealed)
+2026-10-25 02:49:02,113 | INFO    | paklex.ocr | OCR used for statute: Trade Marks Act 1940 (Repealed)
+2026-10-25 02:56:32,110 | INFO    | paklex.ocr | OCR used for statute: Federal Court Act 2014 (Repealed)
+2026-10-25 02:56:54,829 | INFO    | paklex.ocr | OCR used for statute: House Building Finance Corporation Act 2018 (Repealed)
+2026-10-25 02:57:30,794 | INFO    | paklex.ocr | OCR used for statute: Jute Ordinance 1983 (Repealed)
+2026-10-25 02:58:08,854 | INFO    | paklex.ocr | OCR used for statute: Martial Law Regulation No. 60 Act 1989 (Repealed)
+2026-10-25 03:00:43,902 | INFO    | paklex.ocr | OCR used for statute: Transfer of Railways Ordinance 2025
+2026-10-25 03:01:59,120 | INFO    | paklex.ocr | OCR used for statute: West Pakistan Juvenile Smoking Act 2018 (Repealed)
+2026-10-25 12:08:06,323 | INFO    | paklex.ocr | OCR page 1: 131 words
+2026-10-25 12:08:06,325 | INFO    | paklex.ocr | OCR used (1 pages, 135 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI4NTc3Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:36,659 | INFO    | paklex.ocr | OCR page 1: 143 words
+2026-10-25 12:08:36,659 | INFO    | paklex.ocr | OCR used (1 pages, 147 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTM5Y2Ztcy1kYzgz&citation=
+2026-10-25 12:08:46,449 | INFO    | paklex.ocr | OCR page 1: 134 words
+2026-10-25 12:08:46,451 | INFO    | paklex.ocr | OCR used (1 pages, 138 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQxY2Ztcy1kYzgz&citation=
+2026-10-25 12:08:55,089 | INFO    | paklex.ocr | OCR page 1: 106 words
+2026-10-25 12:08:55,089 | INFO    | paklex.ocr | OCR used (1 pages, 110 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQzY2Ztcy1kYzgz&citation=
+2026-10-25 12:09:24,452 | INFO    | paklex.ocr | OCR page 1: 104 words
+2026-10-25 12:09:24,453 | INFO    | paklex.ocr | OCR used (1 pages, 108 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM5Y2Ztcy1kYzgz&citation=
+2026-10-25 12:09:51,591 | INFO    | paklex.ocr | OCR page 1: 53 words
+2026-10-25 12:09:51,591 | INFO    | paklex.ocr | OCR used (1 pages, 57 words): https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM1Y2Ztcy1kYzgz&citation=
+2026-10-25 12:16:19,746 | INFO    | paklex.ocr | OCR page 1: 107 words
+2026-10-25 12:16:19,746 | INFO    | paklex.ocr | OCR used (1 pages, 111 words): https://mis.ihc.gov.pk/attachments/judgements/213072/2/12297_decided_on_30.09.2026_sb_639266267971104865.pdf
+2026-10-25 12:18:22,175 | INFO    | paklex.ocr | OCR page 1: 111 words
+2026-10-25 12:18:22,175 | INFO    | paklex.ocr | OCR used (1 pages, 115 words): https://mis.ihc.gov.pk/attachments/judgements/52312/1/short_judgment_Criminal_Revisoin_No._53-2015_%2C_connected_with_wp_No.50_-2016_637587535486602973.pdf
+2026-10-25 12:19:47,927 | INFO    | paklex.ocr | OCR page 1: 174 words
+2026-10-25 12:19:52,608 | INFO    | paklex.ocr | OCR page 2: 269 words
+2026-10-25 12:19:56,894 | INFO    | paklex.ocr | OCR page 3: 245 words
+2026-10-25 12:20:01,204 | INFO    | paklex.ocr | OCR page 4: 247 words
+2026-10-25 12:20:05,127 | INFO    | paklex.ocr | OCR page 5: 227 words
+2026-10-25 12:20:09,592 | INFO    | paklex.ocr | OCR page 6: 260 words
+2026-10-25 12:20:13,955 | INFO    | paklex.ocr | OCR page 7: 282 words
+2026-10-25 12:20:18,213 | INFO    | paklex.ocr | OCR page 8: 195 words
+2026-10-25 12:20:18,213 | INFO    | paklex.ocr | OCR used (8 pages, 1931 words): https://mis.ihc.gov.pk/attachments/judgements/FAO-90-2015____________636975025431373599.pdf
+2026-10-25 12:20:44,561 | INFO    | paklex.ocr | OCR page 1: 208 words
+2026-10-25 12:20:49,876 | INFO    | paklex.ocr | OCR page 2: 214 words
+2026-10-25 12:20:56,037 | INFO    | paklex.ocr | OCR page 3: 310 words
+2026-10-25 12:21:01,859 | INFO    | paklex.ocr | OCR page 4: 362 words
+2026-10-25 12:21:08,297 | INFO    | paklex.ocr | OCR page 5: 360 words
+2026-10-25 12:21:14,232 | INFO    | paklex.ocr | OCR page 6: 322 words
+2026-10-25 12:21:19,945 | INFO    | paklex.ocr | OCR page 7: 326 words
+2026-10-25 12:21:26,095 | INFO    | paklex.ocr | OCR page 8: 369 words
+2026-10-25 12:21:31,868 | INFO    | paklex.ocr | OCR page 9: 329 words
+2026-10-25 12:21:38,731 | INFO    | paklex.ocr | OCR page 10: 313 words
+2026-10-25 12:21:47,225 | INFO    | paklex.ocr | OCR page 11: 416 words
+2026-10-25 12:21:56,392 | INFO    | paklex.ocr | OCR page 12: 490 words
+2026-10-25 12:22:04,152 | INFO    | paklex.ocr | OCR page 13: 373 words
+2026-10-25 12:22:11,402 | INFO    | paklex.ocr | OCR page 14: 328 words
+2026-10-25 12:22:18,183 | INFO    | paklex.ocr | OCR page 15: 371 words
+2026-10-25 12:22:25,562 | INFO    | paklex.ocr | OCR page 16: 343 words
+2026-10-25 12:22:32,804 | INFO    | paklex.ocr | OCR page 17: 345 words
+2026-10-25 12:22:40,084 | INFO    | paklex.ocr | OCR page 18: 365 words
+2026-10-25 12:22:46,779 | INFO    | paklex.ocr | OCR page 19: 339 words
+2026-10-25 12:22:54,042 | INFO    | paklex.ocr | OCR page 20: 287 words
+2026-10-25 12:23:00,427 | INFO    | paklex.ocr | OCR page 21: 349 words
+2026-10-25 12:23:07,262 | INFO    | paklex.ocr | OCR page 22: 369 words
+2026-10-25 12:23:15,769 | INFO    | paklex.ocr | OCR page 23: 505 words
+2026-10-25 12:23:24,447 | INFO    | paklex.ocr | OCR page 24: 406 words
+2026-10-25 12:23:33,859 | INFO    | paklex.ocr | OCR page 25: 449 words
+2026-10-25 12:23:44,335 | INFO    | paklex.ocr | OCR page 26: 378 words
+2026-10-25 12:23:52,746 | INFO    | paklex.ocr | OCR page 27: 347 words
+2026-10-25 12:23:59,557 | INFO    | paklex.ocr | OCR page 28: 265 words
+2026-10-25 12:23:59,559 | INFO    | paklex.ocr | OCR used (28 pages, 9950 words): https://mis.ihc.gov.pk/attachments/judgements/CrlApl-154-2015_636950031241733438.pdf
+2026-10-25 12:24:37,741 | INFO    | paklex.ocr | OCR page 1: 109 words
+2026-10-25 12:24:47,620 | INFO    | paklex.ocr | OCR page 2: 212 words
+2026-10-25 12:24:56,117 | INFO    | paklex.ocr | OCR page 3: 226 words
+2026-10-25 12:25:03,884 | INFO    | paklex.ocr | OCR page 4: 249 words
+2026-10-25 12:25:11,783 | INFO    | paklex.ocr | OCR page 5: 245 words
+2026-10-25 12:25:18,361 | INFO    | paklex.ocr | OCR page 6: 258 words
+2026-10-25 12:25:27,095 | INFO    | paklex.ocr | OCR page 7: 207 words
+2026-10-25 12:25:35,480 | INFO    | paklex.ocr | OCR page 8: 232 words
+2026-10-25 12:25:43,295 | INFO    | paklex.ocr | OCR page 9: 188 words
+2026-10-25 12:25:53,699 | INFO    | paklex.ocr | OCR page 10: 219 words
+2026-10-25 12:26:00,742 | INFO    | paklex.ocr | OCR page 11: 242 words
+2026-10-25 12:26:08,266 | INFO    | paklex.ocr | OCR page 12: 257 words
+2026-10-25 12:26:16,850 | INFO    | paklex.ocr | OCR page 13: 217 words
+2026-10-25 12:26:23,792 | INFO    | paklex.ocr | OCR page 14: 264 words
+2026-10-25 12:26:30,925 | INFO    | paklex.ocr | OCR page 15: 278 words
+2026-10-25 12:26:40,434 | INFO    | paklex.ocr | OCR page 16: 209 words
+2026-10-25 12:26:45,543 | INFO    | paklex.ocr | OCR page 17: 130 words
+2026-10-25 12:26:45,544 | INFO    | paklex.ocr | OCR used (17 pages, 3810 words): https://mis.ihc.gov.pk/attachments/judgements/SECP-APP-05-2015_________________636975028821415553.pdf
+2026-10-25 12:26:59,298 | INFO    | paklex.ocr | OCR page 1: 214 words
+2026-10-25 12:27:08,814 | INFO    | paklex.ocr | OCR page 2: 284 words
+2026-10-25 12:27:18,538 | INFO    | paklex.ocr | OCR page 3: 343 words
+2026-10-25 12:27:30,007 | INFO    | paklex.ocr | OCR page 4: 319 words
+2026-10-25 12:27:35,740 | INFO    | paklex.ocr | OCR page 5: 66 words
+2026-10-25 12:27:35,742 | INFO    | paklex.ocr | OCR used (5 pages, 1246 words): https://mis.ihc.gov.pk/attachments/judgements/CR-167-2015_____________636975684771782803.pdf
+2026-10-25 12:28:04,104 | INFO    | paklex.ocr | OCR page 1: 137 words
+2026-10-25 12:28:12,021 | INFO    | paklex.ocr | OCR page 2: 236 words
+2026-10-25 12:28:19,313 | INFO    | paklex.ocr | OCR page 3: 273 words
+2026-10-25 12:28:26,411 | INFO    | paklex.ocr | OCR page 4: 200 words
+2026-10-25 12:28:33,385 | INFO    | paklex.ocr | OCR page 5: 232 words
+2026-10-25 12:28:39,661 | INFO    | paklex.ocr | OCR page 6: 233 words
+2026-10-25 12:28:46,640 | INFO    | paklex.ocr | OCR page 7: 242 words
+2026-10-25 12:28:53,378 | INFO    | paklex.ocr | OCR page 8: 240 words
+2026-10-25 12:29:00,328 | INFO    | paklex.ocr | OCR page 9: 253 words
+2026-10-25 12:29:07,626 | INFO    | paklex.ocr | OCR page 10: 230 words
+2026-10-25 12:29:12,987 | INFO    | paklex.ocr | OCR page 11: 163 words
+2026-10-25 12:29:18,762 | INFO    | paklex.ocr | OCR page 12: 187 words
+2026-10-25 12:29:23,658 | INFO    | paklex.ocr | OCR page 13: 193 words
+2026-10-25 12:29:30,361 | INFO    | paklex.ocr | OCR page 14: 181 words
+2026-10-25 12:29:36,326 | INFO    | paklex.ocr | OCR page 15: 171 words
+2026-10-25 12:29:42,799 | INFO    | paklex.ocr | OCR page 16: 174 words
+2026-10-25 12:29:48,160 | INFO    | paklex.ocr | OCR page 17: 175 words
+2026-10-25 12:29:54,048 | INFO    | paklex.ocr | OCR page 18: 174 words
+2026-10-25 12:30:01,247 | INFO    | paklex.ocr | OCR page 19: 172 words
+2026-10-25 12:30:09,454 | INFO    | paklex.ocr | OCR page 20: 186 words
+2026-10-25 12:30:14,837 | INFO    | paklex.ocr | OCR page 21: 169 words
+2026-10-25 12:30:20,651 | INFO    | paklex.ocr | OCR page 22: 196 words
+2026-10-25 12:30:26,860 | INFO    | paklex.ocr | OCR page 23: 172 words
+2026-10-25 12:30:32,140 | INFO    | paklex.ocr | OCR page 24: 164 words
+2026-10-25 12:30:38,294 | INFO    | paklex.ocr | OCR page 25: 178 words
+2026-10-25 12:30:44,213 | INFO    | paklex.ocr | OCR page 26: 161 words
+2026-10-25 12:30:50,594 | INFO    | paklex.ocr | OCR page 27: 178 words
+2026-10-25 12:30:57,193 | INFO    | paklex.ocr | OCR page 28: 269 words
+2026-10-25 12:31:03,278 | INFO    | paklex.ocr | OCR page 29: 200 words
+2026-10-25 12:31:10,252 | INFO    | paklex.ocr | OCR page 30: 238 words
+2026-10-25 12:31:16,394 | INFO    | paklex.ocr | OCR page 31: 192 words
+2026-10-25 12:31:22,773 | INFO    | paklex.ocr | OCR page 32: 167 words
+2026-10-25 12:31:22,775 | INFO    | paklex.ocr | OCR used (32 pages, 6464 words): https://mis.ihc.gov.pk/attachments/judgements/WP-3268-2015__________________636975035936276049.pdf
+2026-10-25 12:31:36,114 | INFO    | paklex.ocr | OCR page 1: 156 words
+2026-10-25 12:31:45,030 | INFO    | paklex.ocr | OCR page 2: 224 words
+2026-10-25 12:31:52,302 | INFO    | paklex.ocr | OCR page 3: 238 words
+2026-10-25 12:32:00,985 | INFO    | paklex.ocr | OCR page 4: 216 words
+2026-10-25 12:32:07,750 | INFO    | paklex.ocr | OCR page 5: 165 words
+2026-10-25 12:32:15,384 | INFO    | paklex.ocr | OCR page 6: 200 words
+2026-10-25 12:32:22,011 | INFO    | paklex.ocr | OCR page 7: 163 words
+2026-10-25 12:32:30,382 | INFO    | paklex.ocr | OCR page 8: 210 words
+2026-10-25 12:32:38,195 | INFO    | paklex.ocr | OCR page 9: 148 words
+2026-10-25 12:32:46,582 | INFO    | paklex.ocr | OCR page 10: 220 words
+2026-10-25 12:32:54,134 | INFO    | paklex.ocr | OCR page 11: 209 words
+2026-10-25 12:33:01,092 | INFO    | paklex.ocr | OCR page 12: 161 words
+2026-10-25 12:33:07,665 | INFO    | paklex.ocr | OCR page 13: 195 words
+2026-10-25 12:33:13,806 | INFO    | paklex.ocr | OCR page 14: 221 words
+2026-10-25 12:33:19,090 | INFO    | paklex.ocr | OCR page 15: 183 words
+2026-10-25 12:33:25,154 | INFO    | paklex.ocr | OCR page 16: 189 words
+2026-10-25 12:33:30,858 | INFO    | paklex.ocr | OCR page 17: 175 words
+2026-10-25 12:33:37,416 | INFO    | paklex.ocr | OCR page 18: 176 words
+2026-10-25 12:33:43,027 | INFO    | paklex.ocr | OCR page 19: 161 words
+2026-10-25 12:33:49,579 | INFO    | paklex.ocr | OCR page 20: 186 words
+2026-10-25 12:33:55,235 | INFO    | paklex.ocr | OCR page 21: 190 words
+2026-10-25 12:34:02,802 | INFO    | paklex.ocr | OCR page 22: 259 words
+2026-10-25 12:34:09,387 | INFO    | paklex.ocr | OCR page 23: 218 words
+2026-10-25 12:34:16,297 | INFO    | paklex.ocr | OCR page 24: 181 words
+2026-10-25 12:34:23,294 | INFO    | paklex.ocr | OCR page 25: 248 words
+2026-10-25 12:34:29,851 | INFO    | paklex.ocr | OCR page 26: 206 words
+2026-10-25 12:34:35,936 | INFO    | paklex.ocr | OCR page 27: 221 words
+2026-10-25 12:34:41,903 | INFO    | paklex.ocr | OCR page 28: 206 words
+2026-10-25 12:34:41,905 | INFO    | paklex.ocr | OCR used (28 pages, 5637 words): https://mis.ihc.gov.pk/attachments/judgements/WP-4178-2015________________636975037396906615.pdf
+2026-10-25 12:34:53,280 | INFO    | paklex.ocr | OCR page 1: 194 words
+2026-10-25 12:35:01,813 | INFO    | paklex.ocr | OCR page 2: 308 words
+2026-10-25 12:35:08,604 | INFO    | paklex.ocr | OCR page 3: 307 words
+2026-10-25 12:35:15,733 | INFO    | paklex.ocr | OCR page 4: 276 words
+2026-10-25 12:35:23,081 | INFO    | paklex.ocr | OCR page 5: 276 words
+2026-10-25 12:35:30,571 | INFO    | paklex.ocr | OCR page 6: 298 words
+2026-10-25 12:35:40,162 | INFO    | paklex.ocr | OCR page 7: 407 words
+2026-10-25 12:35:48,692 | INFO    | paklex.ocr | OCR page 8: 299 words
+2026-10-25 12:35:55,799 | INFO    | paklex.ocr | OCR page 9: 253 words
+2026-10-25 12:35:58,492 | INFO    | paklex.ocr | OCR page 10: 42 words
+2026-10-25 12:35:58,493 | INFO    | paklex.ocr | OCR used (10 pages, 2700 words): https://mis.ihc.gov.pk/attachments/judgements/W.P-3783-2015_________________637031799766834827.pdf
+2026-10-25 12:36:09,207 | INFO    | paklex.ocr | OCR page 1: 194 words
+2026-10-25 12:36:17,312 | INFO    | paklex.ocr | OCR page 2: 335 words
+2026-10-25 12:36:25,621 | INFO    | paklex.ocr | OCR page 3: 365 words
+2026-10-25 12:36:32,633 | INFO    | paklex.ocr | OCR page 4: 273 words
+2026-10-25 12:36:39,955 | INFO    | paklex.ocr | OCR page 5: 338 words
+2026-10-25 12:36:47,597 | INFO    | paklex.ocr | OCR page 6: 373 words
+2026-10-25 12:36:54,808 | INFO    | paklex.ocr | OCR page 7: 365 words
+2026-10-25 12:37:01,346 | INFO    | paklex.ocr | OCR page 8: 299 words
+2026-10-25 12:37:08,543 | INFO    | paklex.ocr | OCR page 9: 247 words
+2026-10-25 12:37:14,740 | INFO    | paklex.ocr | OCR page 10: 210 words
+2026-10-25 12:37:23,587 | INFO    | paklex.ocr | OCR page 11: 311 words
+2026-10-25 12:37:30,945 | INFO    | paklex.ocr | OCR page 12: 290 words
+2026-10-25 12:37:35,544 | INFO    | paklex.ocr | OCR page 13: 176 words
+2026-10-25 12:37:35,546 | INFO    | paklex.ocr | OCR used (13 pages, 3828 words): https://mis.ihc.gov.pk/attachments/judgements/WP-1660-2015________________636975032110837330.pdf
+2026-10-25 12:37:47,170 | INFO    | paklex.ocr | OCR page 1: 173 words
+2026-10-25 12:37:54,894 | INFO    | paklex.ocr | OCR page 2: 272 words
+2026-10-25 12:38:03,576 | INFO    | paklex.ocr | OCR page 3: 266 words
+2026-10-25 12:38:10,888 | INFO    | paklex.ocr | OCR page 4: 261 words
+2026-10-25 12:38:18,981 | INFO    | paklex.ocr | OCR page 5: 277 words
+2026-10-25 12:38:26,902 | INFO    | paklex.ocr | OCR page 6: 268 words
+2026-10-25 12:38:36,178 | INFO    | paklex.ocr | OCR page 7: 278 words
+2026-10-25 12:38:43,615 | INFO    | paklex.ocr | OCR page 8: 278 words
+2026-10-25 12:38:53,527 | INFO    | paklex.ocr | OCR page 9: 284 words
+2026-10-25 12:39:01,382 | INFO    | paklex.ocr | OCR page 10: 279 words
+2026-10-25 12:39:10,898 | INFO    | paklex.ocr | OCR page 11: 285 words
+2026-10-25 12:39:18,197 | INFO    | paklex.ocr | OCR page 12: 299 words
+2026-10-25 12:39:26,817 | INFO    | paklex.ocr | OCR page 13: 293 words
+2026-10-25 12:39:35,829 | INFO    | paklex.ocr | OCR page 14: 288 words
+2026-10-25 12:39:40,434 | INFO    | paklex.ocr | OCR page 15: 60 words
+2026-10-25 12:39:40,435 | INFO    | paklex.ocr | OCR used (15 pages, 3921 words): https://mis.ihc.gov.pk/attachments/judgements/wp-1691-2015___________________636970702789829280.pdf
+2026-10-25 12:40:06,094 | INFO    | paklex.ocr | OCR page 1: 177 words
+2026-10-25 12:40:16,731 | INFO    | paklex.ocr | OCR page 2: 229 words
+2026-10-25 12:40:24,768 | INFO    | paklex.ocr | OCR page 3: 277 words
+2026-10-25 12:40:32,482 | INFO    | paklex.ocr | OCR page 4: 280 words
+2026-10-25 12:40:41,020 | INFO    | paklex.ocr | OCR page 5: 318 words
+2026-10-25 12:40:49,055 | INFO    | paklex.ocr | OCR page 6: 262 words
+2026-10-25 12:40:56,703 | INFO    | paklex.ocr | OCR page 7: 256 words
+2026-10-25 12:41:04,106 | INFO    | paklex.ocr | OCR page 8: 251 words
+2026-10-25 12:41:12,509 | INFO    | paklex.ocr | OCR page 9: 270 words
+2026-10-25 12:41:19,699 | INFO    | paklex.ocr | OCR page 10: 186 words
+2026-10-25 12:41:19,701 | INFO    | paklex.ocr | OCR used (10 pages, 2546 words): https://mis.ihc.gov.pk/attachments/judgements/WP-1987-2015___________________636975034563629638.pdf
+2026-10-25 12:41:38,710 | INFO    | paklex.ocr | OCR page 1: 216 words
+2026-10-25 12:41:48,444 | INFO    | paklex.ocr | OCR page 2: 299 words
+2026-10-25 12:42:04,384 | INFO    | paklex.ocr | OCR page 3: 282 words
+2026-10-25 12:42:23,371 | INFO    | paklex.ocr | OCR page 4: 307 words
+2026-10-25 12:42:38,263 | INFO    | paklex.ocr | OCR page 5: 376 words
+2026-10-25 12:42:50,756 | INFO    | paklex.ocr | OCR page 6: 301 words
+2026-10-25 12:43:02,329 | INFO    | paklex.ocr | OCR page 7: 280 words
+2026-10-25 12:43:13,995 | INFO    | paklex.ocr | OCR page 8: 340 words
+2026-10-25 12:43:25,691 | INFO    | paklex.ocr | OCR page 9: 298 words
+2026-10-25 12:43:29,883 | INFO    | paklex.ocr | OCR page 10: 86 words
+2026-10-25 12:43:29,884 | INFO    | paklex.ocr | OCR used (10 pages, 2825 words): https://mis.ihc.gov.pk/attachments/judgements/FAO-73-2015______________636970504314736677.pdf
+2026-10-25 12:43:46,045 | INFO    | paklex.ocr | OCR page 1: 201 words
+2026-10-25 12:43:58,592 | INFO    | paklex.ocr | OCR page 2: 282 words
+2026-10-25 12:44:07,143 | INFO    | paklex.ocr | OCR page 3: 269 words
+2026-10-25 12:44:17,040 | INFO    | paklex.ocr | OCR page 4: 255 words
+2026-10-25 12:44:28,758 | INFO    | paklex.ocr | OCR page 5: 326 words
+2026-10-25 12:44:39,981 | INFO    | paklex.ocr | OCR page 6: 284 words
+2026-10-25 12:44:51,174 | INFO    | paklex.ocr | OCR page 7: 321 words
+2026-10-25 12:45:04,102 | INFO    | paklex.ocr | OCR page 8: 348 words
+2026-10-25 12:45:17,931 | INFO    | paklex.ocr | OCR page 9: 273 words
+2026-10-25 12:45:28,217 | INFO    | paklex.ocr | OCR page 10: 257 words
+2026-10-25 12:45:39,023 | INFO    | paklex.ocr | OCR page 11: 256 words
+2026-10-25 12:45:45,391 | INFO    | paklex.ocr | OCR page 12: 126 words
+2026-10-25 12:45:45,392 | INFO    | paklex.ocr | OCR used (12 pages, 3246 words): https://mis.ihc.gov.pk/attachments/judgements/Custom.Ref-31-2015_____________636975021810139238.pdf
+2026-10-25 12:46:04,276 | INFO    | paklex.ocr | OCR page 1: 203 words
+2026-10-25 12:46:13,794 | INFO    | paklex.ocr | OCR page 2: 184 words
+2026-10-25 12:46:22,003 | INFO    | paklex.ocr | OCR page 3: 204 words
+2026-10-25 12:46:31,323 | INFO    | paklex.ocr | OCR page 4: 178 words
+2026-10-25 12:46:39,801 | INFO    | paklex.ocr | OCR page 5: 203 words
+2026-10-25 12:46:49,555 | INFO    | paklex.ocr | OCR page 6: 219 words
+2026-10-25 12:46:59,169 | INFO    | paklex.ocr | OCR page 7: 242 words
+2026-10-25 12:47:07,745 | INFO    | paklex.ocr | OCR page 8: 204 words
+2026-10-25 12:47:15,091 | INFO    | paklex.ocr | OCR page 9: 201 words
+2026-10-25 12:47:22,370 | INFO    | paklex.ocr | OCR page 10: 194 words
+2026-10-25 12:47:31,476 | INFO    | paklex.ocr | OCR page 11: 218 words
+2026-10-25 12:47:39,302 | INFO    | paklex.ocr | OCR page 12: 173 words
+2026-10-25 12:47:42,589 | INFO    | paklex.ocr | OCR page 13: 55 words
+2026-10-25 12:47:42,595 | INFO    | paklex.ocr | OCR used (13 pages, 2530 words): https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-746-2015____________636970854434575630.pdf
+2026-10-25 12:48:01,409 | INFO    | paklex.ocr | OCR page 1: 213 words
+2026-10-25 12:48:11,057 | INFO    | paklex.ocr | OCR page 2: 293 words
+2026-10-25 12:48:24,261 | INFO    | paklex.ocr | OCR page 3: 350 words
+2026-10-25 12:48:34,337 | INFO    | paklex.ocr | OCR page 4: 283 words
+2026-10-25 12:48:46,831 | INFO    | paklex.ocr | OCR page 5: 358 words
+2026-10-25 12:48:58,021 | INFO    | paklex.ocr | OCR page 6: 335 words
+2026-10-25 12:49:08,395 | INFO    | paklex.ocr | OCR page 7: 282 words
+2026-10-25 12:49:18,630 | INFO    | paklex.ocr | OCR page 8: 262 words
+2026-10-25 12:49:29,821 | INFO    | paklex.ocr | OCR page 9: 376 words
+2026-10-25 12:49:41,332 | INFO    | paklex.ocr | OCR page 10: 300 words
+2026-10-25 12:49:51,418 | INFO    | paklex.ocr | OCR page 11: 254 words
+2026-10-25 12:49:51,419 | INFO    | paklex.ocr | OCR used (11 pages, 3350 words): https://mis.ihc.gov.pk/attachments/judgements/RSA-09-2015_______________636969985643933680.pdf
+2026-10-25 12:50:02,568 | INFO    | paklex.ocr | OCR page 1: 186 words
+2026-10-25 12:50:16,482 | INFO    | paklex.ocr | OCR page 2: 287 words
+2026-10-25 12:50:25,099 | INFO    | paklex.ocr | OCR page 3: 236 words
+2026-10-25 12:50:34,268 | INFO    | paklex.ocr | OCR page 4: 247 words
+2026-10-25 12:50:43,068 | INFO    | paklex.ocr | OCR page 5: 231 words
+2026-10-25 12:50:52,634 | INFO    | paklex.ocr | OCR page 6: 293 words
+2026-10-25 12:51:03,476 | INFO    | paklex.ocr | OCR page 7: 318 words
+2026-10-25 12:51:13,799 | INFO    | paklex.ocr | OCR page 8: 274 words
+2026-10-25 12:51:22,380 | INFO    | paklex.ocr | OCR page 9: 304 words
+2026-10-25 12:51:29,890 | INFO    | paklex.ocr | OCR page 10: 160 words
+2026-10-25 12:51:29,891 | INFO    | paklex.ocr | OCR used (10 pages, 2576 words): https://mis.ihc.gov.pk/attachments/judgements/ITR-263-2015______________________637031913530970644.pdf
+2026-10-25 12:51:42,387 | INFO    | paklex.ocr | OCR page 1: 105 words
+2026-10-25 12:51:52,584 | INFO    | paklex.ocr | OCR page 2: 202 words
+2026-10-25 12:52:01,821 | INFO    | paklex.ocr | OCR page 3: 246 words
+2026-10-25 12:52:10,258 | INFO    | paklex.ocr | OCR page 4: 201 words
+2026-10-25 12:52:19,320 | INFO    | paklex.ocr | OCR page 5: 229 words
+2026-10-25 12:52:28,609 | INFO    | paklex.ocr | OCR page 6: 226 words
+2026-10-25 12:52:38,005 | INFO    | paklex.ocr | OCR page 7: 217 words
+2026-10-25 12:52:48,786 | INFO    | paklex.ocr | OCR page 8: 207 words
+2026-10-25 12:52:57,553 | INFO    | paklex.ocr | OCR page 9: 249 words
+2026-10-25 12:53:10,407 | INFO    | paklex.ocr | OCR page 10: 262 words
+2026-10-25 12:53:19,811 | INFO    | paklex.ocr | OCR page 11: 231 words
+2026-10-25 12:53:30,591 | INFO    | paklex.ocr | OCR page 12: 231 words
+2026-10-25 12:53:40,471 | INFO    | paklex.ocr | OCR page 13: 189 words
+2026-10-25 12:53:51,430 | INFO    | paklex.ocr | OCR page 14: 235 words
+2026-10-25 12:54:00,072 | INFO    | paklex.ocr | OCR page 15: 232 words
+2026-10-25 12:54:04,749 | INFO    | paklex.ocr | OCR page 16: 58 words
+2026-10-25 12:54:04,751 | INFO    | paklex.ocr | OCR used (16 pages, 3384 words): https://mis.ihc.gov.pk/attachments/judgements/WP-1670-2015__________636975033439023663.pdf
+2026-10-25 12:54:22,069 | INFO    | paklex.ocr | OCR page 1: 229 words
+2026-10-25 15:55:31,846 | INFO    | paklex.ocr | OCR page 1: 210 words
+2026-10-25 15:55:40,294 | INFO    | paklex.ocr | OCR page 2: 297 words
+2026-10-25 15:55:49,641 | INFO    | paklex.ocr | OCR page 3: 335 words
+2026-10-25 15:55:57,626 | INFO    | paklex.ocr | OCR page 4: 334 words
+2026-10-25 15:56:07,884 | INFO    | paklex.ocr | OCR page 5: 288 words
+2026-10-25 15:56:14,522 | INFO    | paklex.ocr | OCR page 6: 313 words
+2026-10-25 15:56:22,970 | INFO    | paklex.ocr | OCR page 7: 280 words
+2026-10-25 15:56:29,874 | INFO    | paklex.ocr | OCR page 8: 332 words
+2026-10-25 15:56:37,418 | INFO    | paklex.ocr | OCR page 9: 340 words
+2026-10-25 15:56:46,737 | INFO    | paklex.ocr | OCR page 10: 409 words
+2026-10-25 15:56:54,415 | INFO    | paklex.ocr | OCR page 11: 336 words
+2026-10-25 15:57:00,930 | INFO    | paklex.ocr | OCR page 12: 341 words
+2026-10-25 15:57:08,667 | INFO    | paklex.ocr | OCR page 13: 337 words
+2026-10-25 15:57:16,645 | INFO    | paklex.ocr | OCR page 14: 371 words
+2026-10-25 15:57:20,894 | INFO    | paklex.ocr | OCR page 15: 125 words
+2026-10-25 15:57:20,897 | INFO    | paklex.ocr | OCR used (15 pages, 4708 words): https://sys.lhc.gov.pk/appjudgments/2015LHC1065.pdf
+2026-10-25 15:57:33,035 | INFO    | paklex.ocr | OCR page 1: 204 words
+2026-10-25 15:57:41,227 | INFO    | paklex.ocr | OCR page 2: 321 words
+2026-10-25 15:57:47,734 | INFO    | paklex.ocr | OCR page 3: 308 words
+2026-10-25 15:57:54,945 | INFO    | paklex.ocr | OCR page 4: 300 words
+2026-10-25 15:58:02,971 | INFO    | paklex.ocr | OCR page 5: 378 words
+2026-10-25 15:58:10,808 | INFO    | paklex.ocr | OCR page 6: 326 words
+2026-10-25 15:58:19,354 | INFO    | paklex.ocr | OCR page 7: 313 words
+2026-10-25 15:58:26,772 | INFO    | paklex.ocr | OCR page 8: 306 words
+2026-10-25 15:58:34,247 | INFO    | paklex.ocr | OCR page 9: 346 words
+2026-10-25 15:58:42,251 | INFO    | paklex.ocr | OCR page 10: 367 words
+2026-10-25 15:58:49,555 | INFO    | paklex.ocr | OCR page 11: 312 words
+2026-10-25 15:58:57,222 | INFO    | paklex.ocr | OCR page 12: 294 words
+2026-10-25 15:59:05,288 | INFO    | paklex.ocr | OCR page 13: 304 words
+2026-10-25 15:59:13,928 | INFO    | paklex.ocr | OCR page 14: 283 words
+2026-10-25 15:59:22,839 | INFO    | paklex.ocr | OCR page 15: 294 words
+2026-10-25 15:59:29,506 | INFO    | paklex.ocr | OCR page 16: 235 words
+2026-10-25 15:59:29,508 | INFO    | paklex.ocr | OCR used (16 pages, 4955 words): https://sys.lhc.gov.pk/appjudgments/2015LHC881.pdf
+2026-10-25 15:59:43,426 | INFO    | paklex.ocr | OCR page 1: 203 words
+2026-10-25 15:59:52,301 | INFO    | paklex.ocr | OCR page 2: 306 words
+2026-10-25 15:59:59,560 | INFO    | paklex.ocr | OCR page 3: 305 words
+2026-10-25 16:00:08,729 | INFO    | paklex.ocr | OCR page 4: 284 words
+2026-10-25 16:00:17,348 | INFO    | paklex.ocr | OCR page 5: 301 words
+2026-10-25 16:00:25,130 | INFO    | paklex.ocr | OCR page 6: 303 words
+2026-10-25 16:00:31,530 | INFO    | paklex.ocr | OCR page 7: 314 words
+2026-10-25 16:00:39,969 | INFO    | paklex.ocr | OCR page 8: 325 words
+2026-10-25 16:00:47,403 | INFO    | paklex.ocr | OCR page 9: 309 words
+2026-10-25 16:00:56,297 | INFO    | paklex.ocr | OCR page 10: 347 words
+2026-10-25 16:01:07,098 | INFO    | paklex.ocr | OCR page 11: 464 words
+2026-10-25 16:01:16,365 | INFO    | paklex.ocr | OCR page 12: 466 words
+2026-10-25 16:01:24,756 | INFO    | paklex.ocr | OCR page 13: 323 words
+2026-10-25 16:01:32,216 | INFO    | paklex.ocr | OCR page 14: 313 words
+2026-10-25 16:01:40,118 | INFO    | paklex.ocr | OCR page 15: 346 words
+2026-10-25 16:01:48,708 | INFO    | paklex.ocr | OCR page 16: 397 words
+2026-10-25 16:01:53,358 | INFO    | paklex.ocr | OCR page 17: 114 words
+2026-10-25 16:01:53,360 | INFO    | paklex.ocr | OCR used (17 pages, 5488 words): https://sys.lhc.gov.pk/appjudgments/2015LHC505.pdf
+2026-10-25 16:02:07,322 | INFO    | paklex.ocr | OCR page 1: 206 words
+2026-10-25 16:02:14,323 | INFO    | paklex.ocr | OCR page 2: 298 words
+2026-10-25 16:02:20,681 | INFO    | paklex.ocr | OCR page 3: 304 words
+2026-10-25 16:02:28,078 | INFO    | paklex.ocr | OCR page 4: 302 words
+2026-10-25 16:02:39,237 | INFO    | paklex.ocr | OCR page 5: 444 words
+2026-10-25 16:02:47,286 | INFO    | paklex.ocr | OCR page 6: 307 words
+2026-10-25 16:02:56,654 | INFO    | paklex.ocr | OCR page 7: 296 words
+2026-10-25 16:03:03,296 | INFO    | paklex.ocr | OCR page 8: 338 words
+2026-10-25 16:03:10,080 | INFO    | paklex.ocr | OCR page 9: 300 words
+2026-10-25 16:03:17,418 | INFO    | paklex.ocr | OCR page 10: 332 words
+2026-10-25 16:03:24,312 | INFO    | paklex.ocr | OCR page 11: 303 words
+2026-10-25 16:03:30,897 | INFO    | paklex.ocr | OCR page 12: 304 words
+2026-10-25 16:03:38,462 | INFO    | paklex.ocr | OCR page 13: 279 words
+2026-10-25 16:03:45,353 | INFO    | paklex.ocr | OCR page 14: 348 words
+2026-10-25 16:03:52,642 | INFO    | paklex.ocr | OCR page 15: 320 words
+2026-10-25 16:04:00,576 | INFO    | paklex.ocr | OCR page 16: 340 words
+2026-10-25 16:04:08,154 | INFO    | paklex.ocr | OCR page 17: 335 words
+2026-10-25 16:04:15,787 | INFO    | paklex.ocr | OCR page 18: 305 words
+2026-10-25 16:04:23,473 | INFO    | paklex.ocr | OCR page 19: 346 words
+2026-10-25 16:04:29,653 | INFO    | paklex.ocr | OCR page 20: 276 words
+2026-10-25 16:04:29,656 | INFO    | paklex.ocr | OCR used (20 pages, 6363 words): https://sys.lhc.gov.pk/appjudgments/2015LHC523.pdf
+2026-10-25 16:04:41,897 | INFO    | paklex.ocr | OCR page 1: 200 words
+2026-10-25 16:04:48,232 | INFO    | paklex.ocr | OCR page 2: 302 words
+2026-10-25 16:04:54,481 | INFO    | paklex.ocr | OCR page 3: 271 words
+2026-10-25 16:05:02,421 | INFO    | paklex.ocr | OCR page 4: 299 words
+2026-10-25 16:05:10,197 | INFO    | paklex.ocr | OCR page 5: 305 words
+2026-10-25 16:05:17,064 | INFO    | paklex.ocr | OCR page 6: 280 words
+2026-10-25 16:05:23,588 | INFO    | paklex.ocr | OCR page 7: 322 words
+2026-10-25 16:05:31,092 | INFO    | paklex.ocr | OCR page 8: 345 words
+2026-10-25 16:05:39,737 | INFO    | paklex.ocr | OCR page 9: 402 words
+2026-10-25 16:05:46,291 | INFO    | paklex.ocr | OCR page 10: 271 words
+2026-10-25 16:05:53,376 | INFO    | paklex.ocr | OCR page 11: 319 words
+2026-10-25 16:06:00,017 | INFO    | paklex.ocr | OCR page 12: 324 words
+2026-10-25 16:06:08,612 | INFO    | paklex.ocr | OCR page 13: 394 words
+2026-10-25 16:06:13,755 | INFO    | paklex.ocr | OCR page 14: 150 words
+2026-10-25 16:06:13,757 | INFO    | paklex.ocr | OCR used (14 pages, 4240 words): https://sys.lhc.gov.pk/appjudgments/2015LHC232.pdf
+2026-10-25 16:06:24,594 | INFO    | paklex.ocr | OCR page 1: 212 words
+2026-10-25 16:06:32,384 | INFO    | paklex.ocr | OCR page 2: 306 words
+2026-10-25 16:06:39,232 | INFO    | paklex.ocr | OCR page 3: 276 words
+2026-10-25 16:06:46,421 | INFO    | paklex.ocr | OCR page 4: 286 words
+2026-10-25 16:06:56,043 | INFO    | paklex.ocr | OCR page 5: 411 words
+2026-10-25 16:07:09,053 | INFO    | paklex.ocr | OCR page 6: 488 words
+2026-10-25 16:07:18,580 | INFO    | paklex.ocr | OCR page 7: 433 words
+2026-10-25 16:07:26,861 | INFO    | paklex.ocr | OCR page 8: 375 words
+2026-10-25 16:07:32,966 | INFO    | paklex.ocr | OCR page 9: 244 words
+2026-10-25 16:07:40,267 | INFO    | paklex.ocr | OCR page 10: 347 words
+2026-10-25 16:07:48,530 | INFO    | paklex.ocr | OCR page 11: 341 words
+2026-10-25 16:07:55,442 | INFO    | paklex.ocr | OCR page 12: 333 words
+2026-10-25 16:08:02,109 | INFO    | paklex.ocr | OCR page 13: 315 words
+2026-10-25 16:08:09,949 | INFO    | paklex.ocr | OCR page 14: 318 words
+2026-10-25 16:08:17,885 | INFO    | paklex.ocr | OCR page 15: 311 words
+2026-10-25 16:08:27,170 | INFO    | paklex.ocr | OCR page 16: 419 words
+2026-10-25 16:08:32,167 | INFO    | paklex.ocr | OCR page 17: 148 words
+2026-10-25 16:08:32,169 | INFO    | paklex.ocr | OCR used (17 pages, 5631 words): https://sys.lhc.gov.pk/appjudgments/2015LHC261.pdf
+2026-10-25 16:08:43,733 | INFO    | paklex.ocr | OCR page 1: 197 words
+2026-10-25 16:08:50,292 | INFO    | paklex.ocr | OCR page 2: 287 words
+2026-10-25 16:08:57,749 | INFO    | paklex.ocr | OCR page 3: 287 words
+2026-10-25 16:09:05,017 | INFO    | paklex.ocr | OCR page 4: 292 words
+2026-10-25 16:09:12,360 | INFO    | paklex.ocr | OCR page 5: 329 words
+2026-10-25 16:09:21,358 | INFO    | paklex.ocr | OCR page 6: 372 words
+2026-10-25 16:09:29,247 | INFO    | paklex.ocr | OCR page 7: 414 words
+2026-10-25 16:09:36,643 | INFO    | paklex.ocr | OCR page 8: 316 words
+2026-10-25 16:09:43,686 | INFO    | paklex.ocr | OCR page 9: 320 words
+2026-10-25 16:09:50,650 | INFO    | paklex.ocr | OCR page 10: 328 words
+2026-10-25 16:09:57,422 | INFO    | paklex.ocr | OCR page 11: 284 words
+2026-10-25 16:10:03,270 | INFO    | paklex.ocr | OCR page 12: 209 words
+2026-10-25 16:10:03,270 | INFO    | paklex.ocr | OCR used (12 pages, 3683 words): https://sys.lhc.gov.pk/appjudgments/2015LHC90.pdf
+2026-10-25 16:10:15,165 | INFO    | paklex.ocr | OCR page 1: 179 words
+2026-10-25 16:10:21,560 | INFO    | paklex.ocr | OCR page 2: 330 words
+2026-10-25 16:10:28,427 | INFO    | paklex.ocr | OCR page 3: 320 words
+2026-10-25 16:10:35,395 | INFO    | paklex.ocr | OCR page 4: 263 words
+2026-10-25 16:10:42,270 | INFO    | paklex.ocr | OCR page 5: 268 words
+2026-10-25 16:10:52,022 | INFO    | paklex.ocr | OCR page 6: 384 words
+2026-10-25 16:11:00,639 | INFO    | paklex.ocr | OCR page 7: 306 words
+2026-10-25 16:11:08,746 | INFO    | paklex.ocr | OCR page 8: 336 words
+2026-10-25 16:11:17,598 | INFO    | paklex.ocr | OCR page 9: 359 words
+2026-10-25 16:11:25,629 | INFO    | paklex.ocr | OCR page 10: 294 words
+2026-10-25 16:11:35,767 | INFO    | paklex.ocr | OCR page 11: 443 words
+2026-10-25 16:11:41,521 | INFO    | paklex.ocr | OCR page 12: 169 words
+2026-10-25 16:11:41,523 | INFO    | paklex.ocr | OCR used (12 pages, 3699 words): https://sys.lhc.gov.pk/appjudgments/2015LHC25.pdf
+2026-10-25 16:11:52,504 | INFO    | paklex.ocr | OCR page 1: 117 words
+2026-10-25 16:11:58,126 | INFO    | paklex.ocr | OCR page 2: 163 words
+2026-10-25 16:12:03,506 | INFO    | paklex.ocr | OCR page 3: 205 words
+2026-10-25 16:12:09,973 | INFO    | paklex.ocr | OCR page 4: 186 words
+2026-10-25 16:12:15,602 | INFO    | paklex.ocr | OCR page 5: 201 words
+2026-10-25 16:12:21,369 | INFO    | paklex.ocr | OCR page 6: 194 words
+2026-10-25 16:12:26,869 | INFO    | paklex.ocr | OCR page 7: 180 words
+2026-10-25 16:12:32,903 | INFO    | paklex.ocr | OCR page 8: 191 words
+2026-10-25 16:12:34,965 | INFO    | paklex.ocr | OCR page 9: 36 words
+2026-10-25 16:12:34,967 | INFO    | paklex.ocr | OCR used (9 pages, 1509 words): https://sys.lhc.gov.pk/appjudgments/2016LHC1190.pdf
+2026-10-25 16:12:51,786 | INFO    | paklex.ocr | OCR page 1: 181 words
+2026-10-25 16:12:57,540 | INFO    | paklex.ocr | OCR page 2: 175 words
+2026-10-25 16:13:04,344 | INFO    | paklex.ocr | OCR page 3: 184 words
+2026-10-25 16:13:10,101 | INFO    | paklex.ocr | OCR page 4: 195 words
+2026-10-25 16:13:16,656 | INFO    | paklex.ocr | OCR page 5: 177 words
+2026-10-25 16:13:21,362 | INFO    | paklex.ocr | OCR page 6: 207 words
+2026-10-25 16:13:26,180 | INFO    | paklex.ocr | OCR page 7: 196 words
+2026-10-25 16:13:31,166 | INFO    | paklex.ocr | OCR page 8: 239 words
+2026-10-25 16:13:37,216 | INFO    | paklex.ocr | OCR page 9: 215 words
+2026-10-25 16:13:42,928 | INFO    | paklex.ocr | OCR page 10: 219 words
+2026-10-25 16:13:47,726 | INFO    | paklex.ocr | OCR page 11: 216 words
+2026-10-25 16:13:53,812 | INFO    | paklex.ocr | OCR page 12: 231 words
+2026-10-25 16:13:59,786 | INFO    | paklex.ocr | OCR page 13: 221 words
+2026-10-25 16:14:06,357 | INFO    | paklex.ocr | OCR page 14: 193 words
+2026-10-25 16:14:11,318 | INFO    | paklex.ocr | OCR page 15: 215 words
+2026-10-25 16:14:17,404 | INFO    | paklex.ocr | OCR page 16: 188 words
+2026-10-25 16:14:19,662 | INFO    | paklex.ocr | OCR page 17: 25 words
+2026-10-25 16:14:19,685 | INFO    | paklex.ocr | OCR used (17 pages, 3345 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5432.pdf
+2026-10-25 16:14:35,754 | INFO    | paklex.ocr | OCR page 1: 228 words
+2026-10-25 16:14:41,336 | INFO    | paklex.ocr | OCR page 2: 268 words
+2026-10-25 16:14:48,290 | INFO    | paklex.ocr | OCR page 3: 299 words
+2026-10-25 16:14:55,952 | INFO    | paklex.ocr | OCR page 4: 304 words
+2026-10-25 16:15:03,066 | INFO    | paklex.ocr | OCR page 5: 325 words
+2026-10-25 16:15:09,652 | INFO    | paklex.ocr | OCR page 6: 308 words
+2026-10-25 16:15:15,780 | INFO    | paklex.ocr | OCR page 7: 304 words
+2026-10-25 16:15:21,000 | INFO    | paklex.ocr | OCR page 8: 178 words
+2026-10-25 16:15:21,000 | INFO    | paklex.ocr | OCR used (8 pages, 2246 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5726.pdf
+2026-10-25 16:15:41,714 | INFO    | paklex.ocr | OCR page 1: 179 words
+2026-10-25 16:15:46,704 | INFO    | paklex.ocr | OCR page 2: 186 words
+2026-10-25 16:15:52,228 | INFO    | paklex.ocr | OCR page 3: 198 words
+2026-10-25 16:15:57,908 | INFO    | paklex.ocr | OCR page 4: 163 words
+2026-10-25 16:16:03,144 | INFO    | paklex.ocr | OCR page 5: 206 words
+2026-10-25 16:16:09,309 | INFO    | paklex.ocr | OCR page 6: 225 words
+2026-10-25 16:16:16,756 | INFO    | paklex.ocr | OCR page 7: 244 words
+2026-10-25 16:16:24,656 | INFO    | paklex.ocr | OCR page 8: 235 words
+2026-10-25 16:16:30,937 | INFO    | paklex.ocr | OCR page 9: 201 words
+2026-10-25 16:16:37,278 | INFO    | paklex.ocr | OCR page 10: 222 words
+2026-10-25 16:16:41,556 | INFO    | paklex.ocr | OCR page 11: 127 words
+2026-10-25 16:16:41,580 | INFO    | paklex.ocr | OCR used (11 pages, 2230 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5914.pdf
+2026-10-25 16:16:59,088 | INFO    | paklex.ocr | OCR page 1: 170 words
+2026-10-25 16:17:04,550 | INFO    | paklex.ocr | OCR page 2: 217 words
+2026-10-25 16:17:09,017 | INFO    | paklex.ocr | OCR page 3: 151 words
+2026-10-25 16:17:14,336 | INFO    | paklex.ocr | OCR page 4: 152 words
+2026-10-25 16:17:19,491 | INFO    | paklex.ocr | OCR page 5: 159 words
+2026-10-25 16:17:24,885 | INFO    | paklex.ocr | OCR page 6: 189 words
+2026-10-25 16:17:30,546 | INFO    | paklex.ocr | OCR page 7: 220 words
+2026-10-25 16:17:37,051 | INFO    | paklex.ocr | OCR page 8: 211 words
+2026-10-25 16:17:43,757 | INFO    | paklex.ocr | OCR page 9: 207 words
+2026-10-25 16:17:49,603 | INFO    | paklex.ocr | OCR page 10: 140 words
+2026-10-25 16:17:51,853 | INFO    | paklex.ocr | OCR page 11: 25 words
+2026-10-25 16:17:51,854 | INFO    | paklex.ocr | OCR used (11 pages, 1885 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5663.pdf
+2026-10-25 16:18:31,474 | INFO    | paklex.ocr | OCR page 1: 169 words
+2026-10-25 16:18:37,530 | INFO    | paklex.ocr | OCR page 2: 185 words
+2026-10-25 16:18:43,831 | INFO    | paklex.ocr | OCR page 3: 206 words
+2026-10-25 16:18:48,544 | INFO    | paklex.ocr | OCR page 4: 191 words
+2026-10-25 16:18:53,879 | INFO    | paklex.ocr | OCR page 5: 201 words
+2026-10-25 16:18:59,189 | INFO    | paklex.ocr | OCR page 6: 171 words
+2026-10-25 16:19:04,064 | INFO    | paklex.ocr | OCR page 7: 188 words
+2026-10-25 16:19:08,388 | INFO    | paklex.ocr | OCR page 8: 194 words
+2026-10-25 16:19:13,489 | INFO    | paklex.ocr | OCR page 9: 219 words
+2026-10-25 16:19:18,437 | INFO    | paklex.ocr | OCR page 10: 202 words
+2026-10-25 16:19:22,957 | INFO    | paklex.ocr | OCR page 11: 195 words
+2026-10-25 16:19:27,573 | INFO    | paklex.ocr | OCR page 12: 210 words
+2026-10-25 16:19:32,418 | INFO    | paklex.ocr | OCR page 13: 205 words
+2026-10-25 16:19:36,607 | INFO    | paklex.ocr | OCR page 14: 115 words
+2026-10-25 16:19:36,607 | INFO    | paklex.ocr | OCR used (14 pages, 2707 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5674.pdf
+2026-10-25 16:19:50,835 | INFO    | paklex.ocr | OCR page 1: 221 words
+2026-10-25 16:19:56,411 | INFO    | paklex.ocr | OCR page 2: 220 words
+2026-10-25 16:20:02,531 | INFO    | paklex.ocr | OCR page 3: 232 words
+2026-10-25 16:20:10,191 | INFO    | paklex.ocr | OCR page 4: 226 words
+2026-10-25 16:20:10,192 | INFO    | paklex.ocr | OCR used (4 pages, 915 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5943.pdf
+2026-10-25 16:20:28,371 | INFO    | paklex.ocr | OCR page 1: 173 words
+2026-10-25 16:20:33,828 | INFO    | paklex.ocr | OCR page 2: 192 words
+2026-10-25 16:20:38,852 | INFO    | paklex.ocr | OCR page 3: 170 words
+2026-10-25 16:20:44,142 | INFO    | paklex.ocr | OCR page 4: 171 words
+2026-10-25 16:20:49,015 | INFO    | paklex.ocr | OCR page 5: 162 words
+2026-10-25 16:20:54,638 | INFO    | paklex.ocr | OCR page 6: 184 words
+2026-10-25 16:20:59,064 | INFO    | paklex.ocr | OCR page 7: 183 words
+2026-10-25 16:21:05,569 | INFO    | paklex.ocr | OCR page 8: 169 words
+2026-10-25 16:21:10,627 | INFO    | paklex.ocr | OCR page 9: 205 words
+2026-10-25 16:21:13,773 | INFO    | paklex.ocr | OCR page 10: 79 words
+2026-10-25 16:21:13,774 | INFO    | paklex.ocr | OCR used (10 pages, 1728 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5640.pdf
+2026-10-25 16:21:28,137 | INFO    | paklex.ocr | OCR page 1: 226 words
+2026-10-25 16:21:35,515 | INFO    | paklex.ocr | OCR page 2: 282 words
+2026-10-25 16:21:42,785 | INFO    | paklex.ocr | OCR page 3: 282 words
+2026-10-25 16:21:48,609 | INFO    | paklex.ocr | OCR page 4: 215 words
+2026-10-25 16:21:48,611 | INFO    | paklex.ocr | OCR used (4 pages, 1021 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5559.pdf
+2026-10-25 16:22:04,964 | INFO    | paklex.ocr | OCR page 1: 210 words
+2026-10-25 16:22:13,132 | INFO    | paklex.ocr | OCR page 2: 295 words
+2026-10-25 16:22:21,845 | INFO    | paklex.ocr | OCR page 3: 321 words
+2026-10-25 16:22:33,966 | INFO    | paklex.ocr | OCR page 4: 339 words
+2026-10-25 16:22:43,819 | INFO    | paklex.ocr | OCR page 5: 314 words
+2026-10-25 16:22:52,349 | INFO    | paklex.ocr | OCR page 6: 295 words
+2026-10-25 16:23:00,586 | INFO    | paklex.ocr | OCR page 7: 296 words
+2026-10-25 16:23:08,701 | INFO    | paklex.ocr | OCR page 8: 269 words
+2026-10-25 16:23:15,731 | INFO    | paklex.ocr | OCR page 9: 270 words
+2026-10-25 16:23:27,277 | INFO    | paklex.ocr | OCR page 10: 257 words
+2026-10-25 16:23:36,751 | INFO    | paklex.ocr | OCR page 11: 318 words
+2026-10-25 16:23:44,634 | INFO    | paklex.ocr | OCR page 12: 315 words
+2026-10-25 16:23:52,157 | INFO    | paklex.ocr | OCR page 13: 308 words
+2026-10-25 16:24:00,462 | INFO    | paklex.ocr | OCR page 14: 263 words
+2026-10-25 16:24:09,439 | INFO    | paklex.ocr | OCR page 15: 316 words
+2026-10-25 16:24:17,537 | INFO    | paklex.ocr | OCR page 16: 308 words
+2026-10-25 16:24:29,315 | INFO    | paklex.ocr | OCR page 17: 347 words
+2026-10-25 16:24:36,761 | INFO    | paklex.ocr | OCR page 18: 284 words
+2026-10-25 16:24:41,258 | INFO    | paklex.ocr | OCR page 19: 30 words
+2026-10-25 16:24:41,284 | INFO    | paklex.ocr | OCR used (19 pages, 5431 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5413.pdf
+2026-10-25 16:24:58,734 | INFO    | paklex.ocr | OCR page 1: 189 words
+2026-10-25 16:25:04,210 | INFO    | paklex.ocr | OCR page 2: 179 words
+2026-10-25 16:25:09,660 | INFO    | paklex.ocr | OCR page 3: 202 words
+2026-10-25 16:25:16,712 | INFO    | paklex.ocr | OCR page 4: 169 words
+2026-10-25 16:25:22,704 | INFO    | paklex.ocr | OCR page 5: 216 words
+2026-10-25 16:25:28,773 | INFO    | paklex.ocr | OCR page 6: 187 words
+2026-10-25 16:25:35,077 | INFO    | paklex.ocr | OCR page 7: 166 words
+2026-10-25 16:25:41,157 | INFO    | paklex.ocr | OCR page 8: 219 words
+2026-10-25 16:25:46,709 | INFO    | paklex.ocr | OCR page 9: 201 words
+2026-10-25 16:25:52,951 | INFO    | paklex.ocr | OCR page 10: 229 words
+2026-10-25 16:25:59,087 | INFO    | paklex.ocr | OCR page 11: 208 words
+2026-10-25 16:26:05,627 | INFO    | paklex.ocr | OCR page 12: 231 words
+2026-10-25 16:26:11,009 | INFO    | paklex.ocr | OCR page 13: 193 words
+2026-10-25 16:26:16,220 | INFO    | paklex.ocr | OCR page 14: 109 words
+2026-10-25 16:26:16,220 | INFO    | paklex.ocr | OCR used (14 pages, 2754 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5449.pdf
+2026-10-25 16:26:30,805 | INFO    | paklex.ocr | OCR page 1: 197 words
+2026-10-25 16:26:37,044 | INFO    | paklex.ocr | OCR page 2: 210 words
+2026-10-25 16:26:43,503 | INFO    | paklex.ocr | OCR page 3: 204 words
+2026-10-25 16:26:50,023 | INFO    | paklex.ocr | OCR page 4: 238 words
+2026-10-25 16:26:56,185 | INFO    | paklex.ocr | OCR page 5: 228 words
+2026-10-25 16:27:02,705 | INFO    | paklex.ocr | OCR page 6: 231 words
+2026-10-25 16:27:09,852 | INFO    | paklex.ocr | OCR page 7: 221 words
+2026-10-25 16:27:18,160 | INFO    | paklex.ocr | OCR page 8: 278 words
+2026-10-25 16:27:24,775 | INFO    | paklex.ocr | OCR page 9: 155 words
+2026-10-25 16:27:24,775 | INFO    | paklex.ocr | OCR used (9 pages, 1998 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5530.pdf
+2026-10-25 16:27:40,607 | INFO    | paklex.ocr | OCR page 1: 218 words
+2026-10-25 16:27:49,613 | INFO    | paklex.ocr | OCR page 2: 319 words
+2026-10-25 16:27:58,601 | INFO    | paklex.ocr | OCR page 3: 315 words
+2026-10-25 16:28:09,342 | INFO    | paklex.ocr | OCR page 4: 339 words
+2026-10-25 16:28:19,179 | INFO    | paklex.ocr | OCR page 5: 385 words
+2026-10-25 16:28:29,193 | INFO    | paklex.ocr | OCR page 6: 403 words
+2026-10-25 16:28:38,693 | INFO    | paklex.ocr | OCR page 7: 245 words
+2026-10-25 16:28:38,693 | INFO    | paklex.ocr | OCR used (7 pages, 2252 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5936.pdf
+2026-10-25 16:28:50,732 | INFO    | paklex.ocr | OCR page 1: 165 words
+2026-10-25 16:28:59,259 | INFO    | paklex.ocr | OCR page 2: 292 words
+2026-10-25 16:29:08,625 | INFO    | paklex.ocr | OCR page 3: 314 words
+2026-10-25 16:29:20,340 | INFO    | paklex.ocr | OCR page 4: 291 words
+2026-10-25 16:29:30,765 | INFO    | paklex.ocr | OCR page 5: 313 words
+2026-10-25 16:29:45,459 | INFO    | paklex.ocr | OCR page 6: 240 words
+2026-10-25 16:29:45,459 | INFO    | paklex.ocr | OCR used (6 pages, 1639 words): https://sys.lhc.gov.pk/appjudgments/2017LHC5782.pdf
+2026-10-25 16:30:01,553 | INFO    | paklex.ocr | OCR page 1: 267 words
+2026-10-25 16:30:12,405 | INFO    | paklex.ocr | OCR page 2: 260 words
+2026-10-25 16:30:26,552 | INFO    | paklex.ocr | OCR page 3: 415 words
+2026-10-25 16:30:35,224 | INFO    | paklex.ocr | OCR page 4: 308 words
+2026-10-25 16:30:43,912 | INFO    | paklex.ocr | OCR page 5: 243 words
+2026-10-25 16:30:43,914 | INFO    | paklex.ocr | OCR used (5 pages, 1513 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4035.pdf
+2026-10-25 16:31:05,347 | INFO    | paklex.ocr | OCR page 1: 227 words
+2026-10-25 16:31:19,141 | INFO    | paklex.ocr | OCR page 2: 496 words
+2026-10-25 16:31:35,815 | INFO    | paklex.ocr | OCR page 3: 492 words
+2026-10-25 16:31:46,775 | INFO    | paklex.ocr | OCR page 4: 383 words
+2026-10-25 16:31:57,267 | INFO    | paklex.ocr | OCR page 5: 263 words
+2026-10-25 16:32:06,133 | INFO    | paklex.ocr | OCR page 6: 350 words
+2026-10-25 16:32:21,462 | INFO    | paklex.ocr | OCR page 7: 389 words
+2026-10-25 16:32:31,793 | INFO    | paklex.ocr | OCR page 8: 347 words
+2026-10-25 16:32:41,415 | INFO    | paklex.ocr | OCR page 9: 394 words
+2026-10-25 16:32:48,261 | INFO    | paklex.ocr | OCR page 10: 241 words
+2026-10-25 16:32:48,263 | INFO    | paklex.ocr | OCR used (10 pages, 3622 words): https://sys.lhc.gov.pk/appjudgments/2018LHC2490.pdf
+2026-10-25 16:33:01,999 | INFO    | paklex.ocr | OCR page 1: 185 words
+2026-10-25 16:33:09,622 | INFO    | paklex.ocr | OCR page 2: 194 words
+2026-10-25 16:33:18,567 | INFO    | paklex.ocr | OCR page 3: 219 words
+2026-10-25 16:33:25,936 | INFO    | paklex.ocr | OCR page 4: 161 words
+2026-10-25 16:33:34,642 | INFO    | paklex.ocr | OCR page 5: 284 words
+2026-10-25 16:33:42,531 | INFO    | paklex.ocr | OCR page 6: 255 words
+2026-10-25 16:33:49,940 | INFO    | paklex.ocr | OCR page 7: 270 words
+2026-10-25 16:33:54,559 | INFO    | paklex.ocr | OCR page 8: 76 words
+2026-10-25 16:33:54,559 | INFO    | paklex.ocr | OCR used (8 pages, 1676 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1920.pdf
+2026-10-25 16:34:07,974 | INFO    | paklex.ocr | OCR page 1: 188 words
+2026-10-25 16:34:17,357 | INFO    | paklex.ocr | OCR page 2: 167 words
+2026-10-25 16:34:24,778 | INFO    | paklex.ocr | OCR page 3: 266 words
+2026-10-25 16:34:32,652 | INFO    | paklex.ocr | OCR page 4: 270 words
+2026-10-25 16:34:42,619 | INFO    | paklex.ocr | OCR page 5: 357 words
+2026-10-25 16:34:49,551 | INFO    | paklex.ocr | OCR page 6: 305 words
+2026-10-25 16:34:57,352 | INFO    | paklex.ocr | OCR page 7: 289 words
+2026-10-25 16:35:05,078 | INFO    | paklex.ocr | OCR page 8: 294 words
+2026-10-25 16:35:12,908 | INFO    | paklex.ocr | OCR page 9: 273 words
+2026-10-25 16:35:18,319 | INFO    | paklex.ocr | OCR page 10: 142 words
+2026-10-25 16:35:18,321 | INFO    | paklex.ocr | OCR used (10 pages, 2591 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1928.pdf
+2026-10-25 16:35:32,445 | INFO    | paklex.ocr | OCR page 1: 193 words
+2026-10-25 16:35:42,764 | INFO    | paklex.ocr | OCR page 2: 304 words
+2026-10-25 16:35:50,952 | INFO    | paklex.ocr | OCR page 3: 314 words
+2026-10-25 16:35:58,846 | INFO    | paklex.ocr | OCR page 4: 318 words
+2026-10-25 16:36:03,050 | INFO    | paklex.ocr | OCR page 5: 81 words
+2026-10-25 16:36:03,051 | INFO    | paklex.ocr | OCR used (5 pages, 1230 words): https://sys.lhc.gov.pk/appjudgments/2018LHC3999.pdf
+2026-10-25 16:36:15,420 | INFO    | paklex.ocr | OCR page 1: 174 words
+2026-10-25 16:36:23,676 | INFO    | paklex.ocr | OCR page 2: 250 words
+2026-10-25 16:36:32,744 | INFO    | paklex.ocr | OCR page 3: 312 words
+2026-10-25 16:36:41,334 | INFO    | paklex.ocr | OCR page 4: 308 words
+2026-10-25 16:36:49,392 | INFO    | paklex.ocr | OCR page 5: 314 words
+2026-10-25 16:36:58,789 | INFO    | paklex.ocr | OCR page 6: 294 words
+2026-10-25 16:37:07,674 | INFO    | paklex.ocr | OCR page 7: 339 words
+2026-10-25 16:37:16,237 | INFO    | paklex.ocr | OCR page 8: 282 words
+2026-10-25 16:37:24,679 | INFO    | paklex.ocr | OCR page 9: 334 words
+2026-10-25 16:37:30,940 | INFO    | paklex.ocr | OCR page 10: 210 words
+2026-10-25 16:37:30,941 | INFO    | paklex.ocr | OCR used (10 pages, 2857 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1357.pdf
+2026-10-25 16:37:43,117 | INFO    | paklex.ocr | OCR page 1: 199 words
+2026-10-25 16:37:52,162 | INFO    | paklex.ocr | OCR page 2: 251 words
+2026-10-25 16:37:59,965 | INFO    | paklex.ocr | OCR page 3: 261 words
+2026-10-25 16:38:06,911 | INFO    | paklex.ocr | OCR page 4: 285 words
+2026-10-25 16:38:13,805 | INFO    | paklex.ocr | OCR page 5: 287 words
+2026-10-25 16:38:22,399 | INFO    | paklex.ocr | OCR page 6: 299 words
+2026-10-25 16:38:29,774 | INFO    | paklex.ocr | OCR page 7: 310 words
+2026-10-25 16:38:36,235 | INFO    | paklex.ocr | OCR page 8: 295 words
+2026-10-25 16:38:40,027 | INFO    | paklex.ocr | OCR page 9: 62 words
+2026-10-25 16:38:40,028 | INFO    | paklex.ocr | OCR used (9 pages, 2285 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1342.pdf
+2026-10-25 16:38:53,455 | INFO    | paklex.ocr | OCR page 1: 243 words
+2026-10-25 16:39:01,318 | INFO    | paklex.ocr | OCR page 2: 316 words
+2026-10-25 16:39:08,902 | INFO    | paklex.ocr | OCR page 3: 346 words
+2026-10-25 16:39:16,406 | INFO    | paklex.ocr | OCR page 4: 295 words
+2026-10-25 16:39:24,279 | INFO    | paklex.ocr | OCR page 5: 260 words
+2026-10-25 16:39:30,904 | INFO    | paklex.ocr | OCR page 6: 282 words
+2026-10-25 16:39:39,061 | INFO    | paklex.ocr | OCR page 7: 382 words
+2026-10-25 16:39:47,679 | INFO    | paklex.ocr | OCR page 8: 323 words
+2026-10-25 16:39:55,195 | INFO    | paklex.ocr | OCR page 9: 372 words
+2026-10-25 16:40:03,479 | INFO    | paklex.ocr | OCR page 10: 354 words
+2026-10-25 16:40:13,512 | INFO    | paklex.ocr | OCR page 11: 340 words
+2026-10-25 16:40:22,048 | INFO    | paklex.ocr | OCR page 12: 369 words
+2026-10-25 16:40:30,656 | INFO    | paklex.ocr | OCR page 13: 232 words
+2026-10-25 16:40:30,658 | INFO    | paklex.ocr | OCR used (13 pages, 4166 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4284.pdf
+2026-10-25 16:40:49,056 | INFO    | paklex.ocr | OCR page 1: 190 words
+2026-10-25 16:40:59,650 | INFO    | paklex.ocr | OCR page 2: 212 words
+2026-10-25 16:41:10,998 | INFO    | paklex.ocr | OCR page 3: 225 words
+2026-10-25 16:41:22,443 | INFO    | paklex.ocr | OCR page 4: 267 words
+2026-10-25 16:41:33,411 | INFO    | paklex.ocr | OCR page 5: 301 words
+2026-10-25 16:41:42,285 | INFO    | paklex.ocr | OCR page 6: 164 words
+2026-10-25 16:41:42,287 | INFO    | paklex.ocr | OCR used (6 pages, 1383 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4079.pdf
+2026-10-25 16:42:01,331 | INFO    | paklex.ocr | OCR page 1: 238 words
+2026-10-25 16:42:14,294 | INFO    | paklex.ocr | OCR page 2: 288 words
+2026-10-25 16:42:24,096 | INFO    | paklex.ocr | OCR page 3: 322 words
+2026-10-25 16:42:35,096 | INFO    | paklex.ocr | OCR page 4: 317 words
+2026-10-25 16:42:45,602 | INFO    | paklex.ocr | OCR page 5: 307 words
+2026-10-25 16:42:55,195 | INFO    | paklex.ocr | OCR page 6: 206 words
+2026-10-25 16:42:55,197 | INFO    | paklex.ocr | OCR used (6 pages, 1702 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4260.pdf
+2026-10-25 16:43:13,154 | INFO    | paklex.ocr | OCR page 1: 239 words
+2026-10-25 16:43:23,199 | INFO    | paklex.ocr | OCR page 2: 275 words
+2026-10-25 16:43:33,823 | INFO    | paklex.ocr | OCR page 3: 319 words
+2026-10-25 16:43:45,009 | INFO    | paklex.ocr | OCR page 4: 334 words
+2026-10-25 16:43:52,496 | INFO    | paklex.ocr | OCR page 5: 318 words
+2026-10-25 16:43:58,139 | INFO    | paklex.ocr | OCR page 6: 240 words
+2026-10-25 16:43:58,140 | INFO    | paklex.ocr | OCR used (6 pages, 1749 words): https://sys.lhc.gov.pk/appjudgments/2018LHC1351.pdf
+2026-10-25 16:44:08,312 | INFO    | paklex.ocr | OCR page 1: 162 words
+2026-10-25 16:44:14,034 | INFO    | paklex.ocr | OCR page 2: 181 words
+2026-10-25 16:44:18,476 | INFO    | paklex.ocr | OCR page 3: 173 words
+2026-10-25 16:44:24,459 | INFO    | paklex.ocr | OCR page 4: 182 words
+2026-10-25 16:44:30,434 | INFO    | paklex.ocr | OCR page 5: 158 words
+2026-10-25 16:44:36,707 | INFO    | paklex.ocr | OCR page 6: 201 words
+2026-10-25 16:44:43,371 | INFO    | paklex.ocr | OCR page 7: 214 words
+2026-10-25 16:44:49,844 | INFO    | paklex.ocr | OCR page 8: 210 words
+2026-10-25 16:44:53,745 | INFO    | paklex.ocr | OCR page 9: 73 words
+2026-10-25 16:44:53,746 | INFO    | paklex.ocr | OCR used (9 pages, 1590 words): https://sys.lhc.gov.pk/appjudgments/2018LHC3875.pdf
+2026-10-25 16:45:05,014 | INFO    | paklex.ocr | OCR page 1: 152 words
+2026-10-25 16:45:11,422 | INFO    | paklex.ocr | OCR page 2: 251 words
+2026-10-25 16:45:18,727 | INFO    | paklex.ocr | OCR page 3: 264 words
+2026-10-25 16:45:26,632 | INFO    | paklex.ocr | OCR page 4: 256 words
+2026-10-25 16:45:31,829 | INFO    | paklex.ocr | OCR page 5: 166 words
+2026-10-25 16:45:31,830 | INFO    | paklex.ocr | OCR used (5 pages, 1109 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4312.pdf
+2026-10-25 16:45:44,255 | INFO    | paklex.ocr | OCR page 1: 221 words
+2026-10-25 16:45:52,833 | INFO    | paklex.ocr | OCR page 2: 267 words
+2026-10-25 16:45:59,685 | INFO    | paklex.ocr | OCR page 3: 293 words
+2026-10-25 16:46:06,758 | INFO    | paklex.ocr | OCR page 4: 257 words
+2026-10-25 16:46:13,533 | INFO    | paklex.ocr | OCR page 5: 273 words
+2026-10-25 16:46:19,976 | INFO    | paklex.ocr | OCR page 6: 312 words
+2026-10-25 16:46:25,735 | INFO    | paklex.ocr | OCR page 7: 305 words
+2026-10-25 16:46:32,117 | INFO    | paklex.ocr | OCR page 8: 262 words
+2026-10-25 16:46:40,318 | INFO    | paklex.ocr | OCR page 9: 256 words
+2026-10-25 16:46:46,335 | INFO    | paklex.ocr | OCR page 10: 270 words
+2026-10-25 16:46:48,872 | INFO    | paklex.ocr | OCR page 11: 59 words
+2026-10-25 16:46:48,874 | INFO    | paklex.ocr | OCR used (11 pages, 2819 words): https://sys.lhc.gov.pk/appjudgments/2018LHC4244.pdf
+2026-10-25 16:46:58,312 | INFO    | paklex.ocr | OCR page 1: 199 words
+2026-10-25 16:47:05,360 | INFO    | paklex.ocr | OCR page 2: 238 words
+2026-10-25 16:47:11,784 | INFO    | paklex.ocr | OCR page 3: 222 words
+2026-10-25 16:47:11,785 | INFO    | paklex.ocr | OCR used (3 pages, 671 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4992.pdf
+2026-10-25 16:47:21,380 | INFO    | paklex.ocr | OCR page 1: 179 words
+2026-10-25 16:47:29,837 | INFO    | paklex.ocr | OCR page 2: 318 words
+2026-10-25 16:47:36,894 | INFO    | paklex.ocr | OCR page 3: 189 words
+2026-10-25 16:47:36,895 | INFO    | paklex.ocr | OCR used (3 pages, 698 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4989.pdf
+2026-10-25 16:47:45,705 | INFO    | paklex.ocr | OCR page 1: 202 words
+2026-10-25 16:47:51,472 | INFO    | paklex.ocr | OCR page 2: 233 words
+2026-10-25 16:47:56,938 | INFO    | paklex.ocr | OCR page 3: 161 words
+2026-10-25 16:47:56,939 | INFO    | paklex.ocr | OCR used (3 pages, 608 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5262.pdf
+2026-10-25 16:48:07,992 | INFO    | paklex.ocr | OCR page 1: 201 words
+2026-10-25 16:48:16,013 | INFO    | paklex.ocr | OCR page 2: 265 words
+2026-10-25 16:48:23,172 | INFO    | paklex.ocr | OCR page 3: 236 words
+2026-10-25 16:48:30,159 | INFO    | paklex.ocr | OCR page 4: 238 words
+2026-10-25 16:48:37,804 | INFO    | paklex.ocr | OCR page 5: 207 words
+2026-10-25 16:48:37,808 | INFO    | paklex.ocr | OCR used (5 pages, 1167 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5265.pdf
+2026-10-25 16:48:52,397 | INFO    | paklex.ocr | OCR page 1: 221 words
+2026-10-25 16:48:59,523 | INFO    | paklex.ocr | OCR page 2: 262 words
+2026-10-25 16:49:05,866 | INFO    | paklex.ocr | OCR page 3: 192 words
+2026-10-25 16:49:05,866 | INFO    | paklex.ocr | OCR used (3 pages, 687 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5270.pdf
+2026-10-25 16:49:16,362 | INFO    | paklex.ocr | OCR page 1: 184 words
+2026-10-25 16:49:24,015 | INFO    | paklex.ocr | OCR page 2: 310 words
+2026-10-25 16:49:33,404 | INFO    | paklex.ocr | OCR page 3: 309 words
+2026-10-25 16:49:41,141 | INFO    | paklex.ocr | OCR page 4: 257 words
+2026-10-25 16:49:41,142 | INFO    | paklex.ocr | OCR used (4 pages, 1076 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4985.pdf
+2026-10-25 16:49:50,159 | INFO    | paklex.ocr | OCR page 1: 190 words
+2026-10-25 16:49:56,664 | INFO    | paklex.ocr | OCR page 2: 235 words
+2026-10-25 16:49:58,532 | INFO    | paklex.ocr | OCR page 3: 10 words
+2026-10-25 16:49:58,532 | INFO    | paklex.ocr | OCR used (3 pages, 447 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5149.pdf
+2026-10-25 16:50:12,684 | INFO    | paklex.ocr | OCR page 1: 230 words
+2026-10-25 16:50:19,785 | INFO    | paklex.ocr | OCR page 2: 233 words
+2026-10-25 16:50:27,738 | INFO    | paklex.ocr | OCR page 3: 319 words
+2026-10-25 16:50:35,246 | INFO    | paklex.ocr | OCR page 4: 290 words
+2026-10-25 16:50:41,777 | INFO    | paklex.ocr | OCR page 5: 289 words
+2026-10-25 16:50:45,439 | INFO    | paklex.ocr | OCR page 6: 59 words
+2026-10-25 16:50:45,440 | INFO    | paklex.ocr | OCR used (6 pages, 1444 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4917.pdf
+2026-10-25 16:50:59,886 | INFO    | paklex.ocr | OCR page 1: 230 words
+2026-10-25 16:51:07,760 | INFO    | paklex.ocr | OCR page 2: 244 words
+2026-10-25 16:51:16,293 | INFO    | paklex.ocr | OCR page 3: 259 words
+2026-10-25 16:51:24,298 | INFO    | paklex.ocr | OCR page 4: 276 words
+2026-10-25 16:51:32,182 | INFO    | paklex.ocr | OCR page 5: 273 words
+2026-10-25 16:51:38,695 | INFO    | paklex.ocr | OCR page 6: 216 words
+2026-10-25 16:51:38,696 | INFO    | paklex.ocr | OCR used (6 pages, 1522 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5040.pdf
+2026-10-25 16:51:50,167 | INFO    | paklex.ocr | OCR page 1: 228 words
+2026-10-25 16:51:57,360 | INFO    | paklex.ocr | OCR page 2: 279 words
+2026-10-25 16:52:04,494 | INFO    | paklex.ocr | OCR page 3: 244 words
+2026-10-25 16:52:09,792 | INFO    | paklex.ocr | OCR page 4: 89 words
+2026-10-25 16:52:09,793 | INFO    | paklex.ocr | OCR used (4 pages, 856 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5046.pdf
+2026-10-25 16:52:22,705 | INFO    | paklex.ocr | OCR page 1: 178 words
+2026-10-25 16:52:30,078 | INFO    | paklex.ocr | OCR page 2: 189 words
+2026-10-25 16:52:37,398 | INFO    | paklex.ocr | OCR page 3: 189 words
+2026-10-25 16:52:44,119 | INFO    | paklex.ocr | OCR page 4: 193 words
+2026-10-25 16:52:48,089 | INFO    | paklex.ocr | OCR page 5: 29 words
+2026-10-25 16:52:48,089 | INFO    | paklex.ocr | OCR used (5 pages, 798 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5167.pdf
+2026-10-25 16:53:02,148 | INFO    | paklex.ocr | OCR page 1: 247 words
+2026-10-25 16:53:11,499 | INFO    | paklex.ocr | OCR page 2: 260 words
+2026-10-25 16:53:19,160 | INFO    | paklex.ocr | OCR page 3: 213 words
+2026-10-25 16:53:19,161 | INFO    | paklex.ocr | OCR used (3 pages, 732 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4911.pdf
+2026-10-25 16:53:31,788 | INFO    | paklex.ocr | OCR page 1: 175 words
+2026-10-25 16:53:40,721 | INFO    | paklex.ocr | OCR page 2: 274 words
+2026-10-25 16:53:49,990 | INFO    | paklex.ocr | OCR page 3: 323 words
+2026-10-25 16:53:58,944 | INFO    | paklex.ocr | OCR page 4: 282 words
+2026-10-25 16:54:08,275 | INFO    | paklex.ocr | OCR page 5: 287 words
+2026-10-25 16:54:16,190 | INFO    | paklex.ocr | OCR page 6: 294 words
+2026-10-25 16:54:24,259 | INFO    | paklex.ocr | OCR page 7: 245 words
+2026-10-25 16:54:31,604 | INFO    | paklex.ocr | OCR page 8: 304 words
+2026-10-25 16:54:39,820 | INFO    | paklex.ocr | OCR page 9: 305 words
+2026-10-25 16:54:48,058 | INFO    | paklex.ocr | OCR page 10: 287 words
+2026-10-25 16:54:56,410 | INFO    | paklex.ocr | OCR page 11: 222 words
+2026-10-25 16:54:56,412 | INFO    | paklex.ocr | OCR used (11 pages, 3042 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4923.pdf
+2026-10-25 16:55:05,660 | INFO    | paklex.ocr | OCR page 1: 161 words
+2026-10-25 16:55:13,842 | INFO    | paklex.ocr | OCR page 2: 293 words
+2026-10-25 16:55:19,722 | INFO    | paklex.ocr | OCR page 3: 124 words
+2026-10-25 16:55:19,722 | INFO    | paklex.ocr | OCR used (3 pages, 590 words): https://sys.lhc.gov.pk/appjudgments/2019LHC4908.pdf
+2026-10-25 16:55:45,719 | INFO    | paklex.ocr | OCR page 1: 222 words
+2026-10-25 16:55:50,467 | INFO    | paklex.ocr | OCR page 2: 239 words
+2026-10-25 16:55:50,468 | INFO    | paklex.ocr | OCR used (2 pages, 469 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5114.pdf
+2026-10-25 16:56:01,754 | INFO    | paklex.ocr | OCR page 1: 160 words
+2026-10-25 16:56:09,024 | INFO    | paklex.ocr | OCR page 2: 223 words
+2026-10-25 16:56:17,819 | INFO    | paklex.ocr | OCR page 3: 279 words
+2026-10-25 16:56:23,052 | INFO    | paklex.ocr | OCR page 4: 147 words
+2026-10-25 16:56:23,053 | INFO    | paklex.ocr | OCR used (4 pages, 825 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5250.pdf
+2026-10-25 16:56:33,284 | INFO    | paklex.ocr | OCR page 1: 216 words
+2026-10-25 16:56:41,253 | INFO    | paklex.ocr | OCR page 2: 237 words
+2026-10-25 16:56:41,253 | INFO    | paklex.ocr | OCR used (2 pages, 461 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5053.pdf
+2026-10-25 16:56:51,900 | INFO    | paklex.ocr | OCR page 1: 212 words
+2026-10-25 16:56:59,209 | INFO    | paklex.ocr | OCR page 2: 293 words
+2026-10-25 16:57:06,974 | INFO    | paklex.ocr | OCR page 3: 279 words
+2026-10-25 16:57:12,530 | INFO    | paklex.ocr | OCR page 4: 87 words
+2026-10-25 16:57:12,531 | INFO    | paklex.ocr | OCR used (4 pages, 887 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5156.pdf
+2026-10-25 16:57:24,559 | INFO    | paklex.ocr | OCR page 1: 227 words
+2026-10-25 16:57:32,727 | INFO    | paklex.ocr | OCR page 2: 243 words
+2026-10-25 16:57:40,022 | INFO    | paklex.ocr | OCR page 3: 211 words
+2026-10-25 16:57:40,024 | INFO    | paklex.ocr | OCR used (3 pages, 693 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5247.pdf
+2026-10-25 16:57:52,491 | INFO    | paklex.ocr | OCR page 1: 210 words
+2026-10-25 16:57:59,510 | INFO    | paklex.ocr | OCR page 2: 261 words
+2026-10-25 16:58:07,704 | INFO    | paklex.ocr | OCR page 3: 237 words
+2026-10-25 16:58:15,688 | INFO    | paklex.ocr | OCR page 4: 302 words
+2026-10-25 16:58:19,552 | INFO    | paklex.ocr | OCR page 5: 41 words
+2026-10-25 16:58:19,553 | INFO    | paklex.ocr | OCR used (5 pages, 1071 words): https://sys.lhc.gov.pk/appjudgments/2019LHC5016.pdf
+2026-10-25 16:58:31,599 | INFO    | paklex.ocr | OCR page 1: 214 words

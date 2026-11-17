@@ -1,0 +1,84 @@
+PAKLEX DATASET STATISTICS
+==========================
+
+SUB-DATASET 1: COURT JUDGMENTS  [cleaned_judgments.jsonl]
+  Total judgments:            8563
+  Supreme Court (SCP):        1391
+  Lahore High Court (LHC):    4335
+  Sindh High Court (SHC):     176
+  Islamabad High Court (IHC): 2661
+
+  By Case Type:
+    Land and Property:        839 (10%)
+    Criminal Matter:          2690 (31%)
+    Family Law:               199 (2%)
+    Civil Dispute:            98 (1%)
+    Commercial Dispute:       910 (11%)
+    Constitutional Petition:  1688 (20%)
+    Employment Dispute:       521 (6%)
+    Other:                    1618 (19%)
+
+  By Verdict:
+    Appeal Allowed:           662 (8%)
+    Appeal Dismissed:         1364 (16%)
+    Petition Accepted:        1656 (19%)
+    Petition Dismissed:       2234 (26%)
+    Case Remanded:            472 (6%)
+    Other:                    2175 (25%)
+
+  By Language:
+    English:                  8178 (96%)
+    Mixed:                    317 (4%)
+    Urdu:                     68 (1%)
+
+  Scanned PDFs (needed OCR):  79 (1%)
+  Average word count:         3213 words
+  Shortest judgment:          104 words
+  Longest judgment:           76577 words
+  Year range:                 1960 to 2026
+
+SUB-DATASET 2: STATUTORY SECTIONS
+  Total sections:             27845
+  Total Acts covered:         975
+
+  By Legal Area:
+    Contract Law:             1920 sections
+    Criminal Law:             4594 sections
+    Civil Procedure:          2204 sections
+    Property Law:             2218 sections
+    Tenancy Law:              241 sections
+    Employment Law:           1764 sections
+    Corporate Law:            3548 sections
+    Tax Law:                  1343 sections
+    Family Law:               826 sections
+    Other:                    9187 sections
+
+  Sections with Explanations: 914
+  Sections with Exceptions:   39
+  Average section length:     179 words
+
+  Top 10 Acts by section count:
+    1. Code of Civil Procedure 1908: 745 sections
+    2. Pakistan Penal Code 1860: 584 sections
+    3. Pakistan Merchant Shipping Ordinance 2001: 575 sections
+    4. Companies Act 2017: 515 sections
+    5. Code of Criminal Procedure 1898: 487 sections
+    6. Succession Act 1925: 391 sections
+    7. Income Tax Ordinance 2001: 377 sections
+    8. Cantonments Act 1924: 313 sections
+    9. Cantonments Ordinance 2002: 291 sections
+    10. Elections Act 2017: 243 sections
+
+SUB-DATASET 3: CONSTITUTION
+  Total Articles:             326
+  Total Schedules:            6
+  Fundamental Rights:         25 (Articles 8-28)
+  Directive Principles:       12 (Articles 29-40)
+  Articles with amendments:   202
+  Average Article length:     157 words
+
+OVERALL PAKLEX TOTALS
+  Total entries:              36741
+  Total words in corpus:      32555848
+  Estimated size:             288.3 MB
+  Collection completed:       2026-10-25T18:24:29

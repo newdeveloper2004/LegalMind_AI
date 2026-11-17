@@ -1,0 +1,47 @@
+PakLex AI prompt report (Plan 1, Step 2)
+============================================
+Total prompts: 8812
+
+By type (target):
+  citizen_advice         3500  (3500)
+  statute_explain        1800  (1800)
+  contract_analysis      1146  (1200)
+  judicial_reasoning     2366  (2400)
+
+By type and language:
+  citizen_advice       English       2399
+  citizen_advice       Roman Urdu    1101
+  contract_analysis    English       1047
+  contract_analysis    Roman Urdu      99
+  judicial_reasoning   English       2366
+  statute_explain      English       1510
+  statute_explain      Roman Urdu     290
+
+By legal area:
+  Criminal Law           2313
+  Contract Law           1594
+  Employment Law          955
+  Property Law            927
+  Civil Procedure         703
+  Family Law              573
+  Constitutional Law      503
+  Data Protection         300
+  Tax Law                 261
+  Tenancy Law             240
+  Corporate Law           224
+  Evidence Law            154
+  Consumer Law             52
+  Other                    13
+
+Distinct sources: 5881
+Estimated input tokens: 7.2 M (about 815 per prompt)
+
+Notes:
+  - citizen_advice: Constitutional Law has 19 usable sources, 114/300 prompts; 186 moved to fill areas
+  - citizen_advice: Tenancy Law has 67 usable sources, 201/300 prompts; 99 moved to fill areas
+  - citizen_advice: Data Protection has 78 usable sources, 234/250 prompts; 16 moved to fill areas
+  - citizen_advice: Consumer Law has 16 usable sources, 48/250 prompts; 202 moved to fill areas
+  - contract_analysis: 382 usable sources; chosen by Act: Contract Act 1872 120, Transfer of Property Act 1882 96, Sale of Goods Act 1930 49, Partnership Act 1932 40, Negotiable Instruments Act 1881 40, Arbitration Act 1940 37
+  - contract_analysis: only 1146/1200 prompts (382 sources x 3)
+  - judicial_reasoning: 4953 eligible judgments (known verdict, >=500 words, not scanned, not used by template pairs)
+  - judicial_reasoning: Sindh High Court only 66/100

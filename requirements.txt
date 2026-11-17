@@ -1,0 +1,17 @@
+# PakLex dataset builder - pinned dependencies
+# Target interpreter: Python 3.11 (paddlepaddle has no wheels for Python 3.13+)
+
+requests==2.32.3
+beautifulsoup4==4.12.3
+PyMuPDF==1.24.10
+paddlepaddle==2.6.2
+paddleocr==2.8.1
+pandas==2.2.3
+tqdm==4.66.5
+fake-useragent==1.5.1
+lxml==5.3.0
+Pillow==10.4.0
+pyarrow==17.0.0          # reads the Supreme Court corpus (parquet)
+
+# paddlepaddle 2.6 and paddleocr 2.8 are built against NumPy 1.x
+numpy==1.26.4

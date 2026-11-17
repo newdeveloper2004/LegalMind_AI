@@ -1,0 +1,881 @@
+﻿python.exe : INFO: SHC https://caselaw.shc.gov.pk/caselaw/public/home: 260 judgments listed
+At line:1 char:384
++ ... NG='utf-8'; & .\.venv\Scripts\python.exe -W ignore scripts\01_scrape_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: SHC https...udgments listed:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: SHC https://caselaw.shc.gov.pk/caselaw/public/top-trend-judgements: 0 judgments listed
+============================================================
+  PakLex Dataset Builder - Court Judgments
+  Supreme Court | Lahore HC | Sindh HC | Islamabad HC
+============================================================
+Resuming from previous session: 4383 URLs already completed
+
+SHC:   0%|          | 0/85 [00:00<?, ?it/s]INFO: OCR page 1: 131 words
+[2026-10-25 12:08:06,323] [    INFO] ocr_processor.py:70 - OCR page 1: 131 words
+INFO: OCR used (1 pages, 135 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI4NTc3Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:06,325] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 135 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI4NTc3Y2Ztcy1kYzgz&citation=
+
+SHC:   1%|          | 1/85 [00:47<1:06:39, 47.62s/it]ERROR: Response is not a PDF (application/pdf, 92373 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI2Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:10,619] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 92373 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI2Y2Ztcy1kYzgz&citation=
+
+SHC:   2%|▏         | 2/85 [00:51<30:35, 22.11s/it]  ERROR: Response is not a PDF (application/pdf, 92393 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM2Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:15,124] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 92393 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM2Y2Ztcy1kYzgz&citation=
+
+SHC:   4%|▎         | 3/85 [00:56<19:13, 14.07s/it]ERROR: Response is not a PDF (application/pdf, 88449 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzMyY2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:17,844] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 88449 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzMyY2Ztcy1kYzgz&citation=
+
+SHC:   5%|▍         | 4/85 [00:59<12:56,  9.59s/it]ERROR: Response is not a PDF (application/pdf, 88042 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM4Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:22,324] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 88042 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzM4Y2Ztcy1kYzgz&citation=
+
+SHC:   6%|▌         | 5/85 [01:03<10:19,  7.75s/it]ERROR: Response is not a PDF (application/pdf, 87142 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI4Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:25,591] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 87142 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzI4Y2Ztcy1kYzgz&citation=
+
+SHC:   7%|▋         | 6/85 [01:06<08:11,  6.22s/it]ERROR: Response is not a PDF (application/pdf, 46710 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzQwY2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:28,202] [   ERROR] pdf_extractor.py:80 - Response is not a PDF (application/pdf, 46710 bytes): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI3NzQwY2Ztcy1kYzgz&citation=
+
+SHC:   8%|▊         | 7/85 [01:09<06:33,  5.04s/it]INFO: OCR page 1: 143 words
+[2026-10-25 12:08:36,659] [    INFO] ocr_processor.py:70 - OCR page 1: 143 words
+INFO: OCR used (1 pages, 147 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTM5Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:36,659] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 147 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTM5Y2Ztcy1kYzgz&citation=
+
+SHC:   9%|▉         | 8/85 [01:17<07:52,  6.14s/it]INFO: OCR page 1: 134 words
+[2026-10-25 12:08:46,449] [    INFO] ocr_processor.py:70 - OCR page 1: 134 words
+INFO: OCR used (1 pages, 138 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQxY2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:46,451] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 138 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQxY2Ztcy1kYzgz&citation=
+
+SHC:  11%|█         | 9/85 [01:27<09:13,  7.28s/it]INFO: OCR page 1: 106 words
+[2026-10-25 12:08:55,089] [    INFO] ocr_processor.py:70 - OCR page 1: 106 words
+INFO: OCR used (1 pages, 110 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQzY2Ztcy1kYzgz&citation=
+[2026-10-25 12:08:55,089] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 110 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI2NTQzY2Ztcy1kYzgz&citation=
+
+SHC:  12%|█▏        | 10/85 [01:36<09:39,  7.72s/it]
+SHC:  13%|█▎        | 11/85 [01:42<08:48,  7.14s/it]
+SHC:  14%|█▍        | 12/85 [01:52<09:49,  8.08s/it]
+SHC:  15%|█▌        | 13/85 [01:58<09:03,  7.55s/it]INFO: OCR page 1: 104 words
+[2026-10-25 12:09:24,452] [    INFO] ocr_processor.py:70 - OCR page 1: 104 words
+INFO: OCR used (1 pages, 108 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM5Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:09:24,453] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 108 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM5Y2Ztcy1kYzgz&citation=
+
+SHC:  16%|█▋        | 14/85 [02:05<08:42,  7.36s/it]
+SHC:  18%|█▊        | 15/85 [02:10<07:37,  6.54s/it]
+SHC:  19%|█▉        | 16/85 [02:14<06:38,  5.77s/it]
+SHC:  20%|██        | 17/85 [02:20<06:36,  5.83s/it]
+SHC:  21%|██        | 18/85 [02:25<06:13,  5.57s/it]INFO: OCR page 1: 53 words
+[2026-10-25 12:09:51,591] [    INFO] ocr_processor.py:70 - OCR page 1: 53 words
+INFO: OCR used (1 pages, 57 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM1Y2Ztcy1kYzgz&citation=
+[2026-10-25 12:09:51,591] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 57 words): 
+https://caselaw.shc.gov.pk/caselaw/download-file.php?doc=MzI1NzM1Y2Ztcy1kYzgz&citation=
+
+SHC:  22%|██▏       | 19/85 [02:32<06:47,  6.17s/it]
+SHC:  24%|██▎       | 20/85 [02:38<06:33,  6.05s/it]
+SHC:  25%|██▍       | 21/85 [02:41<05:25,  5.09s/it]
+SHC:  26%|██▌       | 22/85 [02:45<04:58,  4.74s/it]
+SHC:  27%|██▋       | 23/85 [02:49<04:43,  4.57s/it]
+SHC:  28%|██▊       | 24/85 [02:54<04:43,  4.65s/it]
+SHC:  29%|██▉       | 25/85 [02:58<04:29,  4.49s/it]
+SHC:  31%|███       | 26/85 [03:01<04:04,  4.14s/it]
+SHC:  32%|███▏      | 27/85 [03:06<04:04,  4.22s/it]
+SHC:  33%|███▎      | 28/85 [03:09<03:51,  4.07s/it]
+SHC:  34%|███▍      | 29/85 [03:13<03:38,  3.91s/it]
+SHC:  35%|███▌      | 30/85 [03:18<03:52,  4.23s/it]
+SHC:  36%|███▋      | 31/85 [03:22<03:37,  4.03s/it]
+SHC:  38%|███▊      | 32/85 [03:26<03:45,  4.25s/it]
+SHC:  39%|███▉      | 33/85 [03:34<04:29,  5.19s/it]
+SHC:  40%|████      | 34/85 [03:40<04:38,  5.46s/it]
+SHC:  41%|████      | 35/85 [03:44<04:13,  5.08s/it]
+SHC:  42%|████▏     | 36/85 [03:49<04:02,  4.95s/it]
+SHC:  44%|████▎     | 37/85 [03:54<03:58,  4.96s/it]
+SHC:  45%|████▍     | 38/85 [03:59<04:03,  5.19s/it]
+SHC:  46%|████▌     | 39/85 [04:03<03:43,  4.87s/it]
+SHC:  47%|████▋     | 40/85 [04:08<03:39,  4.89s/it]
+SHC:  48%|████▊     | 41/85 [04:12<03:20,  4.57s/it]
+SHC:  49%|████▉     | 42/85 [04:15<02:56,  4.11s/it]
+SHC:  51%|█████     | 43/85 [04:19<02:50,  4.06s/it]
+SHC:  52%|█████▏    | 44/85 [04:23<02:47,  4.09s/it]
+SHC:  53%|█████▎    | 45/85 [04:26<02:31,  3.80s/it]
+SHC:  54%|█████▍    | 46/85 [04:31<02:32,  3.91s/it]
+SHC:  55%|█████▌    | 47/85 [04:34<02:24,  3.80s/it]INFO: Pausing 16s after 50 requests to caselaw.shc.gov.pk
+[2026-10-25 12:11:56,806] [    INFO] http_client.py:154 - Pausing 16s after 50 requests to caselaw.shc.gov.pk
+
+SHC:  56%|█████▋    | 48/85 [04:56<05:42,  9.26s/it]
+SHC:  58%|█████▊    | 49/85 [05:00<04:39,  7.75s/it]
+SHC:  59%|█████▉    | 50/85 [05:04<03:51,  6.61s/it]
+SHC:  60%|██████    | 51/85 [05:10<03:39,  6.46s/it]
+SHC:  61%|██████    | 52/85 [05:14<03:03,  5.57s/it]
+SHC:  62%|██████▏   | 53/85 [05:17<02:33,  4.80s/it]
+SHC:  64%|██████▎   | 54/85 [05:20<02:13,  4.29s/it]
+SHC:  65%|██████▍   | 55/85 [05:24<02:05,  4.20s/it]
+SHC:  66%|██████▌   | 56/85 [05:28<01:55,  3.98s/it]
+SHC:  67%|██████▋   | 57/85 [05:30<01:42,  3.66s/it]
+SHC:  68%|██████▊   | 58/85 [05:34<01:34,  3.50s/it]
+SHC:  69%|██████▉   | 59/85 [05:38<01:39,  3.81s/it]
+SHC:  71%|███████   | 60/85 [05:41<01:29,  3.57s/it]
+SHC:  72%|███████▏  | 61/85 [05:45<01:25,  3.56s/it]
+SHC:  73%|███████▎  | 62/85 [05:48<01:19,  3.48s/it]
+SHC:  74%|███████▍  | 63/85 [05:52<01:22,  3.76s/it]
+SHC:  75%|███████▌  | 64/85 [05:58<01:32,  4.39s/it]
+SHC:  76%|███████▋  | 65/85 [06:03<01:28,  4.45s/it]
+SHC:  78%|███████▊  | 66/85 [06:08<01:28,  4.66s/it]
+SHC:  79%|███████▉  | 67/85 [06:14<01:30,  5.00s/it]
+SHC:  80%|████████  | 68/85 [06:17<01:16,  4.53s/it]
+SHC:  81%|████████  | 69/85 [06:20<01:06,  4.13s/it]
+SHC:  82%|████████▏ | 70/85 [06:25<01:03,  4.26s/it]
+SHC:  84%|████████▎ | 71/85 [06:28<00:53,  3.79s/it]
+SHC:  85%|████████▍ | 72/85 [06:31<00:48,  3.71s/it]
+SHC:  86%|████████▌ | 73/85 [06:35<00:44,  3.74s/it]
+SHC:  87%|████████▋ | 74/85 [06:39<00:42,  3.83s/it]
+SHC:  88%|████████▊ | 75/85 [06:42<00:36,  3.66s/it]
+SHC:  89%|████████▉ | 76/85 [06:47<00:36,  4.06s/it]
+SHC:  91%|█████████ | 77/85 [06:51<00:31,  3.97s/it]
+SHC:  92%|█████████▏| 78/85 [06:57<00:32,  4.67s/it]
+SHC:  93%|█████████▎| 79/85 [07:03<00:30,  5.02s/it]
+SHC:  94%|█████████▍| 80/85 [07:07<00:23,  4.71s/it]
+SHC:  95%|█████████▌| 81/85 [07:10<00:17,  4.29s/it]
+SHC:  96%|█████████▋| 82/85 [07:15<00:12,  4.33s/it]
+SHC:  98%|█████████▊| 83/85 [07:19<00:08,  4.15s/it]
+SHC:  99%|█████████▉| 84/85 [07:21<00:03,  3.70s/it]
+SHC: 100%|██████████| 85/85 [07:27<00:00,  4.18s/it]
+SHC: 100%|██████████| 85/85 [07:27<00:00,  5.26s/it]
+INFO: IHC case-year 2015 (AFR=1): 137 judgments listed
+[2026-10-25 12:14:54,401] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2015 (AFR=1): 137 judgments 
+listed
+INFO: IHC case-year 2015 (AFR=0): 44 judgments listed
+[2026-10-25 12:14:57,777] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2015 (AFR=0): 44 judgments listed
+INFO: IHC case-year 2016 (AFR=1): 223 judgments listed
+[2026-10-25 12:15:00,484] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2016 (AFR=1): 223 judgments 
+listed
+INFO: IHC case-year 2016 (AFR=0): 97 judgments listed
+[2026-10-25 12:15:02,993] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2016 (AFR=0): 97 judgments listed
+INFO: IHC case-year 2017 (AFR=1): 143 judgments listed
+[2026-10-25 12:15:07,360] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2017 (AFR=1): 143 judgments 
+listed
+INFO: IHC case-year 2017 (AFR=0): 112 judgments listed
+[2026-10-25 12:15:10,443] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2017 (AFR=0): 112 judgments 
+listed
+INFO: IHC case-year 2018 (AFR=1): 126 judgments listed
+[2026-10-25 12:15:13,769] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2018 (AFR=1): 126 judgments 
+listed
+INFO: IHC case-year 2018 (AFR=0): 100 judgments listed
+[2026-10-25 12:15:17,093] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2018 (AFR=0): 100 judgments 
+listed
+INFO: IHC case-year 2019 (AFR=1): 161 judgments listed
+[2026-10-25 12:15:20,438] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2019 (AFR=1): 161 judgments 
+listed
+INFO: IHC case-year 2019 (AFR=0): 128 judgments listed
+[2026-10-25 12:15:22,939] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2019 (AFR=0): 128 judgments 
+listed
+INFO: IHC case-year 2020 (AFR=1): 163 judgments listed
+[2026-10-25 12:15:25,703] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2020 (AFR=1): 163 judgments 
+listed
+INFO: IHC case-year 2020 (AFR=0): 106 judgments listed
+[2026-10-25 12:15:29,248] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2020 (AFR=0): 106 judgments 
+listed
+INFO: IHC case-year 2021 (AFR=1): 193 judgments listed
+[2026-10-25 12:15:32,469] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2021 (AFR=1): 193 judgments 
+listed
+INFO: IHC case-year 2021 (AFR=0): 139 judgments listed
+[2026-10-25 12:15:35,133] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2021 (AFR=0): 139 judgments 
+listed
+INFO: IHC case-year 2022 (AFR=1): 138 judgments listed
+[2026-10-25 12:15:39,481] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2022 (AFR=1): 138 judgments 
+listed
+INFO: IHC case-year 2022 (AFR=0): 184 judgments listed
+[2026-10-25 12:15:43,551] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2022 (AFR=0): 184 judgments 
+listed
+INFO: IHC case-year 2023 (AFR=1): 96 judgments listed
+[2026-10-25 12:15:46,877] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2023 (AFR=1): 96 judgments listed
+INFO: IHC case-year 2023 (AFR=0): 76 judgments listed
+[2026-10-25 12:15:49,834] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2023 (AFR=0): 76 judgments listed
+INFO: IHC case-year 2024 (AFR=1): 86 judgments listed
+[2026-10-25 12:15:52,529] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2024 (AFR=1): 86 judgments listed
+INFO: IHC case-year 2024 (AFR=0): 66 judgments listed
+[2026-10-25 12:15:56,289] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2024 (AFR=0): 66 judgments listed
+INFO: IHC case-year 2025 (AFR=1): 94 judgments listed
+[2026-10-25 12:16:00,102] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2025 (AFR=1): 94 judgments listed
+INFO: IHC case-year 2025 (AFR=0): 169 judgments listed
+[2026-10-25 12:16:03,582] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2025 (AFR=0): 169 judgments 
+listed
+INFO: IHC case-year 2026 (AFR=1): 44 judgments listed
+[2026-10-25 12:16:07,570] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2026 (AFR=1): 44 judgments listed
+INFO: IHC case-year 2026 (AFR=0): 19 judgments listed
+[2026-10-25 12:16:11,516] [    INFO] 01_scrape_court_judgments.py:538 - IHC case-year 2026 (AFR=0): 19 judgments listed
+Sindh High Court: 79 new judgments saved
+
+IHC:   0%|          | 0/2838 [00:00<?, ?it/s]INFO: OCR page 1: 107 words
+[2026-10-25 12:16:19,746] [    INFO] ocr_processor.py:70 - OCR page 1: 107 words
+INFO: OCR used (1 pages, 111 words): 
+https://mis.ihc.gov.pk/attachments/judgements/213072/2/12297_decided_on_30.09.2026_sb_639266267971104865.pdf
+[2026-10-25 12:16:19,746] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 111 words): 
+https://mis.ihc.gov.pk/attachments/judgements/213072/2/12297_decided_on_30.09.2026_sb_639266267971104865.pdf
+
+IHC:   0%|          | 1/2838 [00:08<6:28:12,  8.21s/it]
+IHC:   0%|          | 2/2838 [00:12<4:30:00,  5.71s/it]
+IHC:   0%|          | 3/2838 [00:16<4:06:56,  5.23s/it]
+IHC:   0%|          | 4/2838 [00:21<3:58:03,  5.04s/it]
+IHC:   0%|          | 5/2838 [00:24<3:30:13,  4.45s/it]
+IHC:   0%|          | 6/2838 [00:28<3:07:45,  3.98s/it]
+IHC:   0%|          | 7/2838 [00:33<3:25:50,  4.36s/it]
+IHC:   0%|          | 8/2838 [00:37<3:27:55,  4.41s/it]
+IHC:   0%|          | 9/2838 [00:42<3:30:39,  4.47s/it]
+IHC:   0%|          | 10/2838 [00:45<3:14:18,  4.12s/it]
+IHC:   0%|          | 11/2838 [00:49<3:04:08,  3.91s/it]
+IHC:   0%|          | 12/2838 [00:52<3:03:32,  3.90s/it]
+IHC:   0%|          | 13/2838 [00:56<2:53:36,  3.69s/it]
+IHC:   0%|          | 14/2838 [00:59<2:52:28,  3.66s/it]
+IHC:   1%|          | 15/2838 [01:03<2:57:44,  3.78s/it]
+IHC:   1%|          | 16/2838 [01:07<2:52:01,  3.66s/it]
+IHC:   1%|          | 17/2838 [01:11<3:05:42,  3.95s/it]
+IHC:   1%|          | 18/2838 [01:15<2:58:34,  3.80s/it]
+IHC:   1%|          | 19/2838 [01:19<3:00:33,  3.84s/it]
+IHC:   1%|          | 20/2838 [01:23<3:03:57,  3.92s/it]
+IHC:   1%|          | 21/2838 [01:26<2:59:21,  3.82s/it]
+IHC:   1%|          | 22/2838 [01:29<2:48:58,  3.60s/it]
+IHC:   1%|          | 23/2838 [01:33<2:44:55,  3.52s/it]
+IHC:   1%|          | 24/2838 [01:36<2:44:42,  3.51s/it]
+IHC:   1%|          | 25/2838 [01:40<2:44:25,  3.51s/it]INFO: Pausing 13s after 50 requests to mis.ihc.gov.pk
+[2026-10-25 12:17:55,550] [    INFO] http_client.py:154 - Pausing 13s after 50 requests to mis.ihc.gov.pk
+
+IHC:   1%|          | 26/2838 [01:57<5:59:04,  7.66s/it]
+IHC:   1%|          | 27/2838 [02:01<4:59:16,  6.39s/it]INFO: OCR page 1: 111 words
+[2026-10-25 12:18:22,175] [    INFO] ocr_processor.py:70 - OCR page 1: 111 words
+INFO: OCR used (1 pages, 115 words): https://mis.ihc.gov.pk/attachments/judgements/52312/1/short_judgment_Criminal_Revi
+soin_No._53-2015_%2C_connected_with_wp_No.50_-2016_637587535486602973.pdf
+[2026-10-25 12:18:22,175] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (1 pages, 115 words): https://mis.ihc.
+gov.pk/attachments/judgements/52312/1/short_judgment_Criminal_Revisoin_No._53-2015_%2C_connected_with_wp_No.50_-2016_63
+7587535486602973.pdf
+
+IHC:   1%|          | 28/2838 [02:10<5:43:53,  7.34s/it]
+IHC:   1%|          | 29/2838 [02:14<4:56:39,  6.34s/it][2026-10-25 12:18:29,350] [   DEBUG] http_client.py:225 - HTTP 
+404 not found: 
+https://mis.ihc.gov.pk/attachments/judgements/49659/1/Crl_App-77-2015__________________________637432340726479201.pdf
+ERROR: PDF download failed: 
+https://mis.ihc.gov.pk/attachments/judgements/49659/1/Crl_App-77-2015__________________________637432340726479201.pdf
+[2026-10-25 12:18:29,350] [   ERROR] pdf_extractor.py:75 - PDF download failed: 
+https://mis.ihc.gov.pk/attachments/judgements/49659/1/Crl_App-77-2015__________________________637432340726479201.pdf
+
+IHC:   1%|          | 30/2838 [02:17<4:12:01,  5.39s/it]
+IHC:   1%|          | 31/2838 [02:22<3:56:38,  5.06s/it]
+IHC:   1%|          | 32/2838 [02:24<3:22:23,  4.33s/it]
+IHC:   1%|          | 33/2838 [02:27<2:58:15,  3.81s/it]
+IHC:   1%|          | 34/2838 [02:31<3:00:09,  3.85s/it]
+IHC:   1%|          | 35/2838 [02:34<2:57:50,  3.81s/it]
+IHC:   1%|▏         | 36/2838 [02:38<2:49:06,  3.62s/it]
+IHC:   1%|▏         | 37/2838 [02:42<2:55:04,  3.75s/it]
+IHC:   1%|▏         | 38/2838 [02:45<2:54:11,  3.73s/it]
+IHC:   1%|▏         | 39/2838 [02:49<2:51:08,  3.67s/it]
+IHC:   1%|▏         | 40/2838 [02:52<2:36:51,  3.36s/it]
+IHC:   1%|▏         | 41/2838 [02:54<2:22:45,  3.06s/it]
+IHC:   1%|▏         | 42/2838 [02:57<2:24:34,  3.10s/it]
+IHC:   2%|▏         | 43/2838 [03:01<2:35:33,  3.34s/it]
+IHC:   2%|▏         | 44/2838 [03:04<2:34:16,  3.31s/it]
+IHC:   2%|▏         | 45/2838 [03:08<2:40:51,  3.46s/it]
+IHC:   2%|▏         | 46/2838 [03:12<2:44:57,  3.54s/it]
+IHC:   2%|▏         | 47/2838 [03:15<2:36:54,  3.37s/it]
+IHC:   2%|▏         | 48/2838 [03:18<2:34:28,  3.32s/it]
+IHC:   2%|▏         | 49/2838 [03:22<2:40:46,  3.46s/it]
+IHC:   2%|▏         | 50/2838 [03:26<2:45:18,  3.56s/it]
+IHC:   2%|▏         | 51/2838 [03:28<2:35:56,  3.36s/it]INFO: OCR page 1: 174 words
+[2026-10-25 12:19:47,927] [    INFO] ocr_processor.py:70 - OCR page 1: 174 words
+INFO: OCR page 2: 269 words
+[2026-10-25 12:19:52,608] [    INFO] ocr_processor.py:70 - OCR page 2: 269 words
+INFO: OCR page 3: 245 words
+[2026-10-25 12:19:56,894] [    INFO] ocr_processor.py:70 - OCR page 3: 245 words
+INFO: OCR page 4: 247 words
+[2026-10-25 12:20:01,204] [    INFO] ocr_processor.py:70 - OCR page 4: 247 words
+INFO: OCR page 5: 227 words
+[2026-10-25 12:20:05,127] [    INFO] ocr_processor.py:70 - OCR page 5: 227 words
+INFO: OCR page 6: 260 words
+[2026-10-25 12:20:09,592] [    INFO] ocr_processor.py:70 - OCR page 6: 260 words
+INFO: OCR page 7: 282 words
+[2026-10-25 12:20:13,955] [    INFO] ocr_processor.py:70 - OCR page 7: 282 words
+INFO: OCR page 8: 195 words
+[2026-10-25 12:20:18,213] [    INFO] ocr_processor.py:70 - OCR page 8: 195 words
+INFO: OCR used (8 pages, 1931 words): 
+https://mis.ihc.gov.pk/attachments/judgements/FAO-90-2015____________636975025431373599.pdf
+[2026-10-25 12:20:18,213] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (8 pages, 1931 words): 
+https://mis.ihc.gov.pk/attachments/judgements/FAO-90-2015____________636975025431373599.pdf
+
+IHC:   2%|▏         | 52/2838 [04:06<10:36:24, 13.71s/it]
+IHC:   2%|▏         | 53/2838 [04:10<8:12:51, 10.62s/it] 
+IHC:   2%|▏         | 54/2838 [04:13<6:32:34,  8.46s/it]
+IHC:   2%|▏         | 55/2838 [04:16<5:12:12,  6.73s/it]
+IHC:   2%|▏         | 56/2838 [04:19<4:27:13,  5.76s/it]
+IHC:   2%|▏         | 57/2838 [04:22<3:44:07,  4.84s/it]INFO: OCR page 1: 208 words
+[2026-10-25 12:20:44,561] [    INFO] ocr_processor.py:70 - OCR page 1: 208 words
+INFO: OCR page 2: 214 words
+[2026-10-25 12:20:49,876] [    INFO] ocr_processor.py:70 - OCR page 2: 214 words
+INFO: OCR page 3: 310 words
+[2026-10-25 12:20:56,037] [    INFO] ocr_processor.py:70 - OCR page 3: 310 words
+INFO: OCR page 4: 362 words
+[2026-10-25 12:21:01,859] [    INFO] ocr_processor.py:70 - OCR page 4: 362 words
+INFO: OCR page 5: 360 words
+[2026-10-25 12:21:08,297] [    INFO] ocr_processor.py:70 - OCR page 5: 360 words
+INFO: OCR page 6: 322 words
+[2026-10-25 12:21:14,232] [    INFO] ocr_processor.py:70 - OCR page 6: 322 words
+INFO: OCR page 7: 326 words
+[2026-10-25 12:21:19,945] [    INFO] ocr_processor.py:70 - OCR page 7: 326 words
+INFO: OCR page 8: 369 words
+[2026-10-25 12:21:26,095] [    INFO] ocr_processor.py:70 - OCR page 8: 369 words
+INFO: OCR page 9: 329 words
+[2026-10-25 12:21:31,868] [    INFO] ocr_processor.py:70 - OCR page 9: 329 words
+INFO: OCR page 10: 313 words
+[2026-10-25 12:21:38,731] [    INFO] ocr_processor.py:70 - OCR page 10: 313 words
+INFO: OCR page 11: 416 words
+[2026-10-25 12:21:47,225] [    INFO] ocr_processor.py:70 - OCR page 11: 416 words
+INFO: OCR page 12: 490 words
+[2026-10-25 12:21:56,392] [    INFO] ocr_processor.py:70 - OCR page 12: 490 words
+INFO: OCR page 13: 373 words
+[2026-10-25 12:22:04,152] [    INFO] ocr_processor.py:70 - OCR page 13: 373 words
+INFO: OCR page 14: 328 words
+[2026-10-25 12:22:11,402] [    INFO] ocr_processor.py:70 - OCR page 14: 328 words
+INFO: OCR page 15: 371 words
+[2026-10-25 12:22:18,183] [    INFO] ocr_processor.py:70 - OCR page 15: 371 words
+INFO: OCR page 16: 343 words
+[2026-10-25 12:22:25,562] [    INFO] ocr_processor.py:70 - OCR page 16: 343 words
+INFO: OCR page 17: 345 words
+[2026-10-25 12:22:32,804] [    INFO] ocr_processor.py:70 - OCR page 17: 345 words
+INFO: OCR page 18: 365 words
+[2026-10-25 12:22:40,084] [    INFO] ocr_processor.py:70 - OCR page 18: 365 words
+INFO: OCR page 19: 339 words
+[2026-10-25 12:22:46,779] [    INFO] ocr_processor.py:70 - OCR page 19: 339 words
+INFO: OCR page 20: 287 words
+[2026-10-25 12:22:54,042] [    INFO] ocr_processor.py:70 - OCR page 20: 287 words
+INFO: OCR page 21: 349 words
+[2026-10-25 12:23:00,427] [    INFO] ocr_processor.py:70 - OCR page 21: 349 words
+INFO: OCR page 22: 369 words
+[2026-10-25 12:23:07,262] [    INFO] ocr_processor.py:70 - OCR page 22: 369 words
+INFO: OCR page 23: 505 words
+[2026-10-25 12:23:15,769] [    INFO] ocr_processor.py:70 - OCR page 23: 505 words
+INFO: OCR page 24: 406 words
+[2026-10-25 12:23:24,447] [    INFO] ocr_processor.py:70 - OCR page 24: 406 words
+INFO: OCR page 25: 449 words
+[2026-10-25 12:23:33,859] [    INFO] ocr_processor.py:70 - OCR page 25: 449 words
+INFO: OCR page 26: 378 words
+[2026-10-25 12:23:44,335] [    INFO] ocr_processor.py:70 - OCR page 26: 378 words
+INFO: OCR page 27: 347 words
+[2026-10-25 12:23:52,746] [    INFO] ocr_processor.py:70 - OCR page 27: 347 words
+INFO: OCR page 28: 265 words
+[2026-10-25 12:23:59,557] [    INFO] ocr_processor.py:70 - OCR page 28: 265 words
+INFO: OCR used (28 pages, 9950 words): 
+https://mis.ihc.gov.pk/attachments/judgements/CrlApl-154-2015_636950031241733438.pdf
+[2026-10-25 12:23:59,559] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (28 pages, 9950 words): 
+https://mis.ihc.gov.pk/attachments/judgements/CrlApl-154-2015_636950031241733438.pdf
+
+IHC:   2%|▏         | 58/2838 [07:48<50:21:51, 65.22s/it]
+IHC:   2%|▏         | 59/2838 [07:51<35:55:01, 46.53s/it]
+IHC:   2%|▏         | 60/2838 [07:56<26:13:01, 33.97s/it]
+IHC:   2%|▏         | 61/2838 [08:00<19:24:50, 25.17s/it]
+IHC:   2%|▏         | 62/2838 [08:05<14:33:59, 18.89s/it]
+IHC:   2%|▏         | 63/2838 [08:09<11:08:55, 14.46s/it]
+IHC:   2%|▏         | 64/2838 [08:13<8:41:00, 11.27s/it] INFO: OCR page 1: 109 words
+[2026-10-25 12:24:37,741] [    INFO] ocr_processor.py:70 - OCR page 1: 109 words
+INFO: OCR page 2: 212 words
+[2026-10-25 12:24:47,620] [    INFO] ocr_processor.py:70 - OCR page 2: 212 words
+INFO: OCR page 3: 226 words
+[2026-10-25 12:24:56,117] [    INFO] ocr_processor.py:70 - OCR page 3: 226 words
+INFO: OCR page 4: 249 words
+[2026-10-25 12:25:03,884] [    INFO] ocr_processor.py:70 - OCR page 4: 249 words
+INFO: OCR page 5: 245 words
+[2026-10-25 12:25:11,783] [    INFO] ocr_processor.py:70 - OCR page 5: 245 words
+INFO: OCR page 6: 258 words
+[2026-10-25 12:25:18,361] [    INFO] ocr_processor.py:70 - OCR page 6: 258 words
+INFO: OCR page 7: 207 words
+[2026-10-25 12:25:27,095] [    INFO] ocr_processor.py:70 - OCR page 7: 207 words
+INFO: OCR page 8: 232 words
+[2026-10-25 12:25:35,480] [    INFO] ocr_processor.py:70 - OCR page 8: 232 words
+INFO: OCR page 9: 188 words
+[2026-10-25 12:25:43,295] [    INFO] ocr_processor.py:70 - OCR page 9: 188 words
+INFO: OCR page 10: 219 words
+[2026-10-25 12:25:53,699] [    INFO] ocr_processor.py:70 - OCR page 10: 219 words
+INFO: OCR page 11: 242 words
+[2026-10-25 12:26:00,742] [    INFO] ocr_processor.py:70 - OCR page 11: 242 words
+INFO: OCR page 12: 257 words
+[2026-10-25 12:26:08,266] [    INFO] ocr_processor.py:70 - OCR page 12: 257 words
+INFO: OCR page 13: 217 words
+[2026-10-25 12:26:16,850] [    INFO] ocr_processor.py:70 - OCR page 13: 217 words
+INFO: OCR page 14: 264 words
+[2026-10-25 12:26:23,792] [    INFO] ocr_processor.py:70 - OCR page 14: 264 words
+INFO: OCR page 15: 278 words
+[2026-10-25 12:26:30,925] [    INFO] ocr_processor.py:70 - OCR page 15: 278 words
+INFO: OCR page 16: 209 words
+[2026-10-25 12:26:40,434] [    INFO] ocr_processor.py:70 - OCR page 16: 209 words
+INFO: OCR page 17: 130 words
+[2026-10-25 12:26:45,543] [    INFO] ocr_processor.py:70 - OCR page 17: 130 words
+INFO: OCR used (17 pages, 3810 words): 
+https://mis.ihc.gov.pk/attachments/judgements/SECP-APP-05-2015_________________636975028821415553.pdf
+[2026-10-25 12:26:45,544] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (17 pages, 3810 words): 
+https://mis.ihc.gov.pk/attachments/judgements/SECP-APP-05-2015_________________636975028821415553.pdf
+
+IHC:   2%|▏         | 65/2838 [10:34<38:46:16, 50.33s/it]INFO: OCR page 1: 214 words
+[2026-10-25 12:26:59,298] [    INFO] ocr_processor.py:70 - OCR page 1: 214 words
+INFO: OCR page 2: 284 words
+[2026-10-25 12:27:08,814] [    INFO] ocr_processor.py:70 - OCR page 2: 284 words
+INFO: OCR page 3: 343 words
+[2026-10-25 12:27:18,538] [    INFO] ocr_processor.py:70 - OCR page 3: 343 words
+INFO: OCR page 4: 319 words
+[2026-10-25 12:27:30,007] [    INFO] ocr_processor.py:70 - OCR page 4: 319 words
+INFO: OCR page 5: 66 words
+[2026-10-25 12:27:35,740] [    INFO] ocr_processor.py:70 - OCR page 5: 66 words
+INFO: OCR used (5 pages, 1246 words): 
+https://mis.ihc.gov.pk/attachments/judgements/CR-167-2015_____________636975684771782803.pdf
+[2026-10-25 12:27:35,742] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (5 pages, 1246 words): 
+https://mis.ihc.gov.pk/attachments/judgements/CR-167-2015_____________636975684771782803.pdf
+
+IHC:   2%|▏         | 66/2838 [11:24<38:38:25, 50.18s/it]
+IHC:   2%|▏         | 67/2838 [11:27<27:42:30, 36.00s/it]
+IHC:   2%|▏         | 68/2838 [11:29<19:58:02, 25.95s/it]
+IHC:   2%|▏         | 69/2838 [11:32<14:31:14, 18.88s/it]
+IHC:   2%|▏         | 70/2838 [11:36<11:16:58, 14.67s/it]INFO: OCR page 1: 137 words
+[2026-10-25 12:28:04,104] [    INFO] ocr_processor.py:70 - OCR page 1: 137 words
+INFO: OCR page 2: 236 words
+[2026-10-25 12:28:12,021] [    INFO] ocr_processor.py:70 - OCR page 2: 236 words
+INFO: OCR page 3: 273 words
+[2026-10-25 12:28:19,313] [    INFO] ocr_processor.py:70 - OCR page 3: 273 words
+INFO: OCR page 4: 200 words
+[2026-10-25 12:28:26,411] [    INFO] ocr_processor.py:70 - OCR page 4: 200 words
+INFO: OCR page 5: 232 words
+[2026-10-25 12:28:33,385] [    INFO] ocr_processor.py:70 - OCR page 5: 232 words
+INFO: OCR page 6: 233 words
+[2026-10-25 12:28:39,661] [    INFO] ocr_processor.py:70 - OCR page 6: 233 words
+INFO: OCR page 7: 242 words
+[2026-10-25 12:28:46,640] [    INFO] ocr_processor.py:70 - OCR page 7: 242 words
+INFO: OCR page 8: 240 words
+[2026-10-25 12:28:53,378] [    INFO] ocr_processor.py:70 - OCR page 8: 240 words
+INFO: OCR page 9: 253 words
+[2026-10-25 12:29:00,328] [    INFO] ocr_processor.py:70 - OCR page 9: 253 words
+INFO: OCR page 10: 230 words
+[2026-10-25 12:29:07,626] [    INFO] ocr_processor.py:70 - OCR page 10: 230 words
+INFO: OCR page 11: 163 words
+[2026-10-25 12:29:12,987] [    INFO] ocr_processor.py:70 - OCR page 11: 163 words
+INFO: OCR page 12: 187 words
+[2026-10-25 12:29:18,762] [    INFO] ocr_processor.py:70 - OCR page 12: 187 words
+INFO: OCR page 13: 193 words
+[2026-10-25 12:29:23,658] [    INFO] ocr_processor.py:70 - OCR page 13: 193 words
+INFO: OCR page 14: 181 words
+[2026-10-25 12:29:30,361] [    INFO] ocr_processor.py:70 - OCR page 14: 181 words
+INFO: OCR page 15: 171 words
+[2026-10-25 12:29:36,326] [    INFO] ocr_processor.py:70 - OCR page 15: 171 words
+INFO: OCR page 16: 174 words
+[2026-10-25 12:29:42,799] [    INFO] ocr_processor.py:70 - OCR page 16: 174 words
+INFO: OCR page 17: 175 words
+[2026-10-25 12:29:48,160] [    INFO] ocr_processor.py:70 - OCR page 17: 175 words
+INFO: OCR page 18: 174 words
+[2026-10-25 12:29:54,048] [    INFO] ocr_processor.py:70 - OCR page 18: 174 words
+INFO: OCR page 19: 172 words
+[2026-10-25 12:30:01,247] [    INFO] ocr_processor.py:70 - OCR page 19: 172 words
+INFO: OCR page 20: 186 words
+[2026-10-25 12:30:09,454] [    INFO] ocr_processor.py:70 - OCR page 20: 186 words
+INFO: OCR page 21: 169 words
+[2026-10-25 12:30:14,837] [    INFO] ocr_processor.py:70 - OCR page 21: 169 words
+INFO: OCR page 22: 196 words
+[2026-10-25 12:30:20,651] [    INFO] ocr_processor.py:70 - OCR page 22: 196 words
+INFO: OCR page 23: 172 words
+[2026-10-25 12:30:26,860] [    INFO] ocr_processor.py:70 - OCR page 23: 172 words
+INFO: OCR page 24: 164 words
+[2026-10-25 12:30:32,140] [    INFO] ocr_processor.py:70 - OCR page 24: 164 words
+INFO: OCR page 25: 178 words
+[2026-10-25 12:30:38,294] [    INFO] ocr_processor.py:70 - OCR page 25: 178 words
+INFO: OCR page 26: 161 words
+[2026-10-25 12:30:44,213] [    INFO] ocr_processor.py:70 - OCR page 26: 161 words
+INFO: OCR page 27: 178 words
+[2026-10-25 12:30:50,594] [    INFO] ocr_processor.py:70 - OCR page 27: 178 words
+INFO: OCR page 28: 269 words
+[2026-10-25 12:30:57,193] [    INFO] ocr_processor.py:70 - OCR page 28: 269 words
+INFO: OCR page 29: 200 words
+[2026-10-25 12:31:03,278] [    INFO] ocr_processor.py:70 - OCR page 29: 200 words
+INFO: OCR page 30: 238 words
+[2026-10-25 12:31:10,252] [    INFO] ocr_processor.py:70 - OCR page 30: 238 words
+INFO: OCR page 31: 192 words
+[2026-10-25 12:31:16,394] [    INFO] ocr_processor.py:70 - OCR page 31: 192 words
+INFO: OCR page 32: 167 words
+[2026-10-25 12:31:22,773] [    INFO] ocr_processor.py:70 - OCR page 32: 167 words
+INFO: OCR used (32 pages, 6464 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-3268-2015__________________636975035936276049.pdf
+[2026-10-25 12:31:22,775] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (32 pages, 6464 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-3268-2015__________________636975035936276049.pdf
+
+IHC:   3%|▎         | 71/2838 [15:11<57:25:32, 74.71s/it]INFO: OCR page 1: 156 words
+[2026-10-25 12:31:36,114] [    INFO] ocr_processor.py:70 - OCR page 1: 156 words
+INFO: OCR page 2: 224 words
+[2026-10-25 12:31:45,030] [    INFO] ocr_processor.py:70 - OCR page 2: 224 words
+INFO: OCR page 3: 238 words
+[2026-10-25 12:31:52,302] [    INFO] ocr_processor.py:70 - OCR page 3: 238 words
+INFO: OCR page 4: 216 words
+[2026-10-25 12:32:00,985] [    INFO] ocr_processor.py:70 - OCR page 4: 216 words
+INFO: OCR page 5: 165 words
+[2026-10-25 12:32:07,750] [    INFO] ocr_processor.py:70 - OCR page 5: 165 words
+INFO: OCR page 6: 200 words
+[2026-10-25 12:32:15,384] [    INFO] ocr_processor.py:70 - OCR page 6: 200 words
+INFO: OCR page 7: 163 words
+[2026-10-25 12:32:22,011] [    INFO] ocr_processor.py:70 - OCR page 7: 163 words
+INFO: OCR page 8: 210 words
+[2026-10-25 12:32:30,382] [    INFO] ocr_processor.py:70 - OCR page 8: 210 words
+INFO: OCR page 9: 148 words
+[2026-10-25 12:32:38,195] [    INFO] ocr_processor.py:70 - OCR page 9: 148 words
+INFO: OCR page 10: 220 words
+[2026-10-25 12:32:46,582] [    INFO] ocr_processor.py:70 - OCR page 10: 220 words
+INFO: OCR page 11: 209 words
+[2026-10-25 12:32:54,134] [    INFO] ocr_processor.py:70 - OCR page 11: 209 words
+INFO: OCR page 12: 161 words
+[2026-10-25 12:33:01,092] [    INFO] ocr_processor.py:70 - OCR page 12: 161 words
+INFO: OCR page 13: 195 words
+[2026-10-25 12:33:07,665] [    INFO] ocr_processor.py:70 - OCR page 13: 195 words
+INFO: OCR page 14: 221 words
+[2026-10-25 12:33:13,806] [    INFO] ocr_processor.py:70 - OCR page 14: 221 words
+INFO: OCR page 15: 183 words
+[2026-10-25 12:33:19,090] [    INFO] ocr_processor.py:70 - OCR page 15: 183 words
+INFO: OCR page 16: 189 words
+[2026-10-25 12:33:25,154] [    INFO] ocr_processor.py:70 - OCR page 16: 189 words
+INFO: OCR page 17: 175 words
+[2026-10-25 12:33:30,858] [    INFO] ocr_processor.py:70 - OCR page 17: 175 words
+INFO: OCR page 18: 176 words
+[2026-10-25 12:33:37,416] [    INFO] ocr_processor.py:70 - OCR page 18: 176 words
+INFO: OCR page 19: 161 words
+[2026-10-25 12:33:43,027] [    INFO] ocr_processor.py:70 - OCR page 19: 161 words
+INFO: OCR page 20: 186 words
+[2026-10-25 12:33:49,579] [    INFO] ocr_processor.py:70 - OCR page 20: 186 words
+INFO: OCR page 21: 190 words
+[2026-10-25 12:33:55,235] [    INFO] ocr_processor.py:70 - OCR page 21: 190 words
+INFO: OCR page 22: 259 words
+[2026-10-25 12:34:02,802] [    INFO] ocr_processor.py:70 - OCR page 22: 259 words
+INFO: OCR page 23: 218 words
+[2026-10-25 12:34:09,387] [    INFO] ocr_processor.py:70 - OCR page 23: 218 words
+INFO: OCR page 24: 181 words
+[2026-10-25 12:34:16,297] [    INFO] ocr_processor.py:70 - OCR page 24: 181 words
+INFO: OCR page 25: 248 words
+[2026-10-25 12:34:23,294] [    INFO] ocr_processor.py:70 - OCR page 25: 248 words
+INFO: OCR page 26: 206 words
+[2026-10-25 12:34:29,851] [    INFO] ocr_processor.py:70 - OCR page 26: 206 words
+INFO: OCR page 27: 221 words
+[2026-10-25 12:34:35,936] [    INFO] ocr_processor.py:70 - OCR page 27: 221 words
+INFO: OCR page 28: 206 words
+[2026-10-25 12:34:41,903] [    INFO] ocr_processor.py:70 - OCR page 28: 206 words
+INFO: OCR used (28 pages, 5637 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-4178-2015________________636975037396906615.pdf
+[2026-10-25 12:34:41,905] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (28 pages, 5637 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-4178-2015________________636975037396906615.pdf
+
+IHC:   3%|▎         | 72/2838 [18:30<86:03:02, 112.00s/it]INFO: OCR page 1: 194 words
+[2026-10-25 12:34:53,280] [    INFO] ocr_processor.py:70 - OCR page 1: 194 words
+INFO: OCR page 2: 308 words
+[2026-10-25 12:35:01,813] [    INFO] ocr_processor.py:70 - OCR page 2: 308 words
+INFO: OCR page 3: 307 words
+[2026-10-25 12:35:08,604] [    INFO] ocr_processor.py:70 - OCR page 3: 307 words
+INFO: OCR page 4: 276 words
+[2026-10-25 12:35:15,733] [    INFO] ocr_processor.py:70 - OCR page 4: 276 words
+INFO: OCR page 5: 276 words
+[2026-10-25 12:35:23,081] [    INFO] ocr_processor.py:70 - OCR page 5: 276 words
+INFO: OCR page 6: 298 words
+[2026-10-25 12:35:30,571] [    INFO] ocr_processor.py:70 - OCR page 6: 298 words
+INFO: OCR page 7: 407 words
+[2026-10-25 12:35:40,162] [    INFO] ocr_processor.py:70 - OCR page 7: 407 words
+INFO: OCR page 8: 299 words
+[2026-10-25 12:35:48,692] [    INFO] ocr_processor.py:70 - OCR page 8: 299 words
+INFO: OCR page 9: 253 words
+[2026-10-25 12:35:55,799] [    INFO] ocr_processor.py:70 - OCR page 9: 253 words
+INFO: OCR page 10: 42 words
+[2026-10-25 12:35:58,492] [    INFO] ocr_processor.py:70 - OCR page 10: 42 words
+INFO: OCR used (10 pages, 2700 words): 
+https://mis.ihc.gov.pk/attachments/judgements/W.P-3783-2015_________________637031799766834827.pdf
+[2026-10-25 12:35:58,493] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (10 pages, 2700 words): 
+https://mis.ihc.gov.pk/attachments/judgements/W.P-3783-2015_________________637031799766834827.pdf
+
+IHC:   3%|▎         | 73/2838 [19:47<77:48:51, 101.31s/it]INFO: OCR page 1: 194 words
+[2026-10-25 12:36:09,207] [    INFO] ocr_processor.py:70 - OCR page 1: 194 words
+INFO: OCR page 2: 335 words
+[2026-10-25 12:36:17,312] [    INFO] ocr_processor.py:70 - OCR page 2: 335 words
+INFO: OCR page 3: 365 words
+[2026-10-25 12:36:25,621] [    INFO] ocr_processor.py:70 - OCR page 3: 365 words
+INFO: OCR page 4: 273 words
+[2026-10-25 12:36:32,633] [    INFO] ocr_processor.py:70 - OCR page 4: 273 words
+INFO: OCR page 5: 338 words
+[2026-10-25 12:36:39,955] [    INFO] ocr_processor.py:70 - OCR page 5: 338 words
+INFO: OCR page 6: 373 words
+[2026-10-25 12:36:47,597] [    INFO] ocr_processor.py:70 - OCR page 6: 373 words
+INFO: OCR page 7: 365 words
+[2026-10-25 12:36:54,808] [    INFO] ocr_processor.py:70 - OCR page 7: 365 words
+INFO: OCR page 8: 299 words
+[2026-10-25 12:37:01,346] [    INFO] ocr_processor.py:70 - OCR page 8: 299 words
+INFO: OCR page 9: 247 words
+[2026-10-25 12:37:08,543] [    INFO] ocr_processor.py:70 - OCR page 9: 247 words
+INFO: OCR page 10: 210 words
+[2026-10-25 12:37:14,740] [    INFO] ocr_processor.py:70 - OCR page 10: 210 words
+INFO: OCR page 11: 311 words
+[2026-10-25 12:37:23,587] [    INFO] ocr_processor.py:70 - OCR page 11: 311 words
+INFO: OCR page 12: 290 words
+[2026-10-25 12:37:30,945] [    INFO] ocr_processor.py:70 - OCR page 12: 290 words
+INFO: OCR page 13: 176 words
+[2026-10-25 12:37:35,544] [    INFO] ocr_processor.py:70 - OCR page 13: 176 words
+INFO: OCR used (13 pages, 3828 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1660-2015________________636975032110837330.pdf
+[2026-10-25 12:37:35,546] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (13 pages, 3828 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1660-2015________________636975032110837330.pdf
+
+IHC:   3%|▎         | 74/2838 [21:24<76:49:29, 100.06s/it]INFO: OCR page 1: 173 words
+[2026-10-25 12:37:47,170] [    INFO] ocr_processor.py:70 - OCR page 1: 173 words
+INFO: OCR page 2: 272 words
+[2026-10-25 12:37:54,894] [    INFO] ocr_processor.py:70 - OCR page 2: 272 words
+INFO: OCR page 3: 266 words
+[2026-10-25 12:38:03,576] [    INFO] ocr_processor.py:70 - OCR page 3: 266 words
+INFO: OCR page 4: 261 words
+[2026-10-25 12:38:10,888] [    INFO] ocr_processor.py:70 - OCR page 4: 261 words
+INFO: OCR page 5: 277 words
+[2026-10-25 12:38:18,981] [    INFO] ocr_processor.py:70 - OCR page 5: 277 words
+INFO: OCR page 6: 268 words
+[2026-10-25 12:38:26,902] [    INFO] ocr_processor.py:70 - OCR page 6: 268 words
+INFO: OCR page 7: 278 words
+[2026-10-25 12:38:36,178] [    INFO] ocr_processor.py:70 - OCR page 7: 278 words
+INFO: OCR page 8: 278 words
+[2026-10-25 12:38:43,615] [    INFO] ocr_processor.py:70 - OCR page 8: 278 words
+INFO: OCR page 9: 284 words
+[2026-10-25 12:38:53,527] [    INFO] ocr_processor.py:70 - OCR page 9: 284 words
+INFO: OCR page 10: 279 words
+[2026-10-25 12:39:01,382] [    INFO] ocr_processor.py:70 - OCR page 10: 279 words
+INFO: OCR page 11: 285 words
+[2026-10-25 12:39:10,898] [    INFO] ocr_processor.py:70 - OCR page 11: 285 words
+INFO: OCR page 12: 299 words
+[2026-10-25 12:39:18,197] [    INFO] ocr_processor.py:70 - OCR page 12: 299 words
+INFO: OCR page 13: 293 words
+[2026-10-25 12:39:26,817] [    INFO] ocr_processor.py:70 - OCR page 13: 293 words
+INFO: OCR page 14: 288 words
+[2026-10-25 12:39:35,829] [    INFO] ocr_processor.py:70 - OCR page 14: 288 words
+INFO: OCR page 15: 60 words
+[2026-10-25 12:39:40,434] [    INFO] ocr_processor.py:70 - OCR page 15: 60 words
+INFO: OCR used (15 pages, 3921 words): 
+https://mis.ihc.gov.pk/attachments/judgements/wp-1691-2015___________________636970702789829280.pdf
+[2026-10-25 12:39:40,435] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (15 pages, 3921 words): 
+https://mis.ihc.gov.pk/attachments/judgements/wp-1691-2015___________________636970702789829280.pdf
+
+IHC:   3%|▎         | 75/2838 [23:29<82:30:39, 107.51s/it]INFO: Pausing 10s after 100 requests to mis.ihc.gov.pk
+[2026-10-25 12:39:44,690] [    INFO] http_client.py:154 - Pausing 10s after 100 requests to mis.ihc.gov.pk
+
+IHC:   3%|▎         | 76/2838 [23:43<61:06:38, 79.65s/it] INFO: OCR page 1: 177 words
+[2026-10-25 12:40:06,094] [    INFO] ocr_processor.py:70 - OCR page 1: 177 words
+INFO: OCR page 2: 229 words
+[2026-10-25 12:40:16,731] [    INFO] ocr_processor.py:70 - OCR page 2: 229 words
+INFO: OCR page 3: 277 words
+[2026-10-25 12:40:24,768] [    INFO] ocr_processor.py:70 - OCR page 3: 277 words
+INFO: OCR page 4: 280 words
+[2026-10-25 12:40:32,482] [    INFO] ocr_processor.py:70 - OCR page 4: 280 words
+INFO: OCR page 5: 318 words
+[2026-10-25 12:40:41,020] [    INFO] ocr_processor.py:70 - OCR page 5: 318 words
+INFO: OCR page 6: 262 words
+[2026-10-25 12:40:49,055] [    INFO] ocr_processor.py:70 - OCR page 6: 262 words
+INFO: OCR page 7: 256 words
+[2026-10-25 12:40:56,703] [    INFO] ocr_processor.py:70 - OCR page 7: 256 words
+INFO: OCR page 8: 251 words
+[2026-10-25 12:41:04,106] [    INFO] ocr_processor.py:70 - OCR page 8: 251 words
+INFO: OCR page 9: 270 words
+[2026-10-25 12:41:12,509] [    INFO] ocr_processor.py:70 - OCR page 9: 270 words
+INFO: OCR page 10: 186 words
+[2026-10-25 12:41:19,699] [    INFO] ocr_processor.py:70 - OCR page 10: 186 words
+INFO: OCR used (10 pages, 2546 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1987-2015___________________636975034563629638.pdf
+[2026-10-25 12:41:19,701] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (10 pages, 2546 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1987-2015___________________636975034563629638.pdf
+
+IHC:   3%|▎         | 77/2838 [25:08<62:12:19, 81.11s/it]
+IHC:   3%|▎         | 78/2838 [25:11<44:16:28, 57.75s/it]
+IHC:   3%|▎         | 79/2838 [25:14<31:41:02, 41.34s/it]INFO: OCR page 1: 216 words
+[2026-10-25 12:41:38,710] [    INFO] ocr_processor.py:70 - OCR page 1: 216 words
+INFO: OCR page 2: 299 words
+[2026-10-25 12:41:48,444] [    INFO] ocr_processor.py:70 - OCR page 2: 299 words
+INFO: OCR page 3: 282 words
+[2026-10-25 12:42:04,384] [    INFO] ocr_processor.py:70 - OCR page 3: 282 words
+INFO: OCR page 4: 307 words
+[2026-10-25 12:42:23,371] [    INFO] ocr_processor.py:70 - OCR page 4: 307 words
+INFO: OCR page 5: 376 words
+[2026-10-25 12:42:38,263] [    INFO] ocr_processor.py:70 - OCR page 5: 376 words
+INFO: OCR page 6: 301 words
+[2026-10-25 12:42:50,756] [    INFO] ocr_processor.py:70 - OCR page 6: 301 words
+INFO: OCR page 7: 280 words
+[2026-10-25 12:43:02,329] [    INFO] ocr_processor.py:70 - OCR page 7: 280 words
+INFO: OCR page 8: 340 words
+[2026-10-25 12:43:13,995] [    INFO] ocr_processor.py:70 - OCR page 8: 340 words
+INFO: OCR page 9: 298 words
+[2026-10-25 12:43:25,691] [    INFO] ocr_processor.py:70 - OCR page 9: 298 words
+INFO: OCR page 10: 86 words
+[2026-10-25 12:43:29,883] [    INFO] ocr_processor.py:70 - OCR page 10: 86 words
+INFO: OCR used (10 pages, 2825 words): 
+https://mis.ihc.gov.pk/attachments/judgements/FAO-73-2015______________636970504314736677.pdf
+[2026-10-25 12:43:29,884] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (10 pages, 2825 words): 
+https://mis.ihc.gov.pk/attachments/judgements/FAO-73-2015______________636970504314736677.pdf
+
+IHC:   3%|▎         | 80/2838 [27:18<50:43:16, 66.21s/it]INFO: OCR page 1: 201 words
+[2026-10-25 12:43:46,045] [    INFO] ocr_processor.py:70 - OCR page 1: 201 words
+INFO: OCR page 2: 282 words
+[2026-10-25 12:43:58,592] [    INFO] ocr_processor.py:70 - OCR page 2: 282 words
+INFO: OCR page 3: 269 words
+[2026-10-25 12:44:07,143] [    INFO] ocr_processor.py:70 - OCR page 3: 269 words
+INFO: OCR page 4: 255 words
+[2026-10-25 12:44:17,040] [    INFO] ocr_processor.py:70 - OCR page 4: 255 words
+INFO: OCR page 5: 326 words
+[2026-10-25 12:44:28,758] [    INFO] ocr_processor.py:70 - OCR page 5: 326 words
+INFO: OCR page 6: 284 words
+[2026-10-25 12:44:39,981] [    INFO] ocr_processor.py:70 - OCR page 6: 284 words
+INFO: OCR page 7: 321 words
+[2026-10-25 12:44:51,174] [    INFO] ocr_processor.py:70 - OCR page 7: 321 words
+INFO: OCR page 8: 348 words
+[2026-10-25 12:45:04,102] [    INFO] ocr_processor.py:70 - OCR page 8: 348 words
+INFO: OCR page 9: 273 words
+[2026-10-25 12:45:17,931] [    INFO] ocr_processor.py:70 - OCR page 9: 273 words
+INFO: OCR page 10: 257 words
+[2026-10-25 12:45:28,217] [    INFO] ocr_processor.py:70 - OCR page 10: 257 words
+INFO: OCR page 11: 256 words
+[2026-10-25 12:45:39,023] [    INFO] ocr_processor.py:70 - OCR page 11: 256 words
+INFO: OCR page 12: 126 words
+[2026-10-25 12:45:45,391] [    INFO] ocr_processor.py:70 - OCR page 12: 126 words
+INFO: OCR used (12 pages, 3246 words): 
+https://mis.ihc.gov.pk/attachments/judgements/Custom.Ref-31-2015_____________636975021810139238.pdf
+[2026-10-25 12:45:45,392] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (12 pages, 3246 words): 
+https://mis.ihc.gov.pk/attachments/judgements/Custom.Ref-31-2015_____________636975021810139238.pdf
+
+IHC:   3%|▎         | 81/2838 [29:34<66:35:12, 86.95s/it]INFO: OCR page 1: 203 words
+[2026-10-25 12:46:04,276] [    INFO] ocr_processor.py:70 - OCR page 1: 203 words
+INFO: OCR page 2: 184 words
+[2026-10-25 12:46:13,794] [    INFO] ocr_processor.py:70 - OCR page 2: 184 words
+INFO: OCR page 3: 204 words
+[2026-10-25 12:46:22,003] [    INFO] ocr_processor.py:70 - OCR page 3: 204 words
+INFO: OCR page 4: 178 words
+[2026-10-25 12:46:31,323] [    INFO] ocr_processor.py:70 - OCR page 4: 178 words
+INFO: OCR page 5: 203 words
+[2026-10-25 12:46:39,801] [    INFO] ocr_processor.py:70 - OCR page 5: 203 words
+INFO: OCR page 6: 219 words
+[2026-10-25 12:46:49,555] [    INFO] ocr_processor.py:70 - OCR page 6: 219 words
+INFO: OCR page 7: 242 words
+[2026-10-25 12:46:59,169] [    INFO] ocr_processor.py:70 - OCR page 7: 242 words
+INFO: OCR page 8: 204 words
+[2026-10-25 12:47:07,745] [    INFO] ocr_processor.py:70 - OCR page 8: 204 words
+INFO: OCR page 9: 201 words
+[2026-10-25 12:47:15,091] [    INFO] ocr_processor.py:70 - OCR page 9: 201 words
+INFO: OCR page 10: 194 words
+[2026-10-25 12:47:22,370] [    INFO] ocr_processor.py:70 - OCR page 10: 194 words
+INFO: OCR page 11: 218 words
+[2026-10-25 12:47:31,476] [    INFO] ocr_processor.py:70 - OCR page 11: 218 words
+INFO: OCR page 12: 173 words
+[2026-10-25 12:47:39,302] [    INFO] ocr_processor.py:70 - OCR page 12: 173 words
+INFO: OCR page 13: 55 words
+[2026-10-25 12:47:42,589] [    INFO] ocr_processor.py:70 - OCR page 13: 55 words
+INFO: OCR used (13 pages, 2530 words): 
+https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-746-2015____________636970854434575630.pdf
+[2026-10-25 12:47:42,595] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (13 pages, 2530 words): 
+https://mis.ihc.gov.pk/attachments/judgements/Crl.Misc-746-2015____________636970854434575630.pdf
+
+IHC:   3%|▎         | 82/2838 [31:31<73:28:43, 95.98s/it]
+IHC:   3%|▎         | 83/2838 [31:36<52:34:52, 68.71s/it]INFO: OCR page 1: 213 words
+[2026-10-25 12:48:01,409] [    INFO] ocr_processor.py:70 - OCR page 1: 213 words
+INFO: OCR page 2: 293 words
+[2026-10-25 12:48:11,057] [    INFO] ocr_processor.py:70 - OCR page 2: 293 words
+INFO: OCR page 3: 350 words
+[2026-10-25 12:48:24,261] [    INFO] ocr_processor.py:70 - OCR page 3: 350 words
+INFO: OCR page 4: 283 words
+[2026-10-25 12:48:34,337] [    INFO] ocr_processor.py:70 - OCR page 4: 283 words
+INFO: OCR page 5: 358 words
+[2026-10-25 12:48:46,831] [    INFO] ocr_processor.py:70 - OCR page 5: 358 words
+INFO: OCR page 6: 335 words
+[2026-10-25 12:48:58,021] [    INFO] ocr_processor.py:70 - OCR page 6: 335 words
+INFO: OCR page 7: 282 words
+[2026-10-25 12:49:08,395] [    INFO] ocr_processor.py:70 - OCR page 7: 282 words
+INFO: OCR page 8: 262 words
+[2026-10-25 12:49:18,630] [    INFO] ocr_processor.py:70 - OCR page 8: 262 words
+INFO: OCR page 9: 376 words
+[2026-10-25 12:49:29,821] [    INFO] ocr_processor.py:70 - OCR page 9: 376 words
+INFO: OCR page 10: 300 words
+[2026-10-25 12:49:41,332] [    INFO] ocr_processor.py:70 - OCR page 10: 300 words
+INFO: OCR page 11: 254 words
+[2026-10-25 12:49:51,418] [    INFO] ocr_processor.py:70 - OCR page 11: 254 words
+INFO: OCR used (11 pages, 3350 words): 
+https://mis.ihc.gov.pk/attachments/judgements/RSA-09-2015_______________636969985643933680.pdf
+[2026-10-25 12:49:51,419] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (11 pages, 3350 words): 
+https://mis.ihc.gov.pk/attachments/judgements/RSA-09-2015_______________636969985643933680.pdf
+
+IHC:   3%|▎         | 84/2838 [33:40<65:13:24, 85.26s/it]INFO: OCR page 1: 186 words
+[2026-10-25 12:50:02,568] [    INFO] ocr_processor.py:70 - OCR page 1: 186 words
+INFO: OCR page 2: 287 words
+[2026-10-25 12:50:16,482] [    INFO] ocr_processor.py:70 - OCR page 2: 287 words
+INFO: OCR page 3: 236 words
+[2026-10-25 12:50:25,099] [    INFO] ocr_processor.py:70 - OCR page 3: 236 words
+INFO: OCR page 4: 247 words
+[2026-10-25 12:50:34,268] [    INFO] ocr_processor.py:70 - OCR page 4: 247 words
+INFO: OCR page 5: 231 words
+[2026-10-25 12:50:43,068] [    INFO] ocr_processor.py:70 - OCR page 5: 231 words
+INFO: OCR page 6: 293 words
+[2026-10-25 12:50:52,634] [    INFO] ocr_processor.py:70 - OCR page 6: 293 words
+INFO: OCR page 7: 318 words
+[2026-10-25 12:51:03,476] [    INFO] ocr_processor.py:70 - OCR page 7: 318 words
+INFO: OCR page 8: 274 words
+[2026-10-25 12:51:13,799] [    INFO] ocr_processor.py:70 - OCR page 8: 274 words
+INFO: OCR page 9: 304 words
+[2026-10-25 12:51:22,380] [    INFO] ocr_processor.py:70 - OCR page 9: 304 words
+INFO: OCR page 10: 160 words
+[2026-10-25 12:51:29,890] [    INFO] ocr_processor.py:70 - OCR page 10: 160 words
+INFO: OCR used (10 pages, 2576 words): 
+https://mis.ihc.gov.pk/attachments/judgements/ITR-263-2015______________________637031913530970644.pdf
+[2026-10-25 12:51:29,891] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (10 pages, 2576 words): 
+https://mis.ihc.gov.pk/attachments/judgements/ITR-263-2015______________________637031913530970644.pdf
+
+IHC:   3%|▎         | 85/2838 [35:18<68:11:50, 89.18s/it]
+IHC:   3%|▎         | 86/2838 [35:21<48:20:51, 63.25s/it]INFO: OCR page 1: 105 words
+[2026-10-25 12:51:42,387] [    INFO] ocr_processor.py:70 - OCR page 1: 105 words
+INFO: OCR page 2: 202 words
+[2026-10-25 12:51:52,584] [    INFO] ocr_processor.py:70 - OCR page 2: 202 words
+INFO: OCR page 3: 246 words
+[2026-10-25 12:52:01,821] [    INFO] ocr_processor.py:70 - OCR page 3: 246 words
+INFO: OCR page 4: 201 words
+[2026-10-25 12:52:10,258] [    INFO] ocr_processor.py:70 - OCR page 4: 201 words
+INFO: OCR page 5: 229 words
+[2026-10-25 12:52:19,320] [    INFO] ocr_processor.py:70 - OCR page 5: 229 words
+INFO: OCR page 6: 226 words
+[2026-10-25 12:52:28,609] [    INFO] ocr_processor.py:70 - OCR page 6: 226 words
+INFO: OCR page 7: 217 words
+[2026-10-25 12:52:38,005] [    INFO] ocr_processor.py:70 - OCR page 7: 217 words
+INFO: OCR page 8: 207 words
+[2026-10-25 12:52:48,786] [    INFO] ocr_processor.py:70 - OCR page 8: 207 words
+INFO: OCR page 9: 249 words
+[2026-10-25 12:52:57,553] [    INFO] ocr_processor.py:70 - OCR page 9: 249 words
+INFO: OCR page 10: 262 words
+[2026-10-25 12:53:10,407] [    INFO] ocr_processor.py:70 - OCR page 10: 262 words
+INFO: OCR page 11: 231 words
+[2026-10-25 12:53:19,811] [    INFO] ocr_processor.py:70 - OCR page 11: 231 words
+INFO: OCR page 12: 231 words
+[2026-10-25 12:53:30,591] [    INFO] ocr_processor.py:70 - OCR page 12: 231 words
+INFO: OCR page 13: 189 words
+[2026-10-25 12:53:40,471] [    INFO] ocr_processor.py:70 - OCR page 13: 189 words
+INFO: OCR page 14: 235 words
+[2026-10-25 12:53:51,430] [    INFO] ocr_processor.py:70 - OCR page 14: 235 words
+INFO: OCR page 15: 232 words
+[2026-10-25 12:54:00,072] [    INFO] ocr_processor.py:70 - OCR page 15: 232 words
+INFO: OCR page 16: 58 words
+[2026-10-25 12:54:04,749] [    INFO] ocr_processor.py:70 - OCR page 16: 58 words
+INFO: OCR used (16 pages, 3384 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1670-2015__________636975033439023663.pdf
+[2026-10-25 12:54:04,751] [    INFO] 01_scrape_court_judgments.py:154 - OCR used (16 pages, 3384 words): 
+https://mis.ihc.gov.pk/attachments/judgements/WP-1670-2015__________636975033439023663.pdf
+
+IHC:   3%|▎         | 87/2838 [37:53<68:43:58, 89.94s/it]INFO: OCR page 1: 229 words
+[2026-10-25 12:54:22,069] [    INFO] ocr_processor.py:70 - OCR page 1: 229 words

@@ -1,0 +1,16 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# Raw / intermediate scraping files: too large for GitHub (100 MB per file), kept locally.
+# The cleaned judgments are published compressed as output/court_judgments/cleaned_judgments.jsonl.gz
+output/court_judgments/*.jsonl
+output/statutes/_sections_raw.jsonl
+data/*.parquet
+
+# Q&A sub-dataset: work in progress, uploaded later
+output/qa/
+output/kaggle_upload/
+test_gen.jsonl

@@ -1,0 +1,33 @@
+PAKLEX VALIDATION REPORT
+Generated: 2026-10-25T18:24:25
+
+============================================================
+COURT JUDGMENTS
+============================================================
+Records checked: 8592
+Legacy-font glyphs stripped from: 215 records
+Valid:           8563  -> court_judgments/cleaned_judgments.jsonl
+Invalid:         29  -> logs/invalid_judgments.jsonl
+Reasons for invalidity:
+  full_text under 100 words                26
+  missing full_text                        17
+  year outside 1947-2026                   3
+
+============================================================
+STATUTORY SECTIONS
+============================================================
+Rows checked:    28844
+Valid rows kept: 27845  -> statutes/all_statutes.csv (+ category files)
+Rows removed:    999  -> logs/invalid_statutes.csv
+  section_text under 10 words              999
+  missing section_text                     419
+Acts covered:    975
+
+============================================================
+CONSTITUTION
+============================================================
+Rows: 327 (Articles incl. lettered ones such as 25A, plus Preamble)
+Articles 1-280 present: 280/280
+Missing Article numbers: none
+Articles with empty article_text: 2 (2 are marked Omitted/Repealed in the source)
+
