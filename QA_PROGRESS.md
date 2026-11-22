@@ -1,6 +1,6 @@
 # PakLex Q&A sub-dataset: progress log
 
-Last updated: 2026-11-15
+Last updated: 2026-11-22. **Q&A sub-dataset done: 16,571 pairs in `output/qa/qa_pairs.jsonl`** (section 6a).
 
 This file records everything done so far on **Plan 1 (Q&A pair generation)** from `PLAN.md`, the problems we
 hit and how they were fixed, and what comes next. For the base dataset (judgments, statutes, Constitution), see
@@ -194,13 +194,54 @@ Rechecking the old pilot outputs with the new checks: Qwen passes 88% (problems:
 ## 6. Next steps
 
 1. ~~Fix the prompts and runner~~ (done, see above).
-2. **Qwen-only pilot rerun** (about 20 min, interactive) to confirm the Roman Urdu is fixed.
-3. **Full generation:** `MODE = "generate"`, `MODEL = "qwen14"`, run as Save & Run All in the background
-   (about 4–8 GPU hours; it continues from where it stopped if it hits the time limit).
+2. ~~Qwen-only pilot rerun~~ (skipped: the runner's checks + retry now catch the pilot's problems).
+3. **Full generation (running since 2026-11-21):** dataset Version 2 (prompts uploaded gzipped, Kaggle unpacks
+   them), notebook Version 4, `MODE = "generate"`, `MODEL = "qwen14"`, Save & Run All. ~0.65 prompts/s, so
+   ~4–5 h for 8,812 prompts.
 4. **Judge run:** `MODE = "judge"` scores every generated pair and the 1,408 template legal_issue pairs (1–5).
-5. **Step 4:** `scripts/08_validate_qa.py` combines rule checks with judge scores and keeps the good pairs; the
-   team reads a random 100 pairs.
-6. **Step 5:** write the final `qa_pairs.jsonl`, plus statistics and README updates.
+5. **Step 4:** `scripts/08_validate_qa.py` (**written and tested 2026-11-21**) combines rule checks with judge
+   scores and writes `output/qa/qa_pairs.jsonl`, `output/qa/review_sample.md` (100 pairs for the team to read),
+   `output/logs/qa_validation_report.txt` and `output/logs/invalid_qa.jsonl`. Rules: broken/empty/short/cut off;
+   unknown Section/Article; numbers not in the source or question; low word overlap with the source (English);
+   wrong language / Urdu script / Hindi words / repetition / bad label; duplicates; judge score < 4.
+6. **Step 5:** statistics (Q&A block in script 05) and README / PROJECT_CONTEXT updates.
+
+## 6a. Results (2026-11-22)
+
+**Generation** (Kaggle notebook Version 4, Qwen2.5-14B-AWQ on T4 x2): 8,812 prompts in 6 h 3 min. About 10% of pairs
+failed a check on the first try and were regenerated once; about half of those were fixed. Statute-explain prompts
+looked worse (~60% retried) only because the citation check wanted "Section X" in the answer while the question
+already named it; the check now accepts either.
+
+**Judge** (Version 5): 10,210 items in 4 h 54 min. Generated pairs: 86% scored ≥ 4 (5: 6,175 · 4: 1,379 · 3: 340 ·
+2: 901 · 1: 6). Template legal_issue pairs: 92% scored ≥ 4, better than the ~2/3 expected.
+
+| | English kept | Roman Urdu kept |
+|---|---|---|
+| citizen_advice | 98% | 25% |
+| statute_explain | 100% | 30% |
+| contract_analysis | 92% | 12% |
+| judicial_reasoning | 100% | (none) |
+
+The judge's Roman Urdu rejections were checked by reading samples: they are real problems (garbled questions,
+"Section 462L"-type invented sections, "do sau lack rupees"). Kept Roman Urdu is correct but sometimes awkward.
+
+**Step 4** (`08_validate_qa.py`): 18,194 candidates → **16,571 kept**, 1,623 deleted (judge < 4: 1,181 ·
+no citation: 229 · number not in source: 142, mostly precedent citations the model could not have seen ·
+invalid label: 37 · Urdu script: 15 · duplicates: 11 · JSON: 9 · unknown provision: 4). Tuning done on the real
+output: the word-overlap rule was switched off (rejected pairs at 0.05–0.2 overlap were good paraphrases), and
+hyphenated provisions (249-A, 489-F) now match the source.
+
+**Final:** English 15,341 · Roman Urdu 1,230; template 9,272 · llm 7,299; statute 10,008 · judgment 5,086 ·
+constitution 1,477 sources. Script 05 prints a "SUB-DATASET 4" block. **Left:** the team reads
+`output/qa/review_sample.md`.
+
+### Optional, after the Q&A is done
+Not needed for a complete dataset; details, effort and gain are in `PLAN.md`, PLAN 4:
+- OCR the ~156 leftover scanned judgments + retry 45 failed downloads (~3 h).
+- Improve the rule-based labels (unknown verdicts, missing SCP metadata, citation noise).
+- Scrape provincial laws (tenancy, family, labour) for better citizen advice.
+- Fix the thin priority Acts (Specific Relief, MFLO, Family Courts, Dissolution of Muslim Marriages).
 
 ---
 

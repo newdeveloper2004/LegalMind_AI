@@ -5,10 +5,10 @@
 > Update the **Current status** and **Next steps** sections whenever something changes.
 > **Future work (Q&A sub-dataset, format decisions, optional leftovers) is planned in `PLAN.md`.**
 
-Last updated: **2026-11-15**: three sub-datasets ✅ complete. **Q&A sub-dataset in progress:
-Plan 1 Steps 0–2 done** (9,382 script-made pairs + 8,812 AI prompts ready, see section 5a).
-**Step 3 notebook built** (`notebooks/qa_generation_kaggle.ipynb` + `notebooks/paklex_qa_runner.py`, guide in
-`notebooks/KAGGLE_GUIDE.md`). Next: the user runs the **pilot** on Kaggle and brings back the pilot files.
+Last updated: **2026-11-22**: **all four sub-datasets ✅ complete.** Q&A: **16,571 pairs** in
+`output/qa/qa_pairs.jsonl` (9,272 script-made + 7,299 Qwen2.5-14B, all checked; see section 5a).
+Remaining: the team reads `output/qa/review_sample.md` (100 pairs) against the sources.
+Optional improvements are listed in section 7 and in `PLAN.md` (PLAN 4).
 
 ---
 
@@ -132,7 +132,27 @@ Protection Act 2023 (never enacted).
 (5.0 M words), Constitution 333 rows (59 K words). Full report: `output/logs/dataset_stats.log`;
 validation: `output/logs/validation_report.txt`.
 
-### 5a. Q&A sub-dataset (PLAN.md, Plan 1) ⏳ IN PROGRESS
+### 5a. Q&A sub-dataset (PLAN.md, Plan 1) ✅ DONE (2026-11-22)
+
+**Final result:** `output/qa/qa_pairs.jsonl`, **16,571 pairs** (report: `output/logs/qa_validation_report.txt`,
+deleted pairs: `output/logs/invalid_qa.jsonl`, 100-pair review sample: `output/qa/review_sample.md`).
+
+| Type | Kept / candidates | Made by |
+|---|---|---|
+| law_lookup | 6,474 / 6,474 | script |
+| citizen_advice | 2,554 / 3,500 | Qwen2.5-14B |
+| judicial_reasoning | 2,288 / 2,366 | Qwen2.5-14B |
+| laws_applied | 1,500 / 1,500 | script |
+| statute_explain | 1,491 / 1,800 | Qwen2.5-14B |
+| legal_issue | 1,298 / 1,408 | script, filtered by AI judge |
+| contract_analysis | 966 / 1,146 | Qwen2.5-14B |
+
+English 15,341 · Roman Urdu 1,230. Judge (Qwen2.5-14B): 86% of generated and 92% of template legal_issue pairs
+scored ≥ 4. English AI pairs kept 92–100%; **Roman Urdu kept only 12–30%** (the judge correctly rejected garbled
+questions, invented sections, wrong amounts). How it ran: Kaggle notebook Version 4 = generation (6 h 3 min,
+T4 x2), Version 5 = judge (4 h 54 min).
+
+Details of the build steps follow.
 
 **Step 0 (feasibility, 2026-11-15, revised the same day):** the plan's exact issue phrases occur in only 728 of
 8,563 judgments, but broader patterns find an issue in **1,732 judgments**, and 698 judgments contain lists of
@@ -237,12 +257,17 @@ The three sub-datasets are **complete**. Everything below is optional.
    first (`StatuteScraper.load_raw()` + `save_categories()` from script 02, no network needed).
    If a scrape is killed before its end, `all_judgments.jsonl` is not rebuilt: call
    `JudgmentScraper.combine()` from script 01 (offline) before running 04.
-2. Optional quality work (known weak spots seen in samples):
+2. *(Optional)* Quality work (known weak spots seen in samples):
    - SCP records from the HF corpus often lack `case_title` (156), `date_decided` (133), `judges` (354), and
      `year` is the case-number year (e.g. C.P.12/2010 reported as 2013 SCMR 1880).
    - `statutes_cited` has some regex noise (e.g. "Ps Act 2015").
    - `case_type`, `verdict` (~25% "Other/Unknown"), `legal_area` and the argument extracts are rule-based
      weak labels, so spot-check them before using them as training targets.
+   - *(Optional)* **Provincial laws** (Punjab Rented Premises Act 2009, provincial family and labour laws): not on
+     the federal Pakistan Code; needs a new scraper for provincial code websites. Biggest gain for citizen advice.
+   - *(Optional)* **Thin priority Acts**: Specific Relief Act (4 sections), MFLO (7), Family Courts Act (4),
+     Dissolution of Muslim Marriages Act (5) parsed very few sections; check their PDFs / the parser.
+   - Effort and gain for each are in `PLAN.md`, PLAN 4.
 3. **Q&A sub-dataset (in progress):** Steps 0–2 done (section 5a). **Step 3 notebook built (2026-11-15):**
    - `notebooks/paklex_qa_runner.py`: `generate` / `judge` / `compare` commands; vLLM (fp16, AWQ, tensor-parallel
      over T4 x2), batches of 500 appended + fsynced, resumes by id, stops cleanly at `--max-hours`, trims over-long
@@ -254,7 +279,14 @@ The three sub-datasets are **complete**. Everything below is optional.
    - `notebooks/qa_generation_kaggle.ipynb`: set MODE = pilot | generate | judge, then Save & Run All (Commit).
    - Upload bundle: `output/kaggle_upload/` (runner + prompts + pilot + template, ~83 MB). Re-copy after changing 06/07.
    - **Not yet tested on a real GPU**: the vLLM version pin (0.6.3.post1) may need changing for Kaggle's current image.
-   **Next:** user runs the pilot (KAGGLE_GUIDE.md section B) → pick model → full generate → judge → Step 4 (`08_validate_qa.py`).
+   - **2026-11-21:** pilot done (Qwen chosen), prompts/runner fixed; dataset Version 2 uploaded (prompts gzipped,
+     because the browser upload limit is 10 MB; Kaggle unpacks it); full generation started (notebook Version 4,
+     ~0.65 prompts/s, ~4–5 h). `scripts/08_validate_qa.py` written and tested on the pilot outputs.
+   - **2026-11-22:** generation done (8,812 rows, `output/qa/generations_qwen14.jsonl`), judge done (10,210 scores,
+     `output/qa/judgments_qwen14.jsonl`), `08_validate_qa.py` → 16,571 pairs; script 05 has a Q&A block; README updated.
+     Validator tuned on the real output: the word-overlap rule is off (it rejected good paraphrases), hyphenated
+     provisions (489-F) fixed, statute_explain may cite the provision in the question.
+   **Next:** the team reads `output/qa/review_sample.md` and notes problems. Then the Q&A is final.
 
 ---
 
@@ -269,6 +301,7 @@ The three sub-datasets are **complete**. Everything below is optional.
 | `scripts/05_generate_statistics.py` | Writes `logs/dataset_stats.log` |
 | `scripts/06_build_template_qa.py` | Script-made Q&A types 1–3 → `output/qa/template_qa.jsonl` (`--seed`, `--samples`) |
 | `scripts/07_prepare_qa_sources.py` | AI prompts for types 4–7 → `output/qa/prompts.jsonl` + `prompts_pilot.jsonl` (`--seed`, `--scale`, `--show`) |
+| `scripts/08_validate_qa.py` | Step 4: rule checks + judge scores → `output/qa/qa_pairs.jsonl`, `review_sample.md`, `logs/qa_validation_report.txt` |
 | `scripts/utils/qa_common.py` | Shared Q&A paths, priority Acts, text normalisation |
 | `notebooks/qa_generation_kaggle.ipynb` | Kaggle notebook (MODE = pilot / generate / judge) |
 | `notebooks/paklex_qa_runner.py` | Generation / judge / pilot-compare logic used by the notebook (`--backend dummy` for laptop tests) |

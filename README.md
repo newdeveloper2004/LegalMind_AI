@@ -8,7 +8,8 @@ citizen legal advisory) developed as a Final Year Project at COMSATS University
 Islamabad. PakLex is both the fine-tuning corpus for LLaMA 3 8B and the retrieval
 corpus that keeps every agent's output grounded in Pakistani law.
 
-This release contains three sub-datasets. A Q&A sub-dataset will be added later.
+This release contains four sub-datasets: court judgments, statutory sections, the Constitution, and a Q&A
+sub-dataset built from them.
 
 ## Dataset Contents
 
@@ -17,6 +18,7 @@ This release contains three sub-datasets. A Q&A sub-dataset will be added later.
 | Court judgments | one judgment | 8,563 | Lahore HC (data.lhc.gov.pk), Sindh HC (caselaw.shc.gov.pk), Islamabad HC (mis.ihc.gov.pk), Supreme Court (CommonLII, Hugging Face corpus or local import) |
 | Statutory sections | one section / rule / schedule | 27,845 from 975 Acts | Pakistan Code consolidated PDFs (pakistancode.gov.pk) |
 | Constitution | one Article / schedule | 280 Articles (326 rows incl. lettered Articles) + Preamble, 6 schedules | Constitute Project JSON or Pakistan Code PDF |
+| Q&A pairs | one question + answer, linked to its source | 16,571 (7 types, English + Roman Urdu) | Built from the three sub-datasets above: 9,272 by script, 7,299 by Qwen2.5-14B and kept only if they passed automatic checks and an AI judge |
 
 ### Files in this repository
 
@@ -25,8 +27,10 @@ This release contains three sub-datasets. A Q&A sub-dataset will be added later.
   (or use 7-Zip).
 - **Statutes:** `output/statutes/all_statutes.csv`, plus one CSV per category.
 - **Constitution:** `output/constitution/`.
-- **Not included:** the raw per-court scraping files and the downloaded Supreme Court parquet file, which are too
-  large; they are kept locally. The Q&A sub-dataset will be added later.
+- **Q&A:** `output/qa/qa_pairs.jsonl.gz` (unzip the same way as the judgments), plus `output/qa/review_sample.md`
+  (100 random pairs for manual review) and `output/logs/qa_validation_report.txt`.
+- **Not included:** the raw per-court scraping files, the downloaded Supreme Court parquet file and the Q&A working
+  files (prompts, raw model outputs, judge scores), which are too large; they are kept locally.
 
 ## How to Install Dependencies
 
@@ -69,6 +73,13 @@ Run from the `PakLex/` folder.
    ones `skipped`. A later run without the flag OCRs them.
 4. **Validate**: `python scripts/04_clean_and_validate.py`
 5. **Statistics**: `python scripts/05_generate_statistics.py`
+6. **Q&A sub-dataset** (after steps 1–4):
+   ```bash
+   python scripts/06_build_template_qa.py     # script-made pairs (law lookup, legal issue, laws applied)
+   python scripts/07_prepare_qa_sources.py    # prompts for the AI-made types
+   # generate + judge on Kaggle's free GPU: notebooks/KAGGLE_GUIDE.md (notebook + notebooks/paklex_qa_runner.py)
+   python scripts/08_validate_qa.py           # checks + judge scores -> output/qa/qa_pairs.jsonl
+   ```
 
 ### Source notes (checked October 2026)
 
@@ -159,6 +170,27 @@ amendment_year, is_fundamental_right, is_directive_principle, related_articles,
 subject_keywords, has_been_amended, word_count, source_url`.
 Parts follow the Constitution's actual structure (Part I–XII), as printed in the source.
 
+**Q&A record** (`output/qa/qa_pairs.jsonl`): `qa_id, qa_type, agent, question, answer, language, legal_area,
+source_type, source_ids[], source_text, citations_in_answer[], generation_method (template | llm), generator_model,
+judge_score (1–5, null for law_lookup / laws_applied), label` (`label` = the verdict for contract_analysis,
+the court's decision for judicial_reasoning). Every pair keeps the exact `source_text` it was made from.
+
+| Q&A type | Agent | Made by | Pairs |
+|---|---|---|---|
+| law_lookup: "Which Article covers …?", "What does Section X say?" | general | script | 6,474 |
+| citizen_advice: a citizen's problem → what the law says (Roman Urdu for ~30% of prompts) | citizen_advisory | Qwen2.5-14B | 2,554 |
+| judicial_reasoning: facts → court's decision and why | judicial_simulation | Qwen2.5-14B | 2,288 |
+| laws_applied: statutes and precedents a court relied on | judicial_simulation | script | 1,500 |
+| statute_explain: a section or Article in plain words | general | Qwen2.5-14B | 1,491 |
+| legal_issue: issue framed by the court → its conclusion (verbatim) | judicial_simulation | script + AI judge | 1,298 |
+| contract_analysis: is this clause enforceable, and why | contract_analysis | Qwen2.5-14B | 966 |
+
+How the AI-made pairs were checked (`scripts/08_validate_qa.py`): a pair is deleted if it is broken or cut off,
+names a Section/Article that is neither cited nor in its source, states numbers not in the source or question,
+is in the wrong language (Urdu script, Hindi words, repetition loops) or has an invalid label, duplicates another
+pair, or scores below 4/5 from an AI judge (Qwen2.5-14B, "is the answer fully supported by the source?").
+1,623 of 18,194 candidate pairs (9%) were deleted.
+
 **Annotation caveat**: `case_type`, `verdict`, `legal_area`, the argument/analysis
 extracts and `remedy_granted` come from keyword and pattern rules. They are useful
 weak labels, but they are not gold annotations, so spot-check them before using them
@@ -174,7 +206,9 @@ Final figures from `python scripts/05_generate_statistics.py` after validation
 | Court judgments (2015–2026, plus older Supreme Court cases) | 8,563 | 27,514,752 |
 | Statutory sections (975 Acts) | 27,845 | 4,982,262 |
 | Constitution (327 Articles incl. Preamble + 6 schedules) | 333 | 58,834 |
-| **Total** | **36,741** | **32,555,848** (~288 MB) |
+| **Corpus total** | **36,741** | **32,555,848** (~288 MB) |
+| Q&A pairs (built from the corpus, 22 Nov 2026) | 16,571 | ~1.7 M in questions + answers |
+| **All entries** | **53,312** | |
 
 | Court | Judgments |
 |---|---|
@@ -211,6 +245,14 @@ are also removed.
   parsed (`output/logs/failed_acts.txt`). Three priority Acts are not federal laws or were
   never enacted (see the source notes above).
 * **Weak labels:** see the annotation caveat above. About 25% of verdicts are "Other/Unknown".
+* **Q&A is synthetic where AI-made:** 7,299 pairs were written by an open model from real legal text and checked
+  automatically (rules + AI judge), not by lawyers. The judge is the same model family as the generator, so it may
+  be lenient towards its own style. A judgment's answer is case-specific and may have been overturned later.
+* **Roman Urdu is thin:** only 1,230 pairs (7%). Qwen2.5-14B wrote poor Roman Urdu (garbled questions, invented
+  section numbers, Urdu script), so the judge kept only 12–30% of Roman Urdu outputs versus 92–100% of English ones.
+  The Roman Urdu that was kept is correct but sometimes awkwardly worded.
+* **Federal law only:** provincial laws (tenancy, consumer protection, most labour law) are not in PakLex, so
+  citizen advice on those topics is limited. See `PLAN.md`, PLAN 4.
 
 ## Citation
 
@@ -220,8 +262,9 @@ are also removed.
   author       = {{LegalMind AI Team}},
   year         = {2026},
   institution  = {COMSATS University Islamabad},
-  note         = {Final Year Project dataset: court judgments, statutory sections and the
-                  Constitution of Pakistan 1973, collected from public government portals}
+  note         = {Final Year Project dataset: court judgments, statutory sections, the
+                  Constitution of Pakistan 1973 (collected from public government portals) and a
+                  Q&A sub-dataset built from them}
 }
 ```
 

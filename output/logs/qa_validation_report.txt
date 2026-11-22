@@ -1,0 +1,89 @@
+PakLex Q&A validation report (Plan 1, Step 4)
+==================================================
+template pairs read:   9382
+generated pairs read:  8812 (of 8812 prompts)
+AI-judge scores:       used, keep score >= 4 (10210 scores)
+
+KEPT:    16571
+DELETED: 1623  (9%)
+
+Kept / input by type:
+  citizen_advice         2554 /   3500
+  contract_analysis       966 /   1146
+  judicial_reasoning     2288 /   2366
+  law_lookup             6474 /   6474
+  laws_applied           1500 /   1500
+  legal_issue            1298 /   1408
+  statute_explain        1491 /   1800
+
+Kept by language:
+  English                       15341
+  Roman Urdu                     1230
+
+Kept by agent:
+  general                        7063
+  judicial_simulation            5086
+  citizen_advisory               3456
+  contract_analysis               966
+
+Kept by source type:
+  statute                       10008
+  judgment                       5086
+  constitution                   1477
+
+Kept by generation method:
+  template                       9272
+  llm                            7299
+
+Deletion reasons (a pair can have several; the number is the PLAN.md rule):
+  6_judge_below_4                1181
+  2_no_citation                   229
+  3_number_not_in_source          142
+  4_label                          37
+  4_urdu_script                    15
+  5_duplicate_question             11
+  1_json                            9
+  2_unknown_provision               4
+  1_model_skipped                   1
+
+Deletion reasons by type:
+ citizen_advice:
+  6_judge_below_4                 732
+  2_no_citation                   145
+  3_number_not_in_source           50
+  4_urdu_script                    14
+  1_json                            6
+  5_duplicate_question              4
+  1_model_skipped                   1
+ contract_analysis:
+  6_judge_below_4                 166
+  3_number_not_in_source           13
+  2_no_citation                     1
+ judicial_reasoning:
+  4_label                          37
+  3_number_not_in_source           29
+  6_judge_below_4                   7
+  2_unknown_provision               3
+  4_urdu_script                     1
+  1_json                            1
+ legal_issue:
+  6_judge_below_4                 110
+ statute_explain:
+  6_judge_below_4                 166
+  2_no_citation                    83
+  3_number_not_in_source           50
+  5_duplicate_question              7
+  1_json                            2
+  2_unknown_provision               1
+
+Judge score distribution (all judged items):
+  5                              7300
+  4                              1552
+  2                               921
+  3                               405
+  1                                31
+  0                                 1
+
+Final file: E:\FYP Work\pak lex dataset\PakLex\output\qa\qa_pairs.jsonl
+Deleted pairs: E:\FYP Work\pak lex dataset\PakLex\output\logs\invalid_qa.jsonl
+Review sample: E:\FYP Work\pak lex dataset\PakLex\output\qa\review_sample.md

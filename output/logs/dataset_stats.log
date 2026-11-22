@@ -77,8 +77,54 @@ SUB-DATASET 3: CONSTITUTION
   Articles with amendments:   202
   Average Article length:     157 words
 
+SUB-DATASET 4: Q&A PAIRS
+  Total pairs:                16571
+
+  By Type:
+    law_lookup:               6474 (39%)
+    citizen_advice:           2554 (15%)
+    judicial_reasoning:       2288 (14%)
+    laws_applied:             1500 (9%)
+    statute_explain:          1491 (9%)
+    legal_issue:              1298 (8%)
+    contract_analysis:        966 (6%)
+
+  By Language:
+    English:                  15341 (93%)
+    Roman Urdu:               1230 (7%)
+
+  By Agent:
+    general:                  7063 (43%)
+    judicial_simulation:      5086 (31%)
+    citizen_advisory:         3456 (21%)
+    contract_analysis:        966 (6%)
+
+  By Source Type:
+    statute:                  10008 (60%)
+    judgment:                 5086 (31%)
+    constitution:             1477 (9%)
+
+  By Generation Method:
+    template:                 9272 (56%)
+    llm:                      7299 (44%)
+
+  Top Legal Areas:
+    Criminal Law:             4086 (25%)
+    Contract Law:             2142 (13%)
+    Constitutional Law:       2059 (12%)
+    Civil Procedure:          1658 (10%)
+    Employment Law:           1391 (8%)
+    Property Law:             1228 (7%)
+    Corporate Law:            1104 (7%)
+    Tax Law:                  999 (6%)
+
+  AI-judged pairs:            8597 (all kept pairs scored >= 4; 7114 scored 5)
+  Avg question+answer:        101 words
+  Distinct sources used:      10266
+  Validation report:          output/logs/qa_validation_report.txt
+
 OVERALL PAKLEX TOTALS
-  Total entries:              36741
+  Total entries:              53312  (incl. 16571 Q&A pairs)
   Total words in corpus:      32555848
-  Estimated size:             288.3 MB
-  Collection completed:       2026-10-25T18:24:29
+  Estimated size:             337.5 MB
+  Collection completed:       2026-11-22T06:15:55

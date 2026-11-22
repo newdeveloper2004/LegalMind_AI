@@ -133,15 +133,46 @@ def main():
         say("  No Constitution data found")
     say("")
 
+    # ---------------------------------------------------------------- Q&A
+    qa_path = OUT / "qa" / "qa_pairs.jsonl"
+    qa = [json.loads(line) for line in open(qa_path, encoding="utf-8") if line.strip()] if qa_path.exists() else []
+    say("SUB-DATASET 4: Q&A PAIRS")
+    if qa:
+        nq = len(qa)
+        entries += nq
+        say(f"  {'Total pairs:':<28}{nq}")
+        for title, key in (("By Type", "qa_type"), ("By Language", "language"), ("By Agent", "agent"),
+                           ("By Source Type", "source_type"), ("By Generation Method", "generation_method")):
+            say("")
+            say(f"  {title}:")
+            for k, c in Counter(r[key] for r in qa).most_common():
+                say(f"    {str(k) + ':':<26}{pct(c, nq)}")
+        say("")
+        say("  Top Legal Areas:")
+        for k, c in Counter(r.get("legal_area") or "n/a" for r in qa).most_common(8):
+            say(f"    {k + ':':<26}{pct(c, nq)}")
+        scored = [r["judge_score"] for r in qa if r.get("judge_score") is not None]
+        qa_words = [len(r["question"].split()) + len(r["answer"].split()) for r in qa]
+        say("")
+        say(f"  {'AI-judged pairs:':<28}{len(scored)} (all kept pairs scored >= 4; "
+            f"{sum(1 for s in scored if s == 5)} scored 5)")
+        say(f"  {'Avg question+answer:':<28}{sum(qa_words) / nq:.0f} words")
+        say(f"  {'Distinct sources used:':<28}{len({'|'.join(r['source_ids']) for r in qa})}")
+        say(f"  {'Validation report:':<28}output/logs/qa_validation_report.txt")
+    else:
+        say("  No Q&A data found (run scripts 06-08)")
+    say("")
+
     # ------------------------------------------------------------ overall
     # one canonical file per sub-dataset (per-court and per-category files are subsets)
     canonical = [OUT / "court_judgments" / (source or "all_judgments.jsonl"),
                  OUT / "statutes" / "all_statutes.csv",
                  OUT / "constitution" / "constitution_articles.csv",
-                 OUT / "constitution" / "constitution_schedules.csv"]
+                 OUT / "constitution" / "constitution_schedules.csv",
+                 qa_path]
     size = sum(p.stat().st_size for p in canonical if p.exists())
     say("OVERALL PAKLEX TOTALS")
-    say(f"  {'Total entries:':<28}{entries}")
+    say(f"  {'Total entries:':<28}{entries}  (incl. {len(qa)} Q&A pairs)")
     say(f"  {'Total words in corpus:':<28}{corpus_words}")
     say(f"  {'Estimated size:':<28}{size / 1_048_576:.1f} MB")
     say(f"  {'Collection completed:':<28}{datetime.now().isoformat(timespec='seconds')}")

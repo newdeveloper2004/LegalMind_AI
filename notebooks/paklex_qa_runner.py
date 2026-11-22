@@ -425,7 +425,10 @@ def quality_problems(p, parsed, finish_reason):
             probs.append("too_short")
     if p["qa_type"] == "judicial_reasoning" and parsed.get("decision") not in VERDICTS_7:
         probs.append("label")
-    if cite_ok(p, a) is False:
+    # statute_explain questions already name the provision ("Explain Section 73 of ..."), so the answer may say
+    # "this section" instead of repeating it: the citation counts if it is in the question or the answer
+    cited_in = q + " " + a if p["qa_type"] == "statute_explain" else a
+    if cite_ok(p, cited_in) is False:
         probs.append("no_citation")
     return probs
 

@@ -10,7 +10,10 @@ output/court_judgments/*.jsonl
 output/statutes/_sections_raw.jsonl
 data/*.parquet
 
-# Q&A sub-dataset: work in progress, uploaded later
-output/qa/
+# Q&A sub-dataset: only the final pairs (gzipped, 49 MB raw) and the review sample are published;
+# prompts, raw model outputs, judge scores and pilots are working files kept locally
+output/qa/*
+!output/qa/qa_pairs.jsonl.gz
+!output/qa/review_sample.md
 output/kaggle_upload/
 test_gen.jsonl

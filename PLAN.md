@@ -15,7 +15,14 @@ Created: 2026-10-25
 | 1. Court judgments | ✅ done | 8,563 |
 | 2. Statutory sections | ✅ done | 27,845 (975 Acts) |
 | 3. Constitution | ✅ done | 333 |
-| **4. Q&A pairs** | ⏳ **Steps 0–2 done (2026-11-15), next Step 3 (Kaggle)** | 9,382 template pairs + 8,812 AI prompts; target ~15,000 |
+| **4. Q&A pairs** | ✅ **done (2026-11-22)** | **16,571** (target ~15,000) in `output/qa/qa_pairs.jsonl` |
+
+### What's left to call PakLex complete
+1. ~~Kaggle generation → judge run → `08_validate_qa.py` → `output/qa/qa_pairs.jsonl`~~ ✅
+2. The team reads the 100-pair `output/qa/review_sample.md` against the sources. ⏳
+3. ~~Step 5: Q&A block in `05_generate_statistics.py`, README / PROJECT_CONTEXT / QA_PROGRESS updated~~ ✅
+
+Everything in **PLAN 4** below is optional: the dataset is complete without it.
 
 > Actual Step 1 counts: law_lookup 6,474 · legal_issue **1,408** (revised from 855; still below the 3,000–5,000
 > hoped for, and only ~2/3 are clean matches) · laws_applied 1,500. Details in `PROJECT_CONTEXT.md` section 5a.
@@ -163,15 +170,39 @@ and statutes for "what the law says". The biggest win is **type 2**: real questi
 
 ---
 
-## PLAN 4 — Optional leftovers from the scraping phase
+## PLAN 4 — Optional improvements (not needed for a complete dataset)
 
-1. **Add the remaining ~200 judgments** (156 scanned PDFs needing OCR + 45 failed downloads). About 3 hours;
-   close heavy apps first (a run was killed once for low memory). Exact commands and caveats are in
-   `PROJECT_CONTEXT.md`, section 7.
-2. **Improve weak labels:** SCP records missing title/date/judges, noise in `statutes_cited` (e.g. "Ps Act 2015"),
-   ~25% unknown verdicts.
-3. **Provincial laws** (e.g. Punjab Rented Premises Act) would make citizen advice much better. They're not on
-   the federal Pakistan Code, and would need a new scraper for provincial code websites.
+Do these only if there is time. Each is independent. After any of them, re-run scripts 04 and 05 (and 06/07 + the
+Q&A pipeline if you want the new data in the Q&A pairs), then update README and PROJECT_CONTEXT.
+
+| # | Task | Effort | Gain |
+|---|---|---|---|
+| 1 | **Add the remaining ~200 judgments**: 156 scanned PDFs (46 LHC + 110 IHC) that need OCR + 45 failed downloads | ~3 h on the laptop, unattended | +2% judgments; recent IHC cases less under-represented |
+| 2 | **Improve weak labels**: SCP records missing title/date/judges, noise in `statutes_cited` (e.g. "Ps Act 2015"), ~25% "Other/Unknown" verdicts, rule-based `case_type`/`legal_area` | 1–3 days of rule work | Cleaner metadata; more judgments usable for judicial_reasoning Q&A |
+| 3 | **Provincial laws** (e.g. Punjab Rented Premises Act 2009, Punjab/Sindh family and labour laws) | New scraper for provincial code websites; 3–5 days | Much better citizen advice (tenancy, family, labour are mostly provincial) |
+| 4 | **Thin priority Acts**: Specific Relief Act (4 sections), Muslim Family Laws Ordinance (7), Family Courts Act (4), Dissolution of Muslim Marriages Act (5) parsed very few sections | Check the PDFs / parser; ~1 day | Fuller family-law and contract coverage |
+
+### Provincial laws: source survey (checked 2026-11-21)
+
+| Province | Official portal | Format | Effort |
+|---|---|---|---|
+| Punjab | punjabcode.punjab.gov.pk (Law Dept + PITB) | HTML index (alphabetical/department/year/subject) → one PDF per Act (`/uploads/articles/...pdf`); no login | Low: same model as Pakistan Code, reuse scraper + `pakistan_code_parser.py` |
+| KP | kpcode.kp.gov.pk | Same PITB layout: `/homepage/list_all_law`, `/homepage/lawDetails/<id>` → PDF; no login | Low |
+| Balochistan | balochistancode.gob.pk | Same PITB layout (`laws_rules.aspx?wise=...`); individual law pages not checked yet | Low–medium |
+| Sindh | sindhlaws.gov.pk (Law Dept): gazette PDFs (`Gazette.aspx?pg=ACT`), a separate Sindh Code index (`SindhIndex.aspx`) not checked yet | Often original + separate amendment PDFs, not consolidated; the Sindh Judicial Academy (sja.gos.pk) hosts some consolidated texts | Medium–high |
+
+Still to check: whether the PDFs have a text layer or are scans (OCR), and how many Acts each site has.
+
+**Judgments for provincial law:** mostly not needed. 1,551 of 8,563 existing judgments (18%) already cite a
+provincial Act (mostly LHC: Family Courts Act 246, Police Rules 194, Land Revenue Act 134, Punjab Rented Premises
+Act 81, Punjab Civil Servants/PEEDA 126, Pre-emption 52, Sindh Rented Premises Ordinance 24). Punjab is well
+covered; Sindh is thin (SHC portal limit); KP and Balochistan have none. The Balochistan High Court publishes reported
+judgments by judge/year on bhc.gov.pk (a possible new scraper). The Peshawar High Court site returned an empty page
+when checked. pakcaselaw.duckdns.org is unofficial: don't use it (README ethics: official public portals only).
+Cheap win: add a `jurisdiction` tag to existing judgments from the provincial Acts they cite.
+
+How to do 1: the exact commands and caveats are in `PROJECT_CONTEXT.md`, section 7 (close heavy apps first; a run
+was killed once for low memory). Not recoverable: 32 judgments whose file path contains `&` (a court-server fault).
 
 ---
 
