@@ -9,6 +9,9 @@ __pycache__/
 output/court_judgments/*.jsonl
 output/statutes/_sections_raw.jsonl
 data/*.parquet
+# Project scope and SRS: contain team names and registration numbers, kept out of the dataset repository
+LegalMind_AI_Scope*.pdf
+LegalMind_AI_Report_Srs*.pdf
 
 # Q&A sub-dataset: only the final pairs (gzipped, 49 MB raw) and the review sample are published;
 # prompts, raw model outputs, judge scores and pilots are working files kept locally

@@ -1,0 +1,22 @@
+PakLex fine-tuning data, Phase 2
+========================================
+pairs read: 16571   kept: 13841   left out: {'Roman Urdu': 1230, 'laws_applied': 1500}
+
+type                   train    val   test
+abstain                  554     65     71
+citizen_advice          1884    199    224
+contract_analysis        755     87    112
+judicial_reasoning      1821    234    233
+law_lookup              4422    567    583
+legal_issue             1068    103    127
+statute_explain         1134    129    159
+TOTAL                  11638   1384   1509
+
+examples with distractor passages: {'train': 5580, 'test': 721, 'val': 657}
+examples whose source was trimmed to fit 4096 tokens: {'train': 3, 'test': 0, 'val': 0}
+sources appearing in more than one split (must be 0): 0
+
+estimated tokens per example: mean 969, max 4058; train total ~11.3 M tokens per epoch
+mean estimated tokens by type: citizen_advice 639, contract_analysis 670, judicial_reasoning 2119, law_lookup 606, legal_issue 1853, statute_explain 648
+
+files: E:\FYP Work\pak lex dataset\PakLex\output\finetune\phase2

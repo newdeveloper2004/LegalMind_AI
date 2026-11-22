@@ -29,6 +29,12 @@ sub-dataset built from them.
 - **Constitution:** `output/constitution/`.
 - **Q&A:** `output/qa/qa_pairs.jsonl.gz` (unzip the same way as the judgments), plus `output/qa/review_sample.md`
   (100 random pairs for manual review) and `output/logs/qa_validation_report.txt`.
+- **Fine-tuning data (Phase 2):** `output/finetune/phase2/` (`train.jsonl` 11,638 / `val.jsonl` 1,384 /
+  `test.jsonl` 1,509 chat examples + `_meta.jsonl` files), built by `scripts/09_build_finetune_data.py`.
+- **Phase 1 datasets (not PakLex):** `data/external/` holds CUAD v1 and LEDGAR (CC BY 4.0, credited in
+  `data/external/README.md`).
+- **Guides:** `dataset and finetuning guide/` (PakLex Dataset Guide and LegalMind Fine-tuning Guide, Markdown + PDF)
+  and `PakLex Q&A Sub-dataset How It Was Built and Validated.pdf`.
 - **Not included:** the raw per-court scraping files, the downloaded Supreme Court parquet file and the Q&A working
   files (prompts, raw model outputs, judge scores), which are too large; they are kept locally.
 
