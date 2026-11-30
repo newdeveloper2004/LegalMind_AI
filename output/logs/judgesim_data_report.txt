@@ -1,0 +1,8 @@
+Judge-simulation fine-tuning data
+========================================
+rulings kept: 3458   dropped: {'failed checks: facts_length,too_short': 1, 'failed checks: label': 17, 'failed checks: facts_length': 10, 'failed checks: law_not_in_text': 9, 'failed checks: facts_leak': 3, 'no ruling (json / skipped)': 1, 'failed checks: too_short': 1}
+precedent pool (training judgments): 2901
+law text found in corpus: {'not found': 2080, 'found': 2014}
+train  2901  verdicts {'Petition Dismissed': 882, 'Petition Accepted': 499, 'Appeal Dismissed': 355, 'Disposed With Directions': 337, 'Acquitted': 243, 'Appeal Allowed': 227, 'Case Remanded': 205, 'Order Modified': 143, 'Convicted': 10}
+val     273  verdicts {'Petition Dismissed': 76, 'Petition Accepted': 48, 'Appeal Dismissed': 33, 'Case Remanded': 29, 'Appeal Allowed': 29, 'Acquitted': 24, 'Order Modified': 20, 'Disposed With Directions': 14}
+test    284  verdicts {'Petition Dismissed': 70, 'Appeal Dismissed': 46, 'Petition Accepted': 41, 'Case Remanded': 29, 'Acquitted': 29, 'Appeal Allowed': 28, 'Disposed With Directions': 24, 'Order Modified': 16, 'Convicted': 1}

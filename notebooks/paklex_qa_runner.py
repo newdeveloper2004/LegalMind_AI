@@ -188,6 +188,18 @@ class DummyBackend:
         for p in prompts:
             if "Score the pair" in p or "Judge ONLY" in p:
                 text = '{"score": 4, "reason": "dummy judge"}'
+            elif '"findings_of_fact"' in p:
+                text = json.dumps({"facts": "The petitioner, an accused in a criminal case, sought post-arrest bail. "
+                                            "He claimed he was falsely implicated and that the investigation was complete. "
+                                            "The prosecution opposed bail, saying the offence was serious and the "
+                                            "co-accused had named him. The trial court had refused bail earlier.",
+                                   "findings_of_fact": "The court found the case one of further inquiry.",
+                                   "applicable_law": [],
+                                   "reasoning": "Because the evidence against the petitioner needed further inquiry and "
+                                                "he was no longer required for investigation, keeping him in custody "
+                                                "served no purpose, so the court exercised its discretion in his favour.",
+                                   "verdict": "Petition Accepted", "remedy": "Bail granted on surety.",
+                                   "key_holding": "Bail may be granted where the case calls for further inquiry."})
             else:
                 cite = re.search(r"CITE: ([^\n]+)", p)
                 cite = cite.group(1) if cite else "the judgment"
@@ -398,12 +410,61 @@ def repetitive(text, n=5, times=4):
     return Counter(tuple(w[i:i + n]) for i in range(len(w) - n + 1)).most_common(1)[0][1] >= times
 
 
+RULING_VERDICTS = VERDICTS_7 | {"Disposed With Directions"}
+RULING_KEYS = ("facts", "findings_of_fact", "applicable_law", "reasoning", "verdict", "remedy", "key_holding")
+# THIS court's decision showing up in the facts summary (lower-court history is allowed)
+FACTS_LEAK = re.compile(
+    r"\b(this|the present|the instant)\s+(court|petition|appeal|application|revision|case|bench)\b[^.]{0,80}?"
+    r"\b(allow|dismiss|accept|acquit|convict|grant|refus|reject|quash|set aside|remand|uph[eo]ld|disposed)"
+    r"|\bhereby\b|\bwe (allow|dismiss|accept|grant|hold|find)\b", re.I)
+
+
+def ruling_source(p):
+    """The judgment excerpt inside the prompt (between <<< >>> markers)."""
+    user = p["messages"][-1]["content"]
+    return " ".join(re.findall(r"<<<\n(.*?)\n>>>", user, re.S))
+
+
+def ruling_problems(p, parsed, finish_reason):
+    """Checks for an extracted ruling (judge-simulation data, scripts/10_prepare_ruling_prompts.py)."""
+    probs = []
+    empty = [k for k in RULING_KEYS if k != "applicable_law" and not str(parsed.get(k) or "").strip()]
+    if empty or "applicable_law" not in parsed:
+        return ["empty"]
+    if finish_reason == "length":
+        probs.append("cut_off")
+    if parsed.get("verdict") not in RULING_VERDICTS:
+        probs.append("label")
+    facts, reasoning = str(parsed["facts"]), str(parsed["reasoning"])
+    if not 40 <= len(facts.split()) <= 260:
+        probs.append("facts_length")
+    if len(reasoning.split()) < 25:
+        probs.append("too_short")
+    if FACTS_LEAK.search(facts):
+        probs.append("facts_leak")
+    law = parsed.get("applicable_law")
+    law = law if isinstance(law, list) else [law] if law else []
+    src = ruling_source(p)
+    for item in law:
+        m = re.search(r"\b(\d+[A-Za-z]?(?:-[A-Za-z])?)\b", str(item))
+        if m and not re.search(rf"\b{re.escape(m.group(1))}\b", src):
+            probs.append("law_not_in_text")
+            break
+    if URDU_SCRIPT.search(facts + reasoning):
+        probs.append("urdu_script")
+    if repetitive(facts) or repetitive(reasoning):
+        probs.append("repetition")
+    return probs
+
+
 def quality_problems(p, parsed, finish_reason):
     """Automatic checks on one generated pair; an empty list means it passed. A model 'skip' is not a problem."""
     if parsed is None:
         return ["json"]
     if parsed.get("skip"):
         return []
+    if p.get("qa_type") == "ruling":
+        return ruling_problems(p, parsed, finish_reason)
     q, a = str(parsed.get("question") or ""), str(parsed.get("answer") or "")
     if not q.strip() or not a.strip():
         return ["empty"]

@@ -20,3 +20,6 @@ output/qa/*
 !output/qa/review_sample.md
 output/kaggle_upload/
 test_gen.jsonl
+
+# Kaggle upload copies (gzipped duplicates of output/finetune/*), kept locally
+output/ft_upload/

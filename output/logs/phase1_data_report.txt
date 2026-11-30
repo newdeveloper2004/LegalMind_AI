@@ -1,0 +1,8 @@
+LegalMind fine-tuning data, Phase 1 (CUAD + LEDGAR)
+==================================================
+train  16824 examples  {'cuad_type': 4921, 'cuad_find+': 1143, 'ledgar_type': 9801, 'cuad_find-': 959}  ~4.7 M tokens
+val     1890 examples  {'ledgar_type': 981, 'cuad_type': 628, 'cuad_find-': 150, 'cuad_find+': 131}  ~0.6 M tokens
+test    3050 examples  {'ledgar_type': 1933, 'cuad_find-': 141, 'cuad_type': 804, 'cuad_find+': 172}  ~0.8 M tokens
+CUAD contracts per split: {'train': 395, 'val': 57, 'test': 58}; shared between splits (must be 0): 0
+LEDGAR labels: 100; CUAD categories: 36
+training tokens per epoch: ~4.7 M
