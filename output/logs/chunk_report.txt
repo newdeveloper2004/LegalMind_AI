@@ -1,0 +1,37 @@
+RAG chunks (scripts/14_chunk_corpus.py)
+========================================
+settings: target 300 words (~435 tokens), overlap 40, max single-chunk 450, min 60
+output: output\rag\chunks.jsonl  (306 MB)  in 75 s
+
+statute       chunks   33844   words: median 119, p5 25, p95 309, max 450   (max ~652 tokens)
+constitution  chunks     371   words: median 106, p5 17, p95 336, max 425   (max ~616 tokens)
+schedule      chunks      29   words: median 279, p5 115, p95 323, max 337   (max ~488 tokens)
+judgment      chunks  121511   words: median 273, p5 146, p95 302, max 391   (max ~566 tokens)
+total         chunks  155755
+
+skipped: {'constitution: empty': 2, 'judgment: duplicate text': 42}
+
+--- ContractAct1872-Preamble#1  (22 words, part 1/1)
+[1] Section Preamble, Contract Act 1872:
+WHEREAS it is expedient to define and amend certain parts of the law relating to contracts; It is hereby enacted as follows:
+
+--- CONST-1973-PREAMBLE#1  (425 words, part 1/1)
+[1] Article Preamble, Constitution of Pakistan 1973:
+WHEREAS sovereignty over the entire Universe belongs to Almighty Allah alone, and the authority to be exercised by the people of Pakistan within the limits prescribed by Him is a sacred trust; AND WHEREAS it is the will of the people of Pakistan to establish an order WHEREIN the State shall exercise its powers and authority through the chosen representatives of the people; WHEREIN the principles of democracy, freedom, equality, tolerance and social justice, as enunciated by Islam, shall be fully observed; WHEREIN the Muslims shall be enabled to order their lives in the individual and collective spheres in accordance with the teachings and requirements of Islam as set out in the Holy Quran an ...
+
+--- CONST-1973-ANNEX#1  (337 words, part 1/1)
+[1] Annex (The Objectives Resolution), Constitution of Pakistan 1973:
+The Objectives Resolution In the name of Allah, the most Beneficient, the most Merciful: Whereas sovereignty over the entire universe belongs to Allah Almighty alone and the authority which He has delegated to the State of Pakistan, through its people for being exercised within the limits prescribed by Him is a sacred trust; This Constituent Assembly representing the people of Pakistan resolves to frame a constitution for the sovereign independent State of Pakistan; Wherein the State shall exercise its powers and authority through the chosen representatives of the people; Wherein the principles of democracy, freedom, equality, tolerance and social justice as enunciated by Islam shall be full ...
+
+--- SCP-2021-0001#1  (221 words, part 1/8)
+[1] Judgment SCP-2021-0001 (Supreme Court of Pakistan, 2021):
+SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Gulzar Ahmed, CJ Mr. Justice Ijaz ul Ahsan CIVIL APPEAL NO.10 OF 2021 [Against the judgment dated 11.06.2019, passed by the Federal Service Tribunal, Islamabad in Appeal No.3343(R)CS/2017 with MPs] Senior General Manager/CEO, Pakistan Railways Headquarters, Lahore others. …Appellant(s) Versus Abdul Rauf Shamoon. …Respondent(s) For the Appellant(s) : Mr. Jawad Mehmood Pasha, Naveed Mubashar D.S. Multan For the Respondent(s) : Mr. Zubair Hussain Jarral, ASC Raja Abdul Ghafoor, AOR Date of Hearing : 19.04.2021 O R D E R GULZAR AHMED, CJ.- The respondent was employed as an Engine Driver in Pakistan Railways. He was issued ch ...
+
+--- SCP-2021-0001#2  (252 words, part 2/8)
+[1] Judgment SCP-2021-0001 (Supreme Court of Pakistan, 2021):
+Federal Service Tribunal, Islamabad (the Tribunal). The service appeal was heard and vide impugned judgment dated 11.06.2019, the same was partly allowed by converting penalty of dismissal from service into that of compulsory retirement from the date of his dismissal. Leave to appeal was granted on 08.01.2021, relevant portion of which is as follows: - “The learned counsel for the petitioners contends that the train being driven by the respondent collided with a stationary goods train and tremendous loss of Rs.120,000,000/- (Rupees twelve crore) on that account was caused to the Pakistan Railways and even the operation of railways on the line was gravely effected. During this incident, four  ...
+
+--- SCP-2021-0001#8  (281 words, part 8/8)
+[1] Judgment SCP-2021-0001 (Supreme Court of Pakistan, 2021):
+not apply emergency brakes, these charges have not been denied by the respondent. The Tribunal in the impugned judgment has not considered these very important aspects of the matter, which the respondent has admitted in his reply to the charge-sheet. As noted in the leave granting order the accident has caused direct monetary loss of Rs.120,000,000/- (one hundred and twenty million) to the Pakistan Railways and it also took lives of four innocent persons and looking at the conduct of the respondent, there was no ground on the basis of which the Tribunal could have interfered with the imposition of penalty of dismissal imposed upon the respondent. No ground whatsoever were available to the Tr ...
+

@@ -23,3 +23,6 @@ test_gen.jsonl
 
 # Kaggle upload copies (gzipped duplicates of output/finetune/*), kept locally
 output/ft_upload/
+
+# RAG chunks (306 MB, rebuilt by scripts/14_chunk_corpus.py), kept locally
+output/rag/
