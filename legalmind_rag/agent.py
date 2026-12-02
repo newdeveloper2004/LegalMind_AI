@@ -1,0 +1,307 @@
+﻿"""LegalMind agent (LangGraph): Citizen Legal Q&A (with conversation memory) and Judge Simulation.
+
+Citizen graph (one turn; memory per session_id through the checkpointer):
+    start -> rewrite -> retrieve -> gate --(relevant)--> generate -> check -> finalize
+                                         \--(not relevant)--> guard -> finalize      (no LegalMind call)
+Judge graph:
+    validate --(ok)--> gather -> generate -> check -> finalize
+             \--(facts too short)--> finalize
+
+* rewrite  : a follow-up ("and if he refuses?") becomes a standalone question; base model, only with history
+* retrieve : hybrid search (20 candidates) -> reranker -> top 5, at least 2 of them statute/Constitution
+* gate     : best reranker score < Reranker.answer_min -> no answer from the model
+* guard    : base model decides "off-topic" vs "not covered by the sources" for the polite reply
+* generate : LegalMind LoRA with the exact training system prompt + training prompt format; tokens are streamed
+             through LangGraph's custom stream (stream_mode="custom")
+* check    : ungrounded Section/Article citations, abstention, ruling sections, verdict label (legalmind_rag.checks)
+
+    agent = LegalMindAgent()
+    for kind, data in agent.chat_stream("session-1", "Can my landlord evict me for late rent?"):
+        ...   # ("token", "text") ... then ("result", {...})
+"""
+
+import operator
+import time
+from collections import Counter
+from typing import Annotated, Optional, TypedDict
+
+from langgraph.checkpoint.memory import MemorySaver
+from langgraph.config import get_stream_writer
+from langgraph.graph import END, StateGraph
+
+from . import checks
+from . import llm as llm_mod
+from .judge import JudgeHelper
+from .prompts import ABSTAIN, DISCLAIMER, JUDGE_DISCLAIMER, SYSTEM
+from .retriever import Retriever
+
+REWRITE_SYSTEM = ("You rewrite follow-up questions. Given a conversation and a follow-up question, write ONE "
+                  "standalone question that keeps every needed detail from the conversation. Output only the "
+                  "question, nothing else.")
+GUARD_SYSTEM = ("Decide if a message asks about law, legal rights, legal procedure, courts, contracts, crimes, "
+                "family, property, employment or government rules. Answer with exactly one word: LEGAL or OTHER.")
+OFF_TOPIC = ("I can only help with questions about Pakistani law: your rights, legal procedures, statutes, the "
+             "Constitution and court decisions. Please ask a legal question.")
+NOT_COVERED = ("I could not find Pakistani law or court decisions in my sources that answer this question, so I "
+               "won't guess. Try rephrasing it with more detail (what happened, where, which law), or consult a "
+               "lawyer.")
+
+
+def _source_view(h, n):
+    return {"n": n, "chunk_id": h["chunk_id"], "doc_id": h["doc_id"], "doc_type": h["doc_type"],
+            "header": h["header"], "title": h.get("title", ""), "text": h["text"],
+            "source_url": h.get("source_url", ""), "rerank": h.get("rerank")}
+
+
+class ChatState(TypedDict, total=False):
+    question: str
+    history: Annotated[list, operator.add]     # [{"q":..., "a":...}] accumulated across turns
+    standalone: str
+    hits: list
+    best: float
+    prompt: str
+    draft: str
+    refused: Optional[str]                     # None | "off_topic" | "not_covered"
+    warnings: list
+    abstained: bool
+    error: Optional[str]
+    timings: dict
+
+
+class JudgeState(TypedDict, total=False):
+    facts: str
+    votes: int
+    warnings: list
+    law: list
+    precedents: list
+    prompt: str
+    draft: str
+    samples: list
+    error: Optional[str]
+    result: dict
+    timings: dict
+
+
+class LegalMindAgent:
+    def __init__(self, retriever=None, reranker=None, llm=None, k=5):
+        self.r = retriever or Retriever()
+        self.llm = llm or llm_mod.make()
+        if reranker is None:
+            from .reranker import AutoReranker
+            reranker = AutoReranker(self.llm)
+        self.rr = reranker
+        self.k = k
+        self.judge_helper = JudgeHelper(self.r, self.rr)
+        self.memory = MemorySaver()
+        self.chat_graph = self._build_chat()
+        self.judge_graph = self._build_judge()
+
+    def set_llm(self, llm):
+        self.llm = llm
+        if hasattr(self.rr, "set_llm"):
+            self.rr.set_llm(llm)
+
+    # ================================================================ citizen Q&A
+    def _build_chat(self):
+        g = StateGraph(ChatState)
+        for n in ("start", "rewrite", "retrieve", "gate", "guard", "generate", "check", "finalize"):
+            g.add_node(n, getattr(self, "c_" + n))
+        g.set_entry_point("start")
+        g.add_edge("start", "rewrite")
+        g.add_edge("rewrite", "retrieve")
+        g.add_edge("retrieve", "gate")
+        g.add_conditional_edges("gate", lambda s: "guard" if s.get("refused") else "generate")
+        g.add_edge("guard", "finalize")
+        g.add_conditional_edges("generate", lambda s: "finalize" if s.get("error") else "check")
+        g.add_edge("check", "finalize")
+        g.add_edge("finalize", END)
+        return g.compile(checkpointer=self.memory)
+
+    def c_start(self, s: ChatState):
+        # reset the per-turn fields (the checkpointer keeps the previous turn's values)
+        return {"standalone": s["question"].strip(), "hits": [], "best": 0.0, "prompt": "", "draft": "",
+                "refused": None, "warnings": [], "abstained": False, "error": None, "timings": {}}
+
+    def c_rewrite(self, s: ChatState):
+        hist = (s.get("history") or [])[-3:]
+        if not hist:
+            return {}
+        t0 = time.time()
+        conv = "\n".join(f"User: {h['q']}\nLegalMind: {' '.join(h['a'].split()[:80])}" for h in hist)
+        try:
+            q = self.llm.chat(REWRITE_SYSTEM, f"CONVERSATION:\n{conv}\n\nFOLLOW-UP QUESTION: {s['question']}",
+                              max_tokens=80, model=self.llm.base_model)
+            q = q.strip().strip('"').split("\n")[0].strip() or s["question"]
+        except llm_mod.LLMError:
+            q = s["question"]
+        return {"standalone": q, "timings": {**s.get("timings", {}), "rewrite": round(time.time() - t0, 2)}}
+
+    def c_retrieve(self, s: ChatState):
+        t0 = time.time()
+        q = s["standalone"]
+        n = getattr(self.rr, "max_candidates", 20)          # 20 on the GPU reranker, 8 on the CPU fallback
+        law = self.r.search(q, k=3 if n < 12 else 6, doc_types={"statute", "constitution"}, per_doc=1)
+        ids = {h["chunk_id"] for h in law}
+        cands = [h for h in self.r.search(q, k=n, per_doc=2) if h["chunk_id"] not in ids][:n - len(law)] + law
+        ranked = self.rr.rerank(q, cands)
+        top = ranked[:self.k]
+        law = [h for h in ranked if h["doc_type"] != "judgment"]
+        if sum(h["doc_type"] != "judgment" for h in top) < 2:      # citizens need the law itself
+            extra = [h for h in law if h not in top][:2 - sum(h["doc_type"] != "judgment" for h in top)]
+            top = top[:self.k - len(extra)] + extra
+        best = ranked[0]["rerank"] if ranked else 0.0
+        return {"hits": top, "best": best, "prompt": Retriever.render(top, q),
+                "timings": {**s.get("timings", {}), "retrieve": round(time.time() - t0, 2)}}
+
+    def c_gate(self, s: ChatState):
+        return {"refused": "check" if s.get("best", 0) < self.rr.answer_min else None}
+
+    def c_guard(self, s: ChatState):
+        kind = "not_covered"
+        try:
+            v = self.llm.chat(GUARD_SYSTEM, s["standalone"], max_tokens=3, model=self.llm.base_model)
+            if "OTHER" in v.upper():
+                kind = "off_topic"
+        except llm_mod.LLMError:
+            pass
+        return {"refused": kind, "draft": OFF_TOPIC if kind == "off_topic" else NOT_COVERED, "abstained": True}
+
+    def c_generate(self, s: ChatState):
+        t0 = time.time()
+        write = get_stream_writer()
+        parts = []
+        try:
+            for piece in self.llm.stream(SYSTEM["citizen_advisory"], s["prompt"], max_tokens=600):
+                parts.append(piece)
+                write({"token": piece})
+        except llm_mod.LLMError as e:
+            return {"error": str(e)}
+        return {"draft": "".join(parts).strip(), "timings": {**s.get("timings", {}), "generate": round(time.time() - t0, 2)}}
+
+    def c_check(self, s: ChatState):
+        warn = []
+        ung = checks.ungrounded(s["draft"], s["prompt"])
+        if ung:
+            warn.append("The answer mentions " + ", ".join(map(checks.ref_label, ung)) +
+                        ", which is not in the sources LegalMind retrieved. Check it before relying on it.")
+        return {"warnings": warn, "abstained": checks.is_abstain(s["draft"])}
+
+    def c_finalize(self, s: ChatState):
+        answer = s.get("error") and f"The LegalMind model is not reachable right now ({s['error']})." or s.get("draft", "")
+        return {"history": [{"q": s["question"], "a": answer}] if not s.get("error") else []}
+
+    def chat_stream(self, session_id, question):
+        """Yields ("token", text) while the answer is written, then ("result", payload)."""
+        cfg = {"configurable": {"thread_id": session_id}}
+        final = None
+        for mode, data in self.chat_graph.stream({"question": question}, cfg, stream_mode=["custom", "values"]):
+            if mode == "custom" and "token" in data:
+                yield "token", data["token"]
+            elif mode == "values":
+                final = data
+        s = final or {}
+        answer = (f"The LegalMind model is not reachable right now. {s['error']}" if s.get("error")
+                  else s.get("draft", ""))
+        show_sources = not s.get("refused") and not s.get("error")
+        yield "result", {
+            "answer": answer, "question": question, "standalone_question": s.get("standalone", question),
+            "refused": s.get("refused"), "abstained": s.get("abstained", False), "error": s.get("error"),
+            "warnings": s.get("warnings", []), "best_score": s.get("best"),
+            "sources": [_source_view(h, i) for i, h in enumerate(s.get("hits", []), 1)] if show_sources else [],
+            "disclaimer": DISCLAIMER, "timings": s.get("timings", {}), "model": self.llm.name}
+
+    def chat(self, session_id, question):
+        for kind, data in self.chat_stream(session_id, question):
+            if kind == "result":
+                return data
+
+    def reset(self, session_id):
+        self.memory.delete_thread(session_id)
+
+    # ================================================================ judge simulation
+    def _build_judge(self):
+        g = StateGraph(JudgeState)
+        for n in ("validate", "gather", "generate", "check"):
+            g.add_node(n, getattr(self, "j_" + n))
+        g.set_entry_point("validate")
+        g.add_conditional_edges("validate", lambda s: END if s.get("error") else "gather")
+        g.add_edge("gather", "generate")
+        g.add_conditional_edges("generate", lambda s: END if s.get("error") else "check")
+        g.add_edge("check", END)
+        return g.compile()
+
+    def j_validate(self, s: JudgeState):
+        n = len(s["facts"].split())
+        if n < 25:
+            return {"error": "Please describe the case in more detail (at least a few sentences: who the parties "
+                             "are, what happened, what is being asked of the court)."}
+        warn = []
+        if n < 80:
+            warn.append(f"The facts are short ({n} words). Rulings are more reliable with 80-600 words of facts.")
+        if n > 600:
+            warn.append(f"The facts are long ({n} words); only the first part is used to find precedents.")
+        return {"warnings": warn, "timings": {}}
+
+    def j_gather(self, s: JudgeState):
+        t0 = time.time()
+        law = self.judge_helper.find_law(s["facts"])
+        prec = self.judge_helper.find_precedents(s["facts"])
+        return {"law": law, "precedents": prec, "prompt": JudgeHelper.prompt(s["facts"], prec, law),
+                "timings": {"retrieve": round(time.time() - t0, 2)}}
+
+    def j_generate(self, s: JudgeState):
+        t0 = time.time()
+        write = get_stream_writer()
+        parts = []
+        try:
+            for piece in self.llm.stream(SYSTEM["judge_simulator"], s["prompt"], max_tokens=900):
+                parts.append(piece)
+                write({"token": piece})
+            samples = []
+            for _ in range(max(0, int(s.get("votes") or 1) - 1)):       # extra sampled rulings for the vote
+                samples.append(self.llm.chat(SYSTEM["judge_simulator"], s["prompt"], max_tokens=900, temperature=0.7))
+        except llm_mod.LLMError as e:
+            return {"error": f"The LegalMind model is not reachable right now. {e}"}
+        return {"draft": "".join(parts).strip(), "samples": samples,
+                "timings": {**s.get("timings", {}), "generate": round(time.time() - t0, 2)}}
+
+    def j_check(self, s: JudgeState):
+        draft, warn = s["draft"], list(s.get("warnings", []))
+        verdict = checks.parse_verdict(draft)
+        if not checks.sections_ok(draft):
+            warn.append("The simulated ruling is missing one of the five standard sections.")
+        ung = checks.ungrounded(draft, s["prompt"])
+        if ung:
+            warn.append("The ruling cites " + ", ".join(map(checks.ref_label, ung)) +
+                        ", which is not in the law or precedents provided. Check it before relying on it.")
+        vote = None
+        if s.get("samples"):
+            all_v = [verdict] + [checks.parse_verdict(x) for x in s["samples"]]
+            c = Counter(v for v in all_v if v not in ("NONE", "OTHER"))
+            if c:
+                top, n = c.most_common(1)[0]
+                vote = {"verdict": top, "agreement": round(n / len(all_v), 2), "votes": dict(c), "n": len(all_v)}
+        return {"warnings": warn, "result": {"verdict": verdict, "vote": vote, "sections": checks.split_sections(draft)}}
+
+    def judge_stream(self, facts, votes=1):
+        final = None
+        for mode, data in self.judge_graph.stream({"facts": facts, "votes": votes}, stream_mode=["custom", "values"]):
+            if mode == "custom" and "token" in data:
+                yield "token", data["token"]
+            elif mode == "values":
+                final = data
+        s = final or {}
+        res = s.get("result", {})
+        yield "result", {
+            "error": s.get("error"), "warnings": s.get("warnings", []), "ruling": s.get("draft", ""),
+            "sections": res.get("sections", {}), "verdict": res.get("verdict"), "vote": res.get("vote"),
+            "precedents": s.get("precedents", []),
+            "law": [{"header": x["header"], "text": x["text"], "how": x["how"], "doc_id": x["doc_id"]}
+                    for x in s.get("law", [])],
+            "disclaimer": JUDGE_DISCLAIMER, "timings": s.get("timings", {}), "model": self.llm.name}
+
+    def judge(self, facts, votes=1):
+        for kind, data in self.judge_stream(facts, votes):
+            if kind == "result":
+                return data
+
