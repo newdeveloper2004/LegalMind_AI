@@ -29,3 +29,8 @@ output/rag/
 
 # Downloaded model files (ONNX bge-m3 etc.)
 models/
+
+# LegalMind app: local settings (model server key) and query logs
+output/app_config.json
+output/app_logs/
+web/node_modules/
