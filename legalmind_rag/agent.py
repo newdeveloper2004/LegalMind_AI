@@ -171,20 +171,34 @@ class LegalMindAgent:
         seen |= {h["chunk_id"] for h in law}
         room = max(n - len(topic) - len(law), 3)
         cands = topic + law + [h for h in self.r.search(sq, k=n, per_doc=2) if h["chunk_id"] not in seen][:room]
-        ranked = self.rr.rerank(sq, cands)                     # scored against the legal-terms query
-        top = ranked[:self.k]
-        # citizens need the law itself: at least 2 statute/Constitution passages, the core provisions first
-        need = 2 - sum(h["doc_type"] != "judgment" for h in top)
-        if need > 0:
-            pool = [h for h in ranked if h.get("topic") and h not in top] + \
-                   [h for h in ranked if h["doc_type"] != "judgment" and not h.get("topic") and h not in top]
-            extra = pool[:need]
-            top = top[:self.k - len(extra)] + extra
+        # rank by the user's own words + legal vocabulary; the model's rewrite only widens the search (it can drift,
+        # e.g. "beaten for asking about my money" -> "unpaid wages")
+        ranked = self.rr.rerank(expand(q), cands)
+        top = self._select(ranked)
         best = ranked[0]["rerank"] if ranked else 0.0
         if topic:     # a recognised legal problem with its core law found is never "not covered"
             best = max(best, self.rr.answer_min)
         return {"hits": top, "best": best, "prompt": Retriever.render(top, q), "search": sq,
                 "timings": {**s.get("timings", {}), "retrieve": round(time.time() - t0, 2)}}
+
+    def _select(self, ranked):
+        """The passages the model sees, law first (the model leans on the first sources):
+        recognised problem -> its core provisions (best 3), then the best other law, then at most 2 judgments;
+        otherwise the reranker's top k, with at least 2 statute/Constitution passages."""
+        topic = [h for h in ranked if h.get("topic")]
+        law = [h for h in ranked if h["doc_type"] != "judgment" and not h.get("topic")]
+        judg = [h for h in ranked if h["doc_type"] == "judgment"]
+        if topic:
+            core = topic[:3]
+            more_law = [h for h in law if h.get("rerank", 0) >= max(0.05, core[-1].get("rerank", 0))][:1]
+            picked = core + more_law
+            return picked + judg[:self.k - len(picked)]
+        top = ranked[:self.k]
+        need = 2 - sum(h["doc_type"] != "judgment" for h in top)
+        if need > 0:
+            extra = [h for h in law if h not in top][:need]
+            top = top[:self.k - len(extra)] + extra
+        return sorted(top, key=lambda h: (h["doc_type"] == "judgment", -h.get("rerank", 0)))
 
     def _topic_hits(self, text, limit=6):
         out = []
