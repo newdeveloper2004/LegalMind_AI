@@ -35,7 +35,7 @@ server with the same API (slower, one request at a time).""")
 
 code("""# ---- settings
 import os, glob, secrets, subprocess, time, json, sys
-BASE = "unsloth/llama-3-8b-Instruct"               # fp16 weights for vLLM (split over both T4s)
+BASE = "casperhansen/llama-3-8b-instruct-awq"     # 4-bit AWQ Llama 3 8B Instruct: fits ONE T4 (vLLM dropped bitsandbytes)
 BASE_4BIT = "unsloth/llama-3-8b-Instruct-bnb-4bit"  # the training base, used by the fallback server
 PORT = 8000
 MAX_LEN = 4096
@@ -52,7 +52,7 @@ code("""# ---- install vLLM + cloudflared (about 3-5 min)
 !wget -q -O /kaggle/working/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 !chmod +x /kaggle/working/cloudflared && /kaggle/working/cloudflared --version""")
 
-code("""# ---- start vLLM in the background: fp16 base split over both T4s (tensor parallel), LoRA on top; port 8001
+code("""# ---- start vLLM in the background: AWQ base on GPU 0 only (no tensor parallel: its busy-waiting workers starve the 4 CPUs), LoRA on top; port 8001
 import requests
 LLM_PORT = 8001
 
@@ -66,13 +66,12 @@ def healthy(timeout=2, port=None):
 GPU0 = dict(os.environ, CUDA_VISIBLE_DEVICES="0")
 n_gpus = len(subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True).stdout.strip().splitlines())
 vllm_cmd = ["python", "-m", "vllm.entrypoints.openai.api_server",
-            "--model", BASE, "--served-model-name", "base", "--dtype", "half",
-            "--tensor-parallel-size", str(n_gpus), "--disable-custom-all-reduce",
-            "--max-model-len", str(MAX_LEN), "--gpu-memory-utilization", "0.80",   # leaves ~3 GB for the reranker
+            "--model", BASE, "--served-model-name", "base", "--dtype", "half", "--quantization", "awq",
+            "--max-model-len", str(MAX_LEN), "--gpu-memory-utilization", "0.90", "--max-num-seqs", "16",
             "--enable-lora", "--max-lora-rank", "16", "--lora-modules", f"legalmind={ADAPTER}",
             "--api-key", API_KEY, "--port", str(LLM_PORT), "--enforce-eager"]
 log = open("/kaggle/working/server.log", "w")
-server = subprocess.Popen(vllm_cmd, stdout=log, stderr=subprocess.STDOUT)
+server = subprocess.Popen(vllm_cmd, stdout=log, stderr=subprocess.STDOUT, env=GPU0)
 ENGINE = "vllm"
 t0 = time.time()
 while time.time() - t0 < 900 and server.poll() is None and not healthy():
@@ -252,6 +251,7 @@ for i, c in enumerate(nb["cells"]):
 out = os.path.join(ROOT, "notebooks", "legalmind_server_kaggle.ipynb")
 json.dump(nb, open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print("wrote", out)
+
 
 
 

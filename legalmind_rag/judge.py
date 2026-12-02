@@ -32,6 +32,11 @@ _PROV = re.compile(r"\b((?i:sections?|ss?\.|articles?|art\.))\s*(\d+[A-Za-z]?(?:
                    r"((?:\s+(?:of\s+)?(?:the\s+)?[A-Z][\w.\-&]*(?:\s+[A-Z][\w.\-&]*|\s+of|,?\s+\d{4})*)?)")
 
 
+def _numkey(n):
+    """'337-A' / '337 A' / '337a' -> '337A' (the corpus stores section numbers without a hyphen)."""
+    return re.sub(r"[\s\-.]", "", str(n)).upper()
+
+
 def words(t, n):
     w = str(t).split()
     return " ".join(w[:n]) + (" ..." if len(w) > n else "")
@@ -65,18 +70,18 @@ class LawIndex:
             if m.get("part", 1) != 1:
                 continue
             if doc_type == "statute":
-                self.by_num[str(m.get("section_number", "")).strip().upper()].append((m.get("act_name", ""), header, doc_id))
+                self.by_num[_numkey(m.get("section_number", ""))].append((m.get("act_name", ""), header, doc_id))
             else:
-                self.arts[str(m.get("article_number", "")).strip().upper()] = (header, doc_id)
+                self.arts[_numkey(m.get("article_number", ""))] = (header, doc_id)
         db.close()
 
     def find(self, provision):
         """(header, text, doc_id) or None. Same matching rule as scripts/13 (Act words must overlap >= 2)."""
         p = str(provision)
-        m = re.search(r"\b(\d+[A-Za-z]?(?:-[A-Za-z])?)\b", p)
+        m = re.search(r"\b(\d+(?:\s?-?\s?[A-Za-z])?)\b", p)
         if not m:
             return None
-        num = m.group(1).upper()
+        num = _numkey(m.group(1))
         if re.search(r"\barticle|\bart\.|constitution", p, re.I) and num in self.arts:
             head, doc_id = self.arts[num]
             return head, " ".join(self.text[doc_id]), doc_id
@@ -137,24 +142,31 @@ class JudgeHelper:
 
     def find_law(self, facts, k=4):
         """Provisions named in the facts first, then reranked search hits; at most k distinct provisions."""
+        from .query import expand, topic_provisions
         out, seen = [], set()
-        for prov in cited_provisions(facts):
-            hit = self.law.find(prov)
-            if hit and hit[2] not in seen:
+
+        def add(hit, how, score=None):
+            if hit and hit[2] not in seen and len(out) < k:
                 seen.add(hit[2])
-                out.append({"header": hit[0], "text": hit[1], "doc_id": hit[2], "how": "named in the facts"})
+                out.append({"header": hit[0], "text": hit[1], "doc_id": hit[2], "how": how, "score": score})
+
+        for prov in cited_provisions(facts):                  # 1) provisions the facts name
+            add(self.law.find(prov), "named in the facts")
+        topic = [self.law.find(p) for p in topic_provisions(facts)]   # 2) core law for the problem described
         if len(out) < k:
-            cands = self.r.search(facts[:2000], k=15, doc_types={"statute", "constitution"}, per_doc=1)
+            q = expand(facts[:1500])
+            cands = self.r.search(q, k=15, doc_types={"statute", "constitution"}, per_doc=1)
             if self.rerank:
-                cands = self.rerank.rerank(facts[:1500], cands)
-            for h in cands:
-                if len(out) >= k:
-                    break
-                if h["doc_id"] in seen or (self.rerank and h.get("rerank", 1) < self.rerank.law_min):
-                    continue
-                seen.add(h["doc_id"])
-                out.append({"header": h["header"], "text": " ".join(self.law.text.get(h["doc_id"], [h["text"]])),
-                            "doc_id": h["doc_id"], "how": "found by search", "score": h.get("rerank")})
+                cands = self.rerank.rerank(q, cands)
+            tt = [{"header": t[0], "text": t[1][:1500], "doc_id": t[2], "full": t[1]} for t in topic if t]
+            if self.rerank and tt:
+                tt = self.rerank.rerank(q, tt)
+            for t in tt[:2]:
+                add((t["header"], t["full"], t["doc_id"]), "core law for this kind of case", t.get("rerank"))
+            good = [h for h in cands if not self.rerank or h.get("rerank", 1) >= self.rerank.law_min]
+            for h in good + [h for h in cands if h not in good][:max(0, 2 - len(out) - len(good))]:
+                add((h["header"], " ".join(self.law.text.get(h["doc_id"], [h["text"]])), h["doc_id"]),
+                    "found by search", h.get("rerank"))
         return out[:k]
 
     def find_precedents(self, facts, k=5):

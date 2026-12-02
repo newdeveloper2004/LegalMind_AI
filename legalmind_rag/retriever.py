@@ -120,6 +120,10 @@ class Retriever:
                 break
         return out
 
+    def first_chunk(self, doc_id):
+        r = self.db.execute("SELECT row FROM chunks WHERE doc_id=? ORDER BY row LIMIT 1", (doc_id,)).fetchone()
+        return self.chunk(r[0]) if r else None
+
     def chunk(self, row):
         r = self.db.execute("SELECT chunk_id, doc_id, doc_type, header, title, text, meta FROM chunks WHERE row=?",
                             (row,)).fetchone()

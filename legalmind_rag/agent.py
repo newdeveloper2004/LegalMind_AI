@@ -34,7 +34,7 @@ from . import checks
 from . import llm as llm_mod
 from .judge import JudgeHelper
 from .prompts import ABSTAIN, DISCLAIMER, JUDGE_DISCLAIMER, SYSTEM
-from .query import SEARCH_SYSTEM, expand
+from .query import SEARCH_SYSTEM, clean_formal, expand, topic_provisions
 from .retriever import Retriever
 
 REWRITE_SYSTEM = ("You rewrite follow-up questions. Given a conversation and a new message, write ONE standalone "
@@ -162,18 +162,40 @@ class LegalMindAgent:
         q = s["standalone"]                                   # what the answering model is asked
         sq = self._search_query(q)                            # what the search engine is asked (legal terms)
         n = getattr(self.rr, "max_candidates", 20)          # 20 on the GPU reranker, 8 on the CPU fallback
-        law = self.r.search(sq, k=3 if n < 12 else 6, doc_types={"statute", "constitution"}, per_doc=1)
-        ids = {h["chunk_id"] for h in law}
-        cands = [h for h in self.r.search(sq, k=n, per_doc=2) if h["chunk_id"] not in ids][:n - len(law)] + law
-        ranked = self.rr.rerank(sq, cands)
+        # 1) core provisions for the problem described (assault -> PPC 337A/352, CrPC 154 ...)
+        topic = self._topic_hits(q)
+        seen = {h["chunk_id"] for h in topic}
+        # 2) statute/Constitution search, 3) everything (judgments too)
+        law = [h for h in self.r.search(sq, k=3 if n < 12 else 6, doc_types={"statute", "constitution"}, per_doc=1)
+               if h["chunk_id"] not in seen]
+        seen |= {h["chunk_id"] for h in law}
+        room = max(n - len(topic) - len(law), 3)
+        cands = topic + law + [h for h in self.r.search(sq, k=n, per_doc=2) if h["chunk_id"] not in seen][:room]
+        ranked = self.rr.rerank(sq, cands)                     # scored against the legal-terms query
         top = ranked[:self.k]
-        law = [h for h in ranked if h["doc_type"] != "judgment"]
-        if sum(h["doc_type"] != "judgment" for h in top) < 2:      # citizens need the law itself
-            extra = [h for h in law if h not in top][:2 - sum(h["doc_type"] != "judgment" for h in top)]
+        # citizens need the law itself: at least 2 statute/Constitution passages, the core provisions first
+        need = 2 - sum(h["doc_type"] != "judgment" for h in top)
+        if need > 0:
+            pool = [h for h in ranked if h.get("topic") and h not in top] + \
+                   [h for h in ranked if h["doc_type"] != "judgment" and not h.get("topic") and h not in top]
+            extra = pool[:need]
             top = top[:self.k - len(extra)] + extra
         best = ranked[0]["rerank"] if ranked else 0.0
+        if topic:     # a recognised legal problem with its core law found is never "not covered"
+            best = max(best, self.rr.answer_min)
         return {"hits": top, "best": best, "prompt": Retriever.render(top, q), "search": sq,
                 "timings": {**s.get("timings", {}), "retrieve": round(time.time() - t0, 2)}}
+
+    def _topic_hits(self, text, limit=6):
+        out = []
+        for prov in topic_provisions(text)[:limit]:
+            hit = self.judge_helper.law.find(prov)
+            if hit:
+                c = self.r.first_chunk(hit[2])
+                if c:
+                    c["topic"] = True
+                    out.append(c)
+        return out
 
     def _search_query(self, q):
         """Everyday words -> legal terms (always), plus a formal rewrite by the base model when it is online."""
@@ -181,7 +203,7 @@ class LegalMindAgent:
         if not isinstance(self.llm, llm_mod.MockLLM):
             try:
                 formal = self.llm.chat(SEARCH_SYSTEM, q, max_tokens=60, model=self.llm.base_model)
-                formal = formal.strip().strip('"').split("\n")[0].strip()
+                formal = clean_formal(formal.strip().strip('"').split("\n")[0].strip())
                 if formal and len(formal.split()) <= 40:
                     sq = expand(f"{q} {formal}")
             except llm_mod.LLMError:
@@ -241,6 +263,7 @@ class LegalMindAgent:
         yield "result", {
             "answer": answer, "question": question, "standalone_question": s.get("standalone", question),
             "refused": s.get("refused"), "abstained": s.get("abstained", False), "error": s.get("error"),
+            "search_query": s.get("search", ""),
             "warnings": s.get("warnings", []), "best_score": s.get("best"),
             "sources": [_source_view(h, i) for i, h in enumerate(s.get("hits", []), 1)] if show_sources else [],
             "disclaimer": DISCLAIMER, "timings": s.get("timings", {}), "model": self.llm.name}
@@ -266,8 +289,15 @@ class LegalMindAgent:
         return g.compile()
 
     def j_validate(self, s: JudgeState):
-        n = len(s["facts"].split())
-        if n < 25:
+        facts = s["facts"]
+        n = len(facts.split())
+        # a personal question ("what should I do?") belongs in Legal Q&A, not in a simulated court ruling
+        if n < 80 and re.search(r"\b(what (should|can|do) i|can i|should i|how (can|do) i|help me|what are my)\b",
+                                facts, re.I):
+            return {"error": "This looks like a question about your own situation. Ask it in the Legal Q&A tab: "
+                             "it answers with the relevant law. Judge Simulation needs the facts of a case written "
+                             "like a court file (who the parties are, what happened, what each side asks for)."}
+        if n < 40:
             return {"error": "Please describe the case in more detail (at least a few sentences: who the parties "
                              "are, what happened, what is being asked of the court)."}
         warn = []

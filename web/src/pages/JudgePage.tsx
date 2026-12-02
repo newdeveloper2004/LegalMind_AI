@@ -19,7 +19,7 @@ export default function JudgePage({ onSource }: { onSource: (chunkId: string) =>
   const countBad = words > 0 && (words < 80 || words > 600)
 
   async function run() {
-    if (busy || words < 25) return
+    if (busy || words < 40) return
     setBusy(true); setText(''); setRes(null); setErr(''); setRating(0)
     const ctl = new AbortController()
     abortRef.current = ctl
@@ -70,7 +70,7 @@ export default function JudgePage({ onSource }: { onSource: (chunkId: string) =>
           <button className="btn ghost" onClick={() => setFacts(EXAMPLE)} disabled={busy}>Use an example case</button>
           {busy
             ? <button className="btn" onClick={() => abortRef.current?.abort()}>Stop</button>
-            : <button className="btn primary" onClick={run} disabled={words < 25}>Simulate ruling</button>}
+            : <button className="btn primary" onClick={run} disabled={words < 40} title={words < 40 ? 'Write at least 40 words of case facts' : ''}>Simulate ruling</button>}
         </div>
       </section>
 

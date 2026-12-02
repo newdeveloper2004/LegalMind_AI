@@ -44,6 +44,57 @@ VOCAB = [
 _VOCAB = [(re.compile(p, re.I), t) for p, t in VOCAB]
 
 
+# Common citizen problems -> the core provisions any answer should rest on. Search alone can miss them because a
+# statute is written very differently from a question ("I was beaten" vs "Whoever causes shajjah..."), so these
+# are always added as candidates (they still have to pass the reranker to be shown first).
+TOPICS = [
+    (r"\b(beat(en)?|hit|slap(ped)?|punch(ed)?|attack(ed)?|assault(ed)?|injur(ed|y|ies)|hurt|wound(ed)?|tortur(e|ed)|"
+     r"clubs?|sticks?|maar)\b",
+     ["Section 337A PPC", "Section 337F PPC", "Section 337L PPC", "Section 352 PPC", "Section 154 CrPC",
+      "Section 22A CrPC"]),
+    (r"\b(threat(en(ed)?)?|intimidat\w*|kill me|dhamki)\b", ["Section 503 PPC", "Section 506 PPC", "Section 154 CrPC"]),
+    (r"\b(fir|police (refus\w*|not (register|lodg)\w*)|thana|register (a )?case|file (a )?case|complaint against)\b",
+     ["Section 154 CrPC", "Section 22A CrPC", "Section 200 CrPC"]),
+    (r"\b(stole|stolen|theft|thief|rob(bed|bery)?|snatch(ed)?|chori)\b",
+     ["Section 378 PPC", "Section 379 PPC", "Section 392 PPC", "Section 154 CrPC"]),
+    (r"\b(cheat(ed|ing)?|fraud|scam(med)?|took my money|not (giving|returning|paying) (back )?(my )?money|"
+     r"money (back|not returned)|deceiv\w*|dhoka)\b",
+     ["Section 415 PPC", "Section 420 PPC", "Section 405 PPC", "Section 406 PPC", "Section 154 CrPC"]),
+    (r"\b(cheque|check) (bounced?|dishonou?red|returned)\b|\bbounced? (cheque|check)\b",
+     ["Section 489F PPC", "Section 154 CrPC"]),
+    (r"\b(not pa(y|id)|unpaid|salary|wages?|dues)\b",
+     ["Section 15 Payment of Wages Act", "Section 12 West Pakistan Shops and Establishments Ordinance",
+      "Section 33 Industrial Relations Act 2012"]),
+    (r"\b(fired|sacked|terminated|dismissed|lost my job|removed from (my )?job|laid off)\b",
+     ["Section 33 Industrial Relations Act 2012"]),
+    (r"\b(khula|divorce|talaq|dissolution|husband (beats|refuses|left)|leave my husband)\b",
+     ["Section 2 Dissolution of Muslim Marriages Act", "Section 7 Muslim Family Laws Ordinance"]),
+    (r"\b(harass(ed|ment)?|eve[- ]teas\w*|stalk\w*)\b", ["Section 509 PPC", "Section 354 PPC"]),
+    (r"\b(land|plot|house|property) (was |has been )?(taken|occupied|grabbed|captured)|\bqabza\b|illegal(ly)? (occupied|dispossess\w*)",
+     ["Section 3 Illegal Dispossession Act"]),
+    (r"\b(arrest(ed)?|custody|detain(ed)?|bail)\b",
+     ["Section 497 CrPC", "Section 496 CrPC", "Article 10 Constitution"]),
+    (r"\bfair trial\b", ["Article 10A Constitution"]),
+]
+_TOPICS = [(re.compile(p, re.I), provs) for p, provs in TOPICS]
+
+
+def topic_provisions(text):
+    """Core provisions for the citizen problems mentioned in the text (in order, no duplicates)."""
+    out = []
+    for pat, provs in _TOPICS:
+        if pat.search(text):
+            out.extend(p for p in provs if p not in out)
+    return out
+
+
+def clean_formal(formal):
+    """The base model's formal search query, minus any section/Article numbers or Act names it made up."""
+    f = re.sub(r"\b(sections?|ss?\.|articles?|art\.)\s*\d+[\w\-]*(\(\w+\))*", " ", formal, flags=re.I)
+    f = re.sub(r"\b(of )?(the )?[A-Z][\w\-]*( [A-Z][\w\-]*)* (Act|Ordinance|Code)(,? \d{4})?\b", " ", f)
+    return " ".join(f.split())
+
+
 def expand(question):
     """question + the legal terms it implies (deduplicated)."""
     add = []
