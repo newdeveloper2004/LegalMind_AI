@@ -1,0 +1,5 @@
+RAG indexes (scripts/15_build_indexes.py)
+========================================
+chunks: 155755  embeddings: (155755, 1024) float16
+chunks.sqlite: 443 MB (46 s)
+bm25 index: 143 MB, vocabulary 197894 (36 s)
