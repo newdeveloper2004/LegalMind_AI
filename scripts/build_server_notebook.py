@@ -35,7 +35,8 @@ server with the same API (slower, one request at a time).""")
 
 code("""# ---- settings
 import os, glob, secrets, subprocess, time, json, sys
-BASE = "unsloth/llama-3-8b-Instruct-bnb-4bit"
+BASE = "unsloth/llama-3-8b-Instruct"               # fp16 weights for vLLM (split over both T4s)
+BASE_4BIT = "unsloth/llama-3-8b-Instruct-bnb-4bit"  # the training base, used by the fallback server
 PORT = 8000
 MAX_LEN = 4096
 API_KEY = os.environ.get("LEGALMIND_KEY") or "lm-" + secrets.token_urlsafe(16)
@@ -47,11 +48,11 @@ print("GPUs:", subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "-
                               capture_output=True, text=True).stdout)""")
 
 code("""# ---- install vLLM + cloudflared (about 3-5 min)
-!pip install -q vllm bitsandbytes 2>&1 | tail -n 2
+!pip install -q vllm bitsandbytes 2>&1 | tail -n 2   # recent vLLM has no bitsandbytes support: vLLM serves the fp16 base
 !wget -q -O /kaggle/working/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 !chmod +x /kaggle/working/cloudflared && /kaggle/working/cloudflared --version""")
 
-code("""# ---- start vLLM in the background (GPU 0, internal port 8001; the gateway below serves port 8000)
+code("""# ---- start vLLM in the background: fp16 base split over both T4s (tensor parallel), LoRA on top; port 8001
 import requests
 LLM_PORT = 8001
 
@@ -63,14 +64,15 @@ def healthy(timeout=2, port=None):
         return False
 
 GPU0 = dict(os.environ, CUDA_VISIBLE_DEVICES="0")
+n_gpus = len(subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True).stdout.strip().splitlines())
 vllm_cmd = ["python", "-m", "vllm.entrypoints.openai.api_server",
-            "--model", BASE, "--served-model-name", "base",
-            "--quantization", "bitsandbytes", "--dtype", "half",
-            "--max-model-len", str(MAX_LEN), "--gpu-memory-utilization", "0.90",
+            "--model", BASE, "--served-model-name", "base", "--dtype", "half",
+            "--tensor-parallel-size", str(n_gpus), "--disable-custom-all-reduce",
+            "--max-model-len", str(MAX_LEN), "--gpu-memory-utilization", "0.80",   # leaves ~3 GB for the reranker
             "--enable-lora", "--max-lora-rank", "16", "--lora-modules", f"legalmind={ADAPTER}",
             "--api-key", API_KEY, "--port", str(LLM_PORT), "--enforce-eager"]
 log = open("/kaggle/working/server.log", "w")
-server = subprocess.Popen(vllm_cmd, stdout=log, stderr=subprocess.STDOUT, env=GPU0)
+server = subprocess.Popen(vllm_cmd, stdout=log, stderr=subprocess.STDOUT)
 ENGINE = "vllm"
 t0 = time.time()
 while time.time() - t0 < 900 and server.poll() is None and not healthy():
@@ -142,7 +144,7 @@ if ENGINE == "fallback":
     if server.poll() is None:
         server.kill()
     open("/kaggle/working/fallback_server.py", "w").write(FALLBACK)
-    env = dict(GPU0, LM_BASE=BASE, LM_ADAPTER=ADAPTER, LM_KEY=API_KEY, LM_PORT=str(LLM_PORT))
+    env = dict(GPU0, LM_BASE=BASE_4BIT, LM_ADAPTER=ADAPTER, LM_KEY=API_KEY, LM_PORT=str(LLM_PORT))
     log = open("/kaggle/working/server.log", "w")
     server = subprocess.Popen(["python", "/kaggle/working/fallback_server.py"], stdout=log, stderr=subprocess.STDOUT, env=env)
     t0 = time.time()
@@ -250,5 +252,6 @@ for i, c in enumerate(nb["cells"]):
 out = os.path.join(ROOT, "notebooks", "legalmind_server_kaggle.ipynb")
 json.dump(nb, open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print("wrote", out)
+
 
 
