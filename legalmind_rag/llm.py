@@ -82,9 +82,9 @@ class MockLLM:
     def chat(self, system, user, max_tokens=700, temperature=0.0, model=None):
         if model == self.base_model:
             m = re.search(r"FOLLOW-UP QUESTION:\s*(.+)", user, re.S)
-            if m:      # rewrite: glue the follow-up to the previous question (a real model does this properly)
-                prev = re.findall(r"User: (.+)", user)
-                return f"{m.group(1).strip()} (context: {prev[-1].strip()})" if prev else m.group(1).strip()
+            m = m or re.search(r"(?:NEW MESSAGE|FOLLOW-UP QUESTION):\s*(.+)", user, re.S)
+            if m:      # rewrite: the mock cannot understand context, so it keeps the question unchanged
+                return m.group(1).strip()
             return "LEGAL" if self.LEGAL_WORDS.search(user) else "OTHER"     # scope guard
         if "CASE FACTS:" in user:
             return ("Findings of fact: (mock) The facts are as stated.\n\nApplicable law: (mock)\n\n"

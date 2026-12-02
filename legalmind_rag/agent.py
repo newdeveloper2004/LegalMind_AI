@@ -21,6 +21,7 @@ Judge graph:
 """
 
 import operator
+import re
 import time
 from collections import Counter
 from typing import Annotated, Optional, TypedDict
@@ -33,11 +34,27 @@ from . import checks
 from . import llm as llm_mod
 from .judge import JudgeHelper
 from .prompts import ABSTAIN, DISCLAIMER, JUDGE_DISCLAIMER, SYSTEM
+from .query import SEARCH_SYSTEM, expand
 from .retriever import Retriever
 
-REWRITE_SYSTEM = ("You rewrite follow-up questions. Given a conversation and a follow-up question, write ONE "
-                  "standalone question that keeps every needed detail from the conversation. Output only the "
-                  "question, nothing else.")
+REWRITE_SYSTEM = ("You rewrite follow-up questions. Given a conversation and a new message, write ONE standalone "
+                  "question. If the new message refers to the conversation (e.g. 'he', 'that', 'what if...'), add "
+                  "the missing details from it. If the new message is about a different topic, return it UNCHANGED. "
+                  "Output only the question, nothing else.")
+
+# A message is treated as a follow-up only if it leans on the conversation: short and referring back
+# ("and if he refuses?", "what about the deposit?"). A self-contained new question is never rewritten.
+_FOLLOWUP_START = re.compile(r"^\s*(and|but|so|also|then|what if|what about|how about|and if|in that case|"
+                             r"same|ok(ay)?|then what|why|how)\b", re.I)
+_REFERS_BACK = re.compile(r"\b(he|she|it|they|him|her|them|his|its|their|this|that|these|those|there|such|"
+                          r"the same|above|earlier|previous|instead)\b", re.I)
+
+
+def looks_like_followup(q):
+    words = q.split()
+    if len(words) > 15:
+        return False
+    return bool(_FOLLOWUP_START.search(q) or (_REFERS_BACK.search(q) and len(words) <= 10))
 GUARD_SYSTEM = ("Decide if a message asks about law, legal rights, legal procedure, courts, contracts, crimes, "
                 "family, property, employment or government rules. Answer with exactly one word: LEGAL or OTHER.")
 OFF_TOPIC = ("I can only help with questions about Pakistani law: your rights, legal procedures, statutes, the "
@@ -50,13 +67,15 @@ NOT_COVERED = ("I could not find Pakistani law or court decisions in my sources 
 def _source_view(h, n):
     return {"n": n, "chunk_id": h["chunk_id"], "doc_id": h["doc_id"], "doc_type": h["doc_type"],
             "header": h["header"], "title": h.get("title", ""), "text": h["text"],
-            "source_url": h.get("source_url", ""), "rerank": h.get("rerank")}
+            "source_url": h.get("source_url", ""), "rerank": h.get("rerank"),
+            "part": h.get("part", 1), "n_parts": h.get("n_parts", 1)}
 
 
 class ChatState(TypedDict, total=False):
     question: str
     history: Annotated[list, operator.add]     # [{"q":..., "a":...}] accumulated across turns
     standalone: str
+    search: str
     hits: list
     best: float
     prompt: str
@@ -124,7 +143,7 @@ class LegalMindAgent:
 
     def c_rewrite(self, s: ChatState):
         hist = (s.get("history") or [])[-3:]
-        if not hist:
+        if not hist or not looks_like_followup(s["question"]):
             return {}
         t0 = time.time()
         conv = "\n".join(f"User: {h['q']}\nLegalMind: {' '.join(h['a'].split()[:80])}" for h in hist)
@@ -132,26 +151,42 @@ class LegalMindAgent:
             q = self.llm.chat(REWRITE_SYSTEM, f"CONVERSATION:\n{conv}\n\nFOLLOW-UP QUESTION: {s['question']}",
                               max_tokens=80, model=self.llm.base_model)
             q = q.strip().strip('"').split("\n")[0].strip() or s["question"]
+            if len(q.split()) > 3 * len(s["question"].split()) + 25:      # rambling rewrite: don't trust it
+                q = s["question"]
         except llm_mod.LLMError:
             q = s["question"]
         return {"standalone": q, "timings": {**s.get("timings", {}), "rewrite": round(time.time() - t0, 2)}}
 
     def c_retrieve(self, s: ChatState):
         t0 = time.time()
-        q = s["standalone"]
+        q = s["standalone"]                                   # what the answering model is asked
+        sq = self._search_query(q)                            # what the search engine is asked (legal terms)
         n = getattr(self.rr, "max_candidates", 20)          # 20 on the GPU reranker, 8 on the CPU fallback
-        law = self.r.search(q, k=3 if n < 12 else 6, doc_types={"statute", "constitution"}, per_doc=1)
+        law = self.r.search(sq, k=3 if n < 12 else 6, doc_types={"statute", "constitution"}, per_doc=1)
         ids = {h["chunk_id"] for h in law}
-        cands = [h for h in self.r.search(q, k=n, per_doc=2) if h["chunk_id"] not in ids][:n - len(law)] + law
-        ranked = self.rr.rerank(q, cands)
+        cands = [h for h in self.r.search(sq, k=n, per_doc=2) if h["chunk_id"] not in ids][:n - len(law)] + law
+        ranked = self.rr.rerank(sq, cands)
         top = ranked[:self.k]
         law = [h for h in ranked if h["doc_type"] != "judgment"]
         if sum(h["doc_type"] != "judgment" for h in top) < 2:      # citizens need the law itself
             extra = [h for h in law if h not in top][:2 - sum(h["doc_type"] != "judgment" for h in top)]
             top = top[:self.k - len(extra)] + extra
         best = ranked[0]["rerank"] if ranked else 0.0
-        return {"hits": top, "best": best, "prompt": Retriever.render(top, q),
+        return {"hits": top, "best": best, "prompt": Retriever.render(top, q), "search": sq,
                 "timings": {**s.get("timings", {}), "retrieve": round(time.time() - t0, 2)}}
+
+    def _search_query(self, q):
+        """Everyday words -> legal terms (always), plus a formal rewrite by the base model when it is online."""
+        sq = expand(q)
+        if not isinstance(self.llm, llm_mod.MockLLM):
+            try:
+                formal = self.llm.chat(SEARCH_SYSTEM, q, max_tokens=60, model=self.llm.base_model)
+                formal = formal.strip().strip('"').split("\n")[0].strip()
+                if formal and len(formal.split()) <= 40:
+                    sq = expand(f"{q} {formal}")
+            except llm_mod.LLMError:
+                pass
+        return sq
 
     def c_gate(self, s: ChatState):
         return {"refused": "check" if s.get("best", 0) < self.rr.answer_min else None}

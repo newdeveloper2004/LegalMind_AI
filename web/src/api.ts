@@ -12,6 +12,8 @@ export interface Source {
   text: string
   source_url: string
   rerank: number | null
+  part: number
+  n_parts: number
 }
 
 export interface ChatResult {

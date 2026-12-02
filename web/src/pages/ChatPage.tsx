@@ -114,7 +114,10 @@ export default function ChatPage({ onSource }: { onSource: (chunkId: string) => 
                       <button key={s.chunk_id} className="src" onClick={() => onSource(s.chunk_id)}>
                         <span className="src-n">[{s.n}]</span>
                         <span style={{ minWidth: 0 }}>
-                          <div className="src-head">{s.header}</div>
+                          <div className="src-head">
+                            {s.header}
+                            {s.n_parts > 1 && <span className="muted small" style={{ fontWeight: 400 }}> · passage {s.part} of {s.n_parts}</span>}
+                          </div>
                           {s.title && <div className="src-title">{s.title}</div>}
                         </span>
                         <span className={`badge ${s.doc_type}`}>{DOC_LABEL[s.doc_type]}</span>

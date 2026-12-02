@@ -15,7 +15,8 @@ MODEL_DIR = os.path.join(ROOT, "models", "bge-reranker-v2-m3")
 
 class Reranker:
     # relevance gates (tuned in scripts/18_eval_rag.py; see output/logs/rag_eval_report.txt)
-    answer_min = 0.10      # citizen Q&A: below this best score -> abstain without calling the model
+    answer_min = 0.03      # citizen Q&A: below this best score -> no answer from the model (off-topic tests scored
+                           # 0.001-0.012, casual legal questions ~0.05+); to be tuned in scripts/18_eval_rag.py
     law_min = 0.05         # judge mode: drop law hits below this
 
     def __init__(self, model_dir=MODEL_DIR, max_len=512, threads=None):
