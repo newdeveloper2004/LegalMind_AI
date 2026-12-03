@@ -34,3 +34,6 @@ models/
 output/app_config.json
 output/app_logs/
 web/node_modules/
+
+LegalMind_Finetune_Package/
+LegalMind_Finetune_Package.zip
