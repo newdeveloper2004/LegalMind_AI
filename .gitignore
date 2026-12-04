@@ -37,3 +37,5 @@ web/node_modules/
 
 LegalMind_Finetune_Package/
 LegalMind_Finetune_Package.zip
+legalmind_rag_index.zip
+*.part
