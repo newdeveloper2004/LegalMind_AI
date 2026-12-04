@@ -63,7 +63,9 @@ Then open **http://localhost:8000**. On Linux/macOS, run `cd web && npm install 
 1. **`scripts/setup_app.py`** downloads what is too big for this repository:
    - the search indexes (155,755 chunks of statutes, the Constitution and judgments, their bge-m3 embeddings, the
      BM25 index and the precedent cards; ~860 MB) from this repository's
-     [GitHub Release `app-v1`](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1);
+     [GitHub Release `app-v1`](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1). The repository
+     is private, so the script can't fetch it by itself: open that page while signed in to GitHub, download
+     `legalmind_rag_index.zip`, put it in the project folder, then run the script;
    - the query encoder `BAAI/bge-m3` (ONNX, ~2.2 GB) and the reranker
      `onnx-community/bge-reranker-v2-m3-ONNX` (int8, ~560 MB) from Hugging Face.
 2. Loading the indexes takes about 15 s when the server starts.

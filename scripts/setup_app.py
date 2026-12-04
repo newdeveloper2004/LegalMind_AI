@@ -51,11 +51,19 @@ def indexes():
     if all(os.path.exists(os.path.join(RAG, n)) for n in NEEDED):
         print("[1/3] search indexes: already present")
         return
-    print("[1/3] search indexes: downloading from the GitHub Release (~440 MB)")
     os.makedirs(RAG, exist_ok=True)
     zpath = os.path.join(ROOT, "legalmind_rag_index.zip")
-    if not os.path.exists(zpath):
-        download(RELEASE, zpath)
+    if os.path.exists(zpath):
+        print("[1/3] search indexes: using legalmind_rag_index.zip in the project folder")
+    else:
+        print("[1/3] search indexes: downloading from the GitHub Release (~440 MB)")
+        try:
+            download(RELEASE, zpath)
+        except requests.HTTPError:
+            # the repository is private: release files need a signed-in browser
+            sys.exit("  could not download it (the repository is private).\n"
+                     "  Open https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1 while signed in to\n"
+                     "  GitHub, download legalmind_rag_index.zip, put it in the project folder and run this script again.")
     if sha256(zpath) != INDEX_SHA256:
         os.remove(zpath)
         sys.exit("  checksum mismatch: the download was damaged, run the script again")
