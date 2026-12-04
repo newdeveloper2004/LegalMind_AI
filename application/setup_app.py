@@ -1,8 +1,9 @@
 """One-time setup for the LegalMind app: downloads what is too big for the GitHub repository.
 
-    python scripts/setup_app.py
+    python application/setup_app.py      (from the repository folder; or `python setup_app.py` inside application/)
 
-1. Search indexes (output/rag/, ~860 MB unpacked): chunk texts (SQLite), bge-m3 embeddings, BM25 index and
+Everything is put inside application/:
+1. Search indexes (application/output/rag/, ~860 MB unpacked): chunk texts (SQLite), bge-m3 embeddings, BM25 index and
    precedent cards. Downloaded from this repository's GitHub Release.
 2. Query encoder: BAAI/bge-m3 (official ONNX export) -> models/bge-m3/onnx/ (~2.2 GB), from Hugging Face.
 3. Reranker: onnx-community/bge-reranker-v2-m3-ONNX (int8) -> models/bge-reranker-v2-m3/ (~560 MB), from Hugging Face.
@@ -16,7 +17,7 @@ import zipfile
 
 import requests
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.abspath(__file__))          # the application/ folder
 RELEASE = "https://github.com/newdeveloper2004/LegalMind_AI/releases/download/app-v1/legalmind_rag_index.zip"
 INDEX_SHA256 = "57dfb21aef4436ede68604929a422320a22a12818e3847c4388f6e27f5ae18e5"
 RAG = os.path.join(ROOT, "output", "rag")
@@ -54,7 +55,7 @@ def indexes():
     os.makedirs(RAG, exist_ok=True)
     zpath = os.path.join(ROOT, "legalmind_rag_index.zip")
     if os.path.exists(zpath):
-        print("[1/3] search indexes: using legalmind_rag_index.zip in the project folder")
+        print("[1/3] search indexes: using legalmind_rag_index.zip in the application folder")
     else:
         print("[1/3] search indexes: downloading from the GitHub Release (~440 MB)")
         try:
@@ -63,7 +64,7 @@ def indexes():
             # the repository is private: release files need a signed-in browser
             sys.exit("  could not download it (the repository is private).\n"
                      "  Open https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1 while signed in to\n"
-                     "  GitHub, download legalmind_rag_index.zip, put it in the project folder and run this script again.")
+                     "  GitHub, download legalmind_rag_index.zip, put it in the application folder and run this script again.")
     if sha256(zpath) != INDEX_SHA256:
         os.remove(zpath)
         sys.exit("  checksum mismatch: the download was damaged, run the script again")
@@ -94,4 +95,4 @@ def models():
 if __name__ == "__main__":
     indexes()
     models()
-    print("\nSetup complete. Start the app with:  .\\start_app.ps1   (Windows)   then open http://localhost:8000")
+    print("\nSetup complete. Start the app with:  .\\application\\start_app.ps1   (Windows)   then open http://localhost:8000")

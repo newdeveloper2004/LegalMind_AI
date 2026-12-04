@@ -42,7 +42,8 @@ sub-dataset built from them.
 
 LegalMind is a web app with two features: **Legal Q&A** (citizen questions answered from Pakistani law, with
 sources) and **Judge Simulation** (case facts → a five-part ruling with precedents). It is built from a LangGraph
-agent (`legalmind_rag/`), a FastAPI server (`api/main.py`) and a React web app (`web/`).
+agent (`legalmind_rag/`), a FastAPI server (`api/main.py`) and a React web app (`web/`), all in the
+**[`application/`](application/)** folder.
 
 **Needs:** Windows, Linux or macOS · Python 3.11 · Node.js 18+ · about 4 GB of free disk space. No GPU is needed on
 your PC: search runs on the CPU, and the language model runs on a GPU server (see step 4).
@@ -51,21 +52,21 @@ your PC: search runs on the CPU, and the language model runs on a GPU server (se
 git clone https://github.com/newdeveloper2004/LegalMind_AI.git
 cd LegalMind_AI
 py -3.11 -m venv .venv
-.venv\Scripts\activate                 # Windows  (source .venv/bin/activate on Linux/macOS)
-pip install -r requirements-app.txt
-python scripts/setup_app.py            # one-time download, ~3.4 GB (see below)
-.\start_app.ps1                        # Windows: builds the web app, starts the server
+.venv\Scripts\activate                       # Windows  (source .venv/bin/activate on Linux/macOS)
+pip install -r application/requirements-app.txt
+python application/setup_app.py              # one-time download, ~3.4 GB (see below)
+.\application\start_app.ps1                  # Windows: builds the web app, starts the server
 ```
 
-Then open **http://localhost:8000**. On Linux/macOS, run `cd web && npm install && npm run build && cd ..` and then
-`python -m uvicorn api.main:app --port 8000`.
+Then open **http://localhost:8000**. On Linux/macOS: `cd application/web && npm install && npm run build && cd ..`,
+then `python -m uvicorn api.main:app --port 8000` (inside `application/`).
 
-1. **`scripts/setup_app.py`** downloads what is too big for this repository:
+1. **`application/setup_app.py`** downloads what is too big for this repository, into `application/`:
    - the search indexes (155,755 chunks of statutes, the Constitution and judgments, their bge-m3 embeddings, the
      BM25 index and the precedent cards; ~860 MB) from this repository's
-     [GitHub Release `app-v1`](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1). The repository
-     is private, so the script can't fetch it by itself: open that page while signed in to GitHub, download
-     `legalmind_rag_index.zip`, put it in the project folder, then run the script;
+     [GitHub Release `app-v1`](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1). If the
+     repository is private the script can't fetch it by itself: open that page while signed in to GitHub, download
+     `legalmind_rag_index.zip`, put it in `application/`, then run the script again;
    - the query encoder `BAAI/bge-m3` (ONNX, ~2.2 GB) and the reranker
      `onnx-community/bge-reranker-v2-m3-ONNX` (int8, ~560 MB) from Hugging Face.
 2. Loading the indexes takes about 15 s when the server starts.
