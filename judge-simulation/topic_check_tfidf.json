@@ -1,0 +1,115 @@
+{
+  "embedder": "tfidf",
+  "cases": [
+    {
+      "case": "Contract: unpaid construction materials",
+      "results": [
+        {
+          "rank": 1,
+          "case_name": "SAASA Corporation Pvt Limited v Ms Sefam Pvt Limited",
+          "court": "Lahore High Court",
+          "year": 2024,
+          "citation": "2024 LHC 4319",
+          "score": 0.779,
+          "keyword_match": true,
+          "excerpt": "file this suit, hence, the same is liable to be dismissed? 3. Whether defendant\u2019s suit (Saasa Corporation (Pvt) Ltd Vs M/s Sefam (Pvt) Ltd) is false, frivolous, vexatious, hence, the same is liable to be rejected? OPP 4. Whether the defendant has come to the Court with unclean hands? OPP 5. Whether "
+        },
+        {
+          "rank": 2,
+          "case_name": "Ijaz Ali v Muhammad Shafi Khan and others",
+          "court": "Islamabad High Court",
+          "year": 2025,
+          "citation": "R.F.A. No. 15 OF 2024",
+          "score": 0.699,
+          "keyword_match": true,
+          "excerpt": "attained finality. It is admitted that the Agreement dated 06.10.2011 has not been performed. The Respondent No. 1/Plaintiff claimed that he paid an amount of Rs.1,500,000/- and Appellant/Defendant No. 1 in his written statement admitted receipt of the earnest money in accordance with the Agreement "
+        },
+        {
+          "rank": 3,
+          "case_name": "Syed Asad Ali v Sheikh Amin Jan, etc",
+          "court": "Islamabad High Court",
+          "year": 2025,
+          "citation": "R.F.A. NO. 114 OF 2015",
+          "score": 0.615,
+          "keyword_match": false,
+          "excerpt": "that whenever legal requirements were completed regarding the said apartments by Defendant No.1, the remaining amount of Rs. 138,000/- shall be paid by the Appellant/Plaintiff, and the suit premises would be transferred accordingly. Later, in the month of October 1997, Defendant No.1 approached the "
+        },
+        {
+          "rank": 4,
+          "case_name": "National Bank of Pakistan v Kohinoor Spinning Mills Limited etc",
+          "court": "Lahore High Court",
+          "year": 2021,
+          "citation": "2021 CLD 1112",
+          "score": 0.613,
+          "keyword_match": true,
+          "excerpt": "disbursed to the Defendant Company\u2019s account, which was utilized by it. Adds that the Defendant Company defaulted in payment of finance facility/liability availed, however, though few payments were made yet not discharged the entire liabilities despite repeated requests made by the Plaintiff. Furthe"
+        },
+        {
+          "rank": 5,
+          "case_name": "OGDCL v Muhammad Ilyas Mian",
+          "court": "Islamabad High Court",
+          "year": 2017,
+          "citation": "2018 CLC 1666",
+          "score": 0.6,
+          "keyword_match": true,
+          "excerpt": "signed the revision petition, I do not find any legal infirmity in the filing of the said petition. As regards the non-impleadment of the legal heirs of Ahmed Hassan/defendant No.2, I find the said objection to be hyper technical. The suit instituted by the respondent/plaintiff was for the recovery "
+        }
+      ]
+    },
+    {
+      "case": "Employment: dismissal without show cause",
+      "results": [
+        {
+          "rank": 1,
+          "case_name": "Saima Tasneem v PPRA etc",
+          "court": "Islamabad High Court",
+          "year": 2020,
+          "citation": "Writ Petition No.2089 of 2019",
+          "score": 0.704,
+          "keyword_match": true,
+          "excerpt": "emoluments under normal rules. Dismissal. In case an employee commits an offence of a serious nature as determined by the competent authority, he/she will be dismissed under relevant DHA Rules. Such an employee will not be eligible for gratuity and other benefits except provident fund (his/her share"
+        },
+        {
+          "rank": 2,
+          "case_name": "Government of KPK, Peshawar and others v Noor-ul-Amin",
+          "court": "Supreme Court of Pakistan",
+          "year": 2021,
+          "citation": "CIVIL APPEAL NO. 985 OF 2020",
+          "score": 0.68,
+          "keyword_match": true,
+          "excerpt": "before the KPK Service Tribunal (\u201cTribunal\u201d) which by the impugned judgment was partly allowed by converting the major penalty of removal from service into a major penalty of compulsory retirement with effect from the date of his absence i.e. January, 2013 and the absence period was treated as unaut"
+        },
+        {
+          "rank": 3,
+          "case_name": "Muzammil iqbal Muhammad Iqbal v Deputy Director (HR) Punjab Emergency Service",
+          "court": "Lahore High Court",
+          "year": 2021,
+          "citation": "2021 LHC 5214",
+          "score": 0.634,
+          "keyword_match": true,
+          "excerpt": "7 of the Rules, in case of other serious charges including \u201cmisconduct\u201d, the official shall be liable to be proceeded under PEEDA Act. There is also no dispute that under Section 5 (1) (a) of the PEEDA Act, the regular inquiry as required under sections 5 and 9 of PEEDA Act, could be dispensed with."
+        },
+        {
+          "rank": 4,
+          "case_name": "DR. FAYYAS AHMAD CHEEMA v PUNJAB EMPLOYEES SOCIAL SECURITY ETC",
+          "court": "Lahore High Court",
+          "year": 2016,
+          "citation": "2016 LHC 1631",
+          "score": 0.491,
+          "keyword_match": true,
+          "excerpt": "the petitioner. In these attending circumstances the provisions of PEEDA were not applicable to the petitioner as neither the proceedings under PEEDA were initiated against him during his service nor within one year of his retirement. Thus, due to lapse of time the proceedings under the PEEDA could "
+        },
+        {
+          "rank": 5,
+          "case_name": "Muhammad Jehangir Awan v Hon'ble Authority Through Registrar Islamabad High Court, Islamabad",
+          "court": "Islamabad High Court",
+          "year": 2023,
+          "citation": "",
+          "score": 0.45,
+          "keyword_match": true,
+          "excerpt": "of a procedural impropriety and defect in the disciplinary proceedings conducted against him. With the instant appeal being allowed, the disciplinary proceedings against the appellant are not extinguished. The instant appeal being allowed does not insulate the appellant from being subjected to a reg"
+        }
+      ]
+    }
+  ]
+}

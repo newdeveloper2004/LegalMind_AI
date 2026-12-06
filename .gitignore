@@ -44,3 +44,6 @@ LegalMind_Finetune_Package/
 LegalMind_Finetune_Package.zip
 legalmind_rag_index.zip
 *.part
+
+# Judge simulation (module 2): built indexes stay out of git (sbert_index.zip is ~490 MB)
+judge-simulation/artifacts/
