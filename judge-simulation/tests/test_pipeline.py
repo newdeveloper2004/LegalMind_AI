@@ -23,15 +23,15 @@ RECORDS = [
     {"judgment_id": "T-SC-1", "court": "Supreme Court of Pakistan", "case_title": "Alpha Traders v Beta Builders",
      "citation": "PLD 2010 SC 475", "year": 2010, "verdict": "Appeal Allowed", "case_type": "Commercial Dispute",
      "legal_area": "Contract Law", "statutes_cited": ["Contract Act 1872"],
-     "full_text": "The appellant supplied construction materials to the respondent under a supply agreement. "
-                  "The respondent received the goods but failed to pay the price despite written demands." + FILLER +
+     "full_text": "The appellant supplied construction materials to the respondent under a sale of goods agreement. "
+                  "The respondent received the goods but failed to pay the sale price despite written demands." + FILLER +
                   " It is well settled that a buyer who accepts goods under a valid contract is bound to pay the price "
                   "with reasonable markup for delay. The appeal is allowed and the suit is decreed."},
     {"judgment_id": "T-LHC-2", "court": "Lahore High Court", "case_title": "Gamma Steel v Delta Cement",
      "citation": "2015 CLC 1234", "year": 2015, "verdict": "Appeal Allowed", "case_type": "Commercial Dispute",
      "legal_area": "Contract Law", "statutes_cited": ["Contract Act 1872"],
-     "full_text": "Suit for recovery of the price of steel supplied. The defendant admitted receipt of the goods "
-                  "but refused payment on frivolous grounds." + FILLER +
+     "full_text": "Suit for the price of goods sold under a contract for steel. The defendant admitted receipt "
+                  "of the goods but refused to pay on frivolous grounds." + FILLER +
                   " We hold that where goods are supplied and accepted the buyer cannot refuse payment. "
                   "The appeal is allowed."},
     {"judgment_id": "T-SHC-3", "court": "Sindh High Court", "case_title": "Epsilon v Province of Sindh",
@@ -102,7 +102,7 @@ def test_hybrid_retrieval_ranks_relevant_first(index):
 
 def test_template_pipeline_end_to_end(index):
     r = make_pipeline(index).run(CASE)
-    assert len(r.precedents) == 4
+    assert {p.doc_id for p in r.precedents} == {"T-SC-1", "T-LHC-2"}
     assert r.prediction.label == Outcome.ALLOWED
     assert r.citation_audit.passed
     assert "Contract Act 1872" in r.ruling.applicable_law
@@ -116,7 +116,7 @@ def test_llm_hallucinated_citation_is_regenerated(index):
     bad = ("FINDINGS OF FACT: Goods were supplied and not paid for.\nAPPLICABLE LAW: Sale of Goods Act 1930.\n"
            "LEGAL REASONING: As held in Imaginary Co v Fake Ltd (PLD 1999 SC 1) and [1], payment is due.\n"
            "VERDICT: Suit decreed.\nREMEDY: Pay PKR 2,500,000.")
-    good = ("FINDINGS OF FACT: Goods were supplied and not paid for.\nAPPLICABLE LAW: [5]\n"
+    good = ("FINDINGS OF FACT: Goods were supplied and not paid for.\nAPPLICABLE LAW: [3]\n"
             "LEGAL REASONING: Following [1] and [2], a buyer who accepts goods must pay.\n"
             "VERDICT: Suit decreed.\nREMEDY: The defendant shall pay PKR 2,500,000 with costs.")
     llm = StaticLLM([bad, good])

@@ -1,6 +1,6 @@
 # LegalMind AI · Module 2: Judge Simulation and Precedent Retrieval
 
-A user describes a case. The module retrieves the five most relevant Pakistani precedents and the matching statute sections, estimates the likely outcome, and writes a structured ruling (findings of fact, applicable law, legal reasoning, verdict, remedy). Every case and statute it cites comes from what was retrieved. The result can be downloaded as a PDF.
+A user describes a case. The module retrieves up to five Pakistani precedents and matching statute sections, estimates the likely outcome, and writes a structured ruling (findings of fact, applicable law, legal reasoning, verdict, remedy). The citation guard checks the references against retrieved sources. The result can be downloaded as a PDF. Start with the [team setup guide](../docs/TEAM_SETUP.md) to use the presentation website and the integrated API.
 
 | SRS item | Where |
 | --- | --- |
@@ -27,7 +27,7 @@ CaseInput ─▶ retrieve_precedents ─▶ retrieve_statutes ─▶ predict_out
 ```
 
 * **Data.** `output/court_judgments/cleaned_judgments.jsonl.gz` (8,563 judgments: SCP, LHC, SHC and IHC) and `output/statutes/all_statutes.csv`. The loader maps the PakLex fields (`judgment_id`, `case_title`, `verdict`, `statutes_cited`, `court_analysis`, …) and also accepts other JSON, JSONL, CSV, TXT or PDF files, inferring missing metadata from the text.
-* **Prompt format.** The judge prompt uses the same shape as the fine-tuning data in `scripts/09_build_finetune_data.py`: the `judicial_simulation` system prompt, then `SOURCES:\n[1] Judgment <id> (<court>, <year>) …`, then `QUESTION:`. The model therefore sees at run time what it was trained on. Precedents are numbered [1]–[5] and statutes [6]–[9].
+* **Prompt format.** The standard prompt uses `SOURCES:` and `QUESTION:` with numbered evidence. Statutes follow the retrieved judgments in the numbering. The presentation's `--grounded-rulings` option uses a separate JSON-constrained prompt for step 900 and prioritizes statutory evidence for the supported case patterns.
 * **Swappable LLM.** Set `JUDGESIM_LLM_BACKEND`:
   * `rule` (default): a deterministic template ruling built only from retrieved material. The pipeline runs before the model is ready.
   * `openai`: any OpenAI-compatible server (vLLM, Ollama, TGI, LM Studio) serving the fine-tuned LLaMA 3 8B. This is the recommended deployment and matches the fine-tuning guide's "merge adapter, serve with vLLM".
@@ -78,7 +78,7 @@ FR2.7 (case history) should be stored by the main backend's PostgreSQL. Pass you
 * Retrieval self-test (judgment's opening as the query, n=200): hit@5 = 0.995, latency p50 186 ms, p95 215 ms. Whole `/simulate` with the template judge takes about 0.2 s.
 * Outcome predictor (held-out 20%, n=1,515): accuracy 0.61 against a 0.49 majority baseline, macro-F1 0.41. Allowed and dismissed are learned reasonably (F1 0.62 / 0.67); partly-allowed and remanded are weak (few examples).
 
-The Sentence-BERT index has **not** been built yet, because Hugging Face was unreachable from the build machine. See [BUILD_SBERT_INDEX.md](BUILD_SBERT_INDEX.md) for the Kaggle notebook (`scripts/kaggle_build_sbert_index.ipynb`) and laptop steps. A Sentence-BERT index saves its own copy of the model in `index/sbert_model/`, so serving it works offline. `scripts/check_topics.py` prints the top 5 precedents for the two sample cases to check they are on topic.
+See [SBERT_INDEX_RESULTS.md](SBERT_INDEX_RESULTS.md) for the Kaggle build results and [BUILD_SBERT_INDEX.md](BUILD_SBERT_INDEX.md) to rebuild the archive. A Sentence-BERT index includes its own model under `index/sbert_model/` for offline serving. Use the [team setup guide](../docs/TEAM_SETUP.md) for the presentation's install path and startup fallback.
 
 ## Known limitations
 

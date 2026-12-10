@@ -22,8 +22,8 @@ import bm25s
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAG = os.path.join(ROOT, "output", "rag")
-sys.path.insert(0, ROOT)
+RAG = os.path.join(ROOT, "application", "output", "rag")
+sys.path.insert(0, os.path.join(ROOT, "application"))
 from legalmind_rag.text import bm25_tokens  # noqa: E402  (same tokenizer at index and query time)
 
 

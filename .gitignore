@@ -1,6 +1,8 @@
 # Python environment and caches
 .venv/
 __pycache__/
+.pytest_cache/
+*.egg-info/
 *.pyc
 .claude/
 
@@ -24,16 +26,33 @@ test_gen.jsonl
 # Kaggle upload copies (gzipped duplicates of output/finetune/*), kept locally
 output/ft_upload/
 
-# RAG chunks (306 MB, rebuilt by scripts/14_chunk_corpus.py), kept locally
+# RAG indexes (rebuilt by scripts 14-15, or downloaded by application/setup_app.py), kept locally
 output/rag/
+application/output/rag/
 
 # Downloaded model files (ONNX bge-m3 etc.)
 models/
 
-# LegalMind app: local settings (model server key) and query logs
+# LegalMind app: local settings (model server key), query logs, build output
 output/app_config.json
 output/app_logs/
 web/node_modules/
 web/.npm-cache/
 .venv-judge/
+application/output/app_config.json
+application/output/app_logs/
+application/web/node_modules/
+application/web/dist/
+application/legalmind_rag_index.zip
+
+LegalMind_Finetune_Package/
+LegalMind_Finetune_Package.zip
+legalmind_rag_index.zip
+*.part
+
+# Judge simulation (module 2): built indexes stay out of git (sbert_index.zip is ~490 MB)
 judge-simulation/artifacts/
+judge-simulation/.env
+.env
+.env.local
+sbert_index.zip

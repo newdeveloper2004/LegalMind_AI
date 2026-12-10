@@ -1,0 +1,714 @@
+[
+  {
+    "id": "SCP-2021-0620",
+    "split": "train",
+    "k": 2,
+    "quote": "These petitions are converted into appeal and are allowed in the above terms. Islamabad 12.11.2021 A. Rebman (",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.3950_2019.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "SCP-2016-0765",
+    "split": "train",
+    "k": 2,
+    "quote": "Foregoing are the reasons for our short order passed in these appeals on 24.2.2016. Chief Justice ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.A.12-P_2011.pdf",
+    "old": "Order Modified"
+  },
+  {
+    "id": "SCP-2017-0600",
+    "split": "train",
+    "k": 2,
+    "quote": "Therefore, while dismissing these petitions and refusing leave to appeal, we impose special cost of Rs.50,000/- on Chairman, Wapda in his personal capacity. The said amount shall be paid out of his own pocket and deposited with Fatimid Foundation under intimation to the Registrar of this Court alongwith its receipt issued by the said Foundation. In view of the fact that the time of one month granted by the Service Tribunal has already expired, the petitioners shall forthwith implement the orders in letter and spirit and submit a report within 07 days of the date of receipt of this order with the Civil Petitions No.3451 to 3464 of 2017 Civil Petitions No.3473 to 3651 of 2017 Registrar of this Court. The office is directed to transmit a copy of this Court to Chairman, Wapda immediately. CHIEF JUSTICE ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.3451_2017.pdf",
+    "old": "Appeal Dismissed"
+  },
+  {
+    "id": "SCP-2019-0296",
+    "split": "train",
+    "k": 2,
+    "quote": "These are the reasons for our short order of even date, reproduced herein below, whereby we had allowed these appeals:- \u201cFor the reasons to be recorded separately, these Civil Appeals are allowed and the impugned judgments/orders of the learned Federal Service Tribunal are set aside\u201d. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.845_2010.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "IHC-2023-126248",
+    "split": "train",
+    "k": 0,
+    "quote": "He, however, submitted that respondents No.1 to 4 would have no objection concurrent orders dated 23.09.2023, 19.07.2022 and 29.06.2022 are set-aside and the matter is remanded to the learned Rent Controller with the direction to decide the eviction petition at the earliest. W.P.No.4095/2022 I have heard the contentions of the learned counsel for the contesting parties and have perused the record with their able assistance. The petitioner has not come up with a plausible ground for not appearing before the learned Rent Controller in response to the summons that according to the report of the process server had been served on the petitioner\u2019s brother. It has become common place for tenants to avoid the process of the Court in order to protract their occupation of the rented premises. The affixation of the summons on the rented premises is sufficient to serve a tenant. Therefore there was no plausible reason for the petitioner not to have tendered appearance before the learned Rent Controller on 29.06.2022 which was the date after summons had been issued to the petitioner through publi",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/151815/2/W.P.No.4095_of_2022_Wajid_Akbar_Vs._Mrs._Sarwat_Raja_and_others_(FINAL_PRINT)_638156898909862238.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2026-265197",
+    "split": "train",
+    "k": 0,
+    "quote": "The Impugned Judgment is set aside and the matter is remanded to the learned Trial Court for decision afresh after conducting the proceedings in accordance with sections 465 to 468 Cr.P.C and in the light of the principles laid down in Safia Bano\u2019s case Supra. (INAAM AMEEN MINHAS) JUDGE ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/199616/1/Criminal_Appeal_No.264_of_2025._Approved_for_Reporting_639195313863209573.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "SCP-2019-0536",
+    "split": "train",
+    "k": 2,
+    "quote": "The entire body of necessary facts ineach and every case is not available before us, hence, CPs No..2108/2018 etc.12 handicapped from deciding adjudicating upon each of these petitions. this view matter, consolidated impugned judgments dated 02.5.2018& 13.9.2018 of the learned Peshawar High Court and the orders of the department in questionare set aside. The entire matter of allotment or retention of such allotments, as the case may be, is remanded to the Secretary, Administration, Government of KPK, who shall decide individual cases after hearing all the concerned parties in accordance with the law and in terms of the observations made herein above. The Petitioners may retain their residential accommodations in the meanwhile subject to the decision by the Secretary concerned in terms of this judgment. These Civil Petitions as well as Civil Misc. Applications are disposed of, in the above terms. Judge CPs No..2108/2018 etc.13 ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.2108_2018.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2025-7806",
+    "split": "train",
+    "k": 0,
+    "quote": "The matter is remanded to the trial Court, where the petitioner\u2019s suit shall be deemed to be pending. The trial Court shall proceed to decide the suit on merits in accordance with law, preferably within a period of six months from the date of receipt of this judgment. (Malik Javid Iqbal Wains) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2025LHC7806.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2019-1196",
+    "split": "train",
+    "k": 0,
+    "quote": "Appeal No.345/2012 filed by Muhammad Din and Abdul Ghafoor, are allowed, impugned conviction recorded and sentence awarded to them through impugned judgment dated 29.09.2012 are hereby set aside, case is remanded back to their extent to the learned trial Court for their retrial from the stage of reframing of charge according to the facts of the case in accordance with law, Murder Reference No.52/2012 is answered in negative and death sentence awarded to Abdul Shakoor alias Mullan is not confirmed. It is also directed that learned trial Court shall conclude the trial of the case within a period of one month positively from the date of receipt of copy of this judgment. Before parting with this judgment, it is clarified that since Muhammad Din and Abdul Ghafoor were on bail during trial and even after conviction, their sentences were suspended, therefore, they would remain on bail during trial subject to their furnishing of bail bonds in the sum of Rs.1,00,000/- with one surety each in the like amount to the satisfaction of learned trial Court, however, Abdul Shakoor alias Mullan appell",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC1196.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2024-5376",
+    "split": "train",
+    "k": 2,
+    "quote": "In view of the above, all these petitions, listed in Schedule-A, are allowed and the decisions of the Appellate Tribunal are set aside, and matters are remanded for re-determination, afresh. Appeals, wherein impugned orders were passed, shall be deemed pending before the Appellate Tribunal, which shall inter alia decide highlighted issues, to the extent relevant for the purpose of deciding the Appeal(s). It is expected that Appellate Tribunal will decide each and every petition in the context of the facts involved therein, independently and preferably within a period of three months from the date of this order. It is apprised that Government has initiated steps for ensuring that Appellate Tribunal becomes functional at the earliest. At the fag-end of the proceedings, learned counsel for respondent(s) employees claimed that employer(s) have withheld the salaries despite performance of services, and started forced terminations by withholding issuance of orders of extensions on the pretext that employees have initiated legal proceedings. This apprehension appears to be misconceived and ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2024LHC5376.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2022-81417",
+    "split": "train",
+    "k": 0,
+    "quote": "The matter is remanded to the Authority with the direction to determine the compensation, if any, payable by the petitioner to respondent No.1 strictly in accordance with the law and exercise of discretion in a rationale and reasonable manner. Before proceeding with the merits of the case, the Authority shall determine whether it has the territorial jurisdiction to decide respondent No.1\u2019s complaint bearing in mind that Section 15(1) of the 1936 Act gives jurisdiction to the Authority to hear and decide claims with respect to \u201cany specified area\u201d of persons employed or paid in that area. (MIANGUL HASSAN AURANGZEB) JUDGE Sultan*",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/112860/2/W.P.No.279_of_2020_Messrs_AM_Associate_Vs._Majeed_Hassan_and_another_(Draft)_637842518545274749.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2022-91207",
+    "split": "train",
+    "k": 1,
+    "quote": "Adinterim pre-arrest bail already granted to the petitioner vide order dated 19.05.2022 is confirmed subject to his furnishing fresh bail bonds in the sum of Rs.50,000/- with one surety in the like amount to the satisfaction of the learned Trial Court. 15. The observations made hereinabove are tentative in nature and shall not prejudice the case of either party during the trial. (ARBAB MUHAMMAD TAHIR) JUDGE **//Kamran//**",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/144797/1/Crl._Misc_No._630-B_of_2022_637913396250847674.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2023-2439",
+    "split": "train",
+    "k": 2,
+    "quote": "All these petitions fail on merits and same are, hereby, dismissed. No order as to the costs. (Asim Hafeez) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2023LHC2439.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2022-87378",
+    "split": "train",
+    "k": 1,
+    "quote": "Adinterim pre-arrest bail already granted to the petitioner vide order dated 19.04.2022 is confirmed subject to his furnishing fresh bail bonds in the sum of Rs.50,000/- with one surety in the like amount to the satisfaction of the learned Trial Court. The observations made hereinabove are tentative in nature and shall not prejudice the case of either party during the trial. (ARBAB MUHAMMAD TAHIR) JUDGE **A.R. Ansari *",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/143658/1/Crl._Misc._No.476-B_of_2022_637886541221464533.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2026-5632",
+    "split": "train",
+    "k": 1,
+    "quote": "Let the charge be framed by the Trial Court, and we expect that the Trial will be conducted expeditiously.\u201d For what has been discussed above, both petitions are allowed and ad-interim pre-arrest bail already granted to the petitioners vide orders dated 17.08.2026 and 25.08.2026 respectively are confirmed subject to their furnishing fresh bail bonds in the sum of Crl.Misc.No.3275-B of 2026 4 Rs.100,000/- each with one surety each in the like amount to the satisfaction of learned trial Court. (SYED FARHAD ALI SHAH) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC5632.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "SCP-2015-0561",
+    "split": "train",
+    "k": 2,
+    "quote": "For the reasons discussed above, these petitions being without merit are dismissed and the leave asked for is refused. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.2532_2015.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2024-168126",
+    "split": "train",
+    "k": 0,
+    "quote": "The matter is remanded to the learned Sessions Judge, Islamabad (East) who is expected to decide the same himself. Before parting with the matter, it is also directed that the inquiry initiated pursuant to the letter dated 08.04.2024 issued by the office of the Capital City Police Officer shall continue and a report in this regard be submitted to the Registrar of this Court within one month, for my perusal in Chambers. (MIANGUL HASSAN AURANGZEB) JUDGE Ahtesham (U)",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/167324/2/W.P._No.3146_of_2023_638494630519787588.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2023-4137",
+    "split": "train",
+    "k": 2,
+    "quote": "In view of the above, instant appeal and connected appeals in Category \u201cA\u201d, challenging Notification dated 02.06.2015 regarding retirement under section 12 of the Act of 1974 are dismissed and consequently the appeals in Category \u201cB\u201d having become infructuous are disposed of accordingly. (Mirza Viqas Rauf) (Muhammad Sajid Mehmood Sethi) Chairman Member ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2023LHC4137.pdf",
+    "old": "Appeal Dismissed"
+  },
+  {
+    "id": "LHC-2023-3780",
+    "split": "train",
+    "k": 2,
+    "quote": "In view of the above, the impugned orders of even date 28.01.2021 and judgment dated 27.02.2021 passed by the learned Courts below in present as well as connected petitions do not suffer from any illegality, misreading/non-reading, jurisdictional defect or procedural impropriety, hence, the present as well as connected petitions are dismissed. No order as to costs. (Anwaar Hussain) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2023LHC3780.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "LHC-2022-1464",
+    "split": "train",
+    "k": 1,
+    "quote": "The Petitioner is admitted to post-arrest bail subject to his furnishing bail bond in the sum of Rs.200,000/- (Rupees two hundred thousand) with one surety in the like amount to the satisfaction of the learned trial court. (Tariq Saleem Sheikh) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC1464.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2022-82465",
+    "split": "train",
+    "k": 0,
+    "quote": "The matter is remanded to the learned Member, N.I.R.C. for a decision on respondent No.3\u2019s grievance petition on merits. The determination made by the learned Full Bench, N.I.R.C. as to respondent No.3\u2019s status as a workman shall be binding on the learned Member, N.I.R.C. The evidence in the matter has already been recorded by the learned Member, N.I.R.C., who is expected to decide the said grievance petition bearing in mind the law laid down by the Hon'ble Supreme Court in the case of Allied Bank Limited Vs. Zulfiqar Ali Shar (2021 SCMR 1213). There shall be no order as to costs. (MIANGUL HASSAN AURANGZEB) JUDGE Sultan*",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/138429/2/W.P.No.4405_of_2021_Askari_Bank_Limited_Vs._NIRC_and_others_637849241531141472.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "SCP-2006-1256",
+    "split": "train",
+    "k": 2,
+    "quote": "As these petitions have been considered involving public interest/general masses/citizens, thus no order as to costs. The listed HR cases are disposed of in the above terms. CHIEF JUSTICE ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#H.R.C.4668_2006.pdf",
+    "old": "Disposed With Directions"
+  },
+  {
+    "id": "IHC-2019-6169",
+    "split": "train",
+    "k": 1,
+    "quote": "for a period over five months, and since the reference has not even been filed as yet, the instant petition is allowed subject to furnishing of bail bonds for an amount of Rs.10,000,000/- (Rupees one crore) with two sureties in the like amount to the satisfaction of the learned Administrative Judge, Accountability Court, Islamabad. Furthermore, it is directed that the petitioner shall surrender his passport to the said Court and his name be placed on the Exit Control List. (AAMER FAROOQ) (MIANGUL HASSAN AURANGZEB) ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/W.P-4547-2018_______________________________637088139185471473.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2021-27914",
+    "split": "train",
+    "k": 0,
+    "quote": "Therefore, instant petition allowed; impugned order dated 10.09.2020 is set-aside; and the matter is remanded to the D.G.T.O. to decide the petitioner\u2019s objections to the eligibility of respondent No.3 to participate in the elections as Member Executive Committee of the B.C.C.I. It is expected that such decision would be made by the D.G.T.O. within a period of one month from the date of the receipt of this order after affording an opportunity of hearing to the contesting parties. There shall be no order as to costs. (MIANGUL HASSAN AURANGZEB) Qamar Khan* JUDGE",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/119916/2/W.P.No.2539_of_2020_637528890656433286.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2022-6756",
+    "split": "train",
+    "k": 0,
+    "quote": "SAMRO BEGUM and others\u201d (PLD 2018 SC 819) which has elaborated and enunciated principles of law regarding award of maintenance allowance by Family Courts, this writ Petition is allowed and by setting aside the judgment and decree of both the Courts below to the extent of maintenance allowance of minor only, the case is remanded back to the Family Court to decide it afresh to this extent in the light of aforesaid observations and strictly following the criteria laid down under Section 17A and 17-B of the Act, within a period of two (02) months from the date of receipt of certified copy of this judgment. The Registrar of this Court is also directed to make sure transmission of copy of this judgment to all District Judges of the Punjab for its circulation amongst Family Courts discharging duties under their supervision for strictly following provisions of the \u201cAct\u201d in true spirit whilst dealing with issue of fixing maintenance allowance. A copy of this judgment shall also be sent to Director General, Punjab Judicial Academy which functions under Section 4 of the Punjab Judicial Academy ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6756.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2026-7540",
+    "split": "train",
+    "k": 2,
+    "quote": "Consequently, all these Appeals are allowed. The impugned orders dated 14.05.2022, passed by the Respondent No.3/SECP and the consolidated appellate order dated 24.06.2026, passed by the Appellate Bench, to the extent of the Appellants, are set aside, and the penalties imposed upon them are hereby annulled. No order as to costs. (JAWAD HASSAN) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC7540.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "IHC-2024-196374",
+    "split": "train",
+    "k": 0,
+    "quote": "In the result, for the foregoing reasons, the appeal (which has been converted into a revision petition) is allowed; and the 17 F.A.O.No.20/2024 impugned order dated 28.11.2023 is set aside; and the matter is remanded with the direction to the learned Court below to proceed further in the matter by deciding the pending applications on merits. No costs. Before parting with this judgment, I would like to place on record my deep sense of appreciation for the able assistance provided by the learned counsel for the contesting parties. (MIANGUL HASSAN AURANGZEB) JUDGE ANNOUNCED IN AN OPEN COURT ON 20/12/2024. (JUDGE) Qamar Khan* ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/173872/1/FAO_No.20_of_2024_The_Imperial_Electric_Company_Pvt._Ltd._Vs._Zhongxing_Telecom_Pakistan_Pvt._Ltd._FINAL_PRINT_APPROVED_FOR_REPORTING_638702905434232301.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2022-94220",
+    "split": "train",
+    "k": 2,
+    "quote": "Consequently, both the petitions fail and are accordingly dismissed. (ARBAB MUHAMMAD TAHIR) JUDGE ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/145660/1/W.P._No._2099_of_2022_637938441455184142.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "SCP-2015-0654",
+    "split": "train",
+    "k": 2,
+    "quote": "For the reason stated hereinabove, we allow all these appeals and set aside the judgment of the learned Sindh Service Tribunal. It is expected from the Sindh Government and the Inspector General of Police, Sindh that the directives contained in this judgment shall be implemented in its letter and spirit without any undue delay and the seniority list of all the Police personnel belonging to any of the establishment created in terms of Rule 1.4 of the Police Rules, 1934 shall be prepared within the time stipulated in the judgment. Copies of this judgment be sent through fax and otherwise to the Sindh Chief Secretary, Home Secretary, Sindh, Inspector General of Police, Sindh and Advocate General, Sindh, for their information and compliance. CHIEF JUSTICE ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.529_2015.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "IHC-2021-34763",
+    "split": "train",
+    "k": 1,
+    "quote": "In view of above, both the petitions are accepted and the petitioners are admitted to bail subject to furnishing bail bonds in the sum of Rs. 100,000/- (One Hundred Thousand only) each with one surety each in the like amount to the satisfaction of learned trial Court. Needless to mention that, this is a tentative assessment which shall not affect the trial of case in any manner. (TARIQ MEHMOOD JAHANGIRI) JUDGE Bilal /-",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/130637/2/Crl._Misc._530_of_2021_and_531_of_2021%2C_BAA_U-S_420%2C_468%2C_471%2C_477-A%2C_109%2C34_allowed_637589241500831644.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2022-9616",
+    "split": "train",
+    "k": 0,
+    "quote": "Consequently, the instant criminal revision is allowed and the matter is remanded to the learned trial court with the direction to strictly follow the law and procedure on the subject and then shall pass a speaking and well-reasoned order afresh. (Muhammad Tariq Nadeem) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC9616.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2017-2531",
+    "split": "train",
+    "k": 2,
+    "quote": "We, thus while extending the benefit of doubt to the appellants, allow these appeals and acquit the appellants from the charge. The appellants shall be released forthwith, if not required in any other case. (MUHAMMAD TARIQ ABBASI) (MIRZA VIQAS RAUF) ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2017LHC2531.pdf",
+    "old": "Acquitted"
+  },
+  {
+    "id": "LHC-2021-6969",
+    "split": "train",
+    "k": 0,
+    "quote": "Mujeeb Ahmed Khan and another (2012 SCMR 1235), the relevant portion of which reproduced below: WP No.15138 of 2020 Dated: 10.11.2021 \u201cAlthough from the very inception the concept of fair trial and due process has always been the golden principles of administration of justice but after incorporation of Article 10-A of the Constitution of Islamic Republic of Pakistan, 1973 vide 18th Amendment, it has become more important that due process should be adopted for conducting a fair trial and order passed in violation of due process may be considered to be void.\u201d For what has been discussed above, the impugned order dated 18.09.2019 is set-aside and the matter is remanded to the trial court to decide the same afresh after providing opportunity of hearing to both the parties within 30 days from receipt of order of this Court. This petition is allowed in the foregoing terms. (MUZAMIL AKHTAR SHABIR) JUDGE Naveed * ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2021LHC6969.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2022-75222",
+    "split": "train",
+    "k": 1,
+    "quote": "It become common practice, that in every criminal case, besides availing remedy of pre arrest bail again and again, after withdrawing the first and then filing the same before the same court, without disclosing the facts, petitions for quashment are also being filed in routine which trend is required to be discouraged. 13. In view of above, instant writ petition is accordingly dismissed in limine. (ARBAB MUHAMMAD TAHIR) JUDGE Kamran",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/140485/1/W.P._No._348-Q_of_2022_637799242993554702.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2022-107864",
+    "split": "train",
+    "k": 0,
+    "quote": "To the extent of the determination of shares in lieu of rent the matter is remanded back to the learned Civil Court and the parties are directed to appear before the learned Civil Court on 22.11.2022 and the learned Civil Court after affording the parties an opportunity to be heard will issue a clear declaration with regard to entitlement as to the respective shares in lieu of rent payable by the Respondents i.e. successors-in-interest of deceased Muhammad Asif Khan and deceased Ameer Begum who have been in possession of the F-8 House and the F-10 House or parts thereof. There is no order as to costs. (BABAR SATTAR) JUDGE Announced in the open Court on 11.11.2022. JUDGE ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/126648/1/W.p_No._449_of_2021_final_638043708673343752.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "SCP-2016-0027",
+    "split": "train",
+    "k": 2,
+    "quote": "Resultantly, these appeals are allowed and the impugned judgment of the High Court is set aside. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.1213_2015.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "LHC-2019-0931",
+    "split": "train",
+    "k": 1,
+    "quote": "For the foregoing reasons the petition in hand is allowed and petitioner is admitted to post arrest bail subject to his furnishing bail bonds in the sum of Rs.100,000/- (Rupees One hundred thousand Only) with two sureties each in the like amount to the satisfaction of learned trial court. (Sadiq Mahmud Khurram) JUDGE RAHEEL ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC931.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2025-2275",
+    "split": "train",
+    "k": 2,
+    "quote": "The nutshell of above discussion is that instant appeal as well as connected appeals (R.F.A No.63 of 2008 and R.F.A No.86 of 2008) filed by the landowners are dismissed with above-noted modification whereas the appeals preferred by the Beneficiary department (R.F.As. No.96, 97, 98, 99 and 100 of 2008) are partly allowed. No order as to costs. (Jawad Hassan) (Mirza Viqas Rauf) Dictated: 13.03.2025 Signed 17.04.2025. ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2025LHC2275.pdf",
+    "old": "Order Modified"
+  },
+  {
+    "id": "IHC-2026-277098",
+    "split": "train",
+    "k": 2,
+    "quote": "Each of these petitions was avoidable. The respondents had merely to extend to all the acquitted accused the relief which this Court had directed in respect of two of them. For the foregoing reasons, this petition is allowed. The impugned certificate No.ISB-827871 dated 30.05.2026 is declared to have been issued without lawful authority, and to be of no legal effect, insofar as it makes reference to F.I.R. No.128 of 2016 of Police Station Shalimar, Islamabad. Respondent No.4 is directed to issue a fresh Police Character Certificate to the petitioner, making no reference to the said F.I.R. This exercise shall be completed within fifteen (15) days of receipt of a certified copy of this judgment. The respondents shall not make reference to the said F.I.R. in any police character certificate issued to the petitioner hereafter. Nothing in this judgment shall be construed as requiring the deletion of the F.I.R. from the internal record maintained under the Police Rules, 1934. The grievance is a recurring one. Respondent No.2, the Inspector General of Police, Islamabad Capital Territory, is",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/213160/1/W.P_3228_of_2026_(contested)_639270576584936174.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "SCP-2022-0985",
+    "split": "train",
+    "k": 1,
+    "quote": "For what has been discussed above, we convert this petition into appeal, allow it, set aside the impugned order dated 22.10.2021 passed by the learned High Court and confirm the adinterim pre-arrest bail granted by this Court vide order dated 03.12.2021. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.P.L.A.1255_2021.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "SCP-2023-1210",
+    "split": "train",
+    "k": 2,
+    "quote": "These petitions to come up for hearing at 02:00 PM on 24.08.2023. Sd/- Chief Justice Sd/- Judge Sd/- ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.P.L.A.921_2023.pdf",
+    "old": "Disposed With Directions"
+  },
+  {
+    "id": "LHC-2019-1753",
+    "split": "train",
+    "k": 1,
+    "quote": "No.12942-B/2019 dated 05.03.2019 is hereby confirmed subject to his furnishing fresh bail bonds in the sum of Rs.2,00,000/- (rupees two lacs) with one surety in the like amount to the satisfaction of the learned trial court. (Muhammad Waheed Khan) Judge. ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC1753.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2017-0467",
+    "split": "train",
+    "k": 0,
+    "quote": "Consequently, the order dated 10.09.2014 (whereby the appellants were proceeded against ex-parte), the judgment and decree dated 25.05.2015 (whereby the respondent\u2019s suit for recovery of Rs.25,000,000/- was decreed), and the order dated 14.04.2016 (whereby the appellants\u2019 application for setting aside ex-parte judgment and decree dated 25.05.2015, was dismissed), passed by the learned trial Court are set aside, and the matter is remanded to the learned Trial Court. I have refrained from delving into the merits of the dispute (i.e. the subject matter of Civil Suit No.53/2014). The parties are directed to appear before the learned trial Court on 17.07.2017, on which date, the appellants may file application for leave to appear and defend the suit. Since the learned Presiding Officer/Additional District Judge, who passed the judgment and decree dated 25.05.2015, has already expressed his views regarding the merits of the case, it would be appropriate if another learned Additional District Judge, Islamabad hears and decides the case. Office is directed to forthwith remit this judgment to",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/65302.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2019-3107",
+    "split": "train",
+    "k": 1,
+    "quote": "The petition in hand is accepted and the petitioner is admitted to post-arrest bail subject to her furnishing bail bonds in the sum of Rs.500,000/- (rupees five hundred thousand only) with two sureties each, in the like amount, to the satisfaction of learned trial court. Needless to mention that any observations made in the above order are tentative in nature and shall not influence the trial court. Additionally a direction is issued to the learned trial court to conclude the trial of the petitioner expeditiously, preferably within a period of four months from the receipt of copy of this order. It is made clear that if the petitioner or any person acting on behalf causes delay in the conclusion of the trial then the trial court shall be at liberty to cancel the bail of the petitioner in accordance with law. (Sadiq Mahmud Khurram) Judge WAQAR ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC3107.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2022-4911",
+    "split": "train",
+    "k": 1,
+    "quote": "The surety of the appellant namely Muhammad Amjad alias Bholli son of Muhammad Idrees (since dead) shall stand discharged from his liability and the bail bonds submitted by the appellant namely Muhammad Amjad alias Bholli son of Muhammad Idrees (since dead) are hereby cancelled. The case property shall be dealt with as directed by the learned trial court. The record of the learned trial court be sent down immediately. (ALI ZIA BAJWA) (SADIQ MAHMUD KHURRAM) ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC4911.pdf",
+    "old": "Disposed With Directions"
+  },
+  {
+    "id": "LHC-2018-4140",
+    "split": "train",
+    "k": 0,
+    "quote": "In this view of the matter, while relying upon the judgment of the Hon\u2019ble Supreme Court in Sheikh Qamar-ud-Din\u2019s case (Supra), the order dated 08.03.2016 passed by Election Tribunal is set aside and the matter is remanded to the Election Tribunal for decision of the same afresh in accordance with law. This appeal is allowed in the foregoing terms. (MUZAMIL AKHTAR SHABIR) JUDGE Naveed *",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2018LHC4140.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2026-1377",
+    "split": "train",
+    "k": 0,
+    "quote": "To this extent, the impugned judgment and decree, therefore, is set-aside and the case is remanded to determine the amount payable uptil the suit. Appeal is partially allowed in the above terms. (Anwaar Hussain) (Sultan Tanvir Ahmad) ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC1377.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2022-80437",
+    "split": "train",
+    "k": 1,
+    "quote": "The above tentative assessment guides to observe that petitioner is not entitled to the concession of post arrest bail this stage. Consequently, instant criminal miscellaneous is dismissed. The observations made herein above are tentative in nature shall not prejudice the case of either party during trial. (ARBAB MUHAMMAD TAHIR) JUDGE **//Kamran//**",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/141563/1/Crl._Misc_No._218_of_2022_637834735388973449.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "LHC-2022-0549",
+    "split": "train",
+    "k": 1,
+    "quote": "The State and another\u201d (PLD 1989 SC 347) has held that \u201cthe scope of the pre-arrest bail has been widened and as such while granting pre-arrest bail even the merits of the case can be touched upon\u201d, this petition is allowed and interim pre-arrest bail already granted to the petitioner is confirmed subject to furnishing fresh bail bond in the sum of Rs.1,00,000/-(one lac) with one surety in the like amount to the satisfaction of learned trial Court. (MUHAMMAD AMJAD RAFIQ) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC549.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2021-4042",
+    "split": "train",
+    "k": 1,
+    "quote": "In the light of above, the instant bail petition is allowed and the petitioner is admitted to post-arrest bail, subject to his furnishing bail bonds in the sum of Rs.1,00,000/- (Rupees one hundred thousand only) with one surety in the like amount to the satisfaction of learned trial Court. (ALI ZIA BAJWA) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2021LHC4042.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2026-4884",
+    "split": "train",
+    "k": 1,
+    "quote": "Muhammad Usman shall be released on bail, subject to furnishing bail bonds in the sum of Rs.1,000,000/-, with one surety in the like amount, to the satisfaction of the trial court. The determinations of law recorded in this order are limited to the questions necessary for the disposal of these applications. The observations on the facts are tentative and shall not influence the trial court, which shall decide the case independently on the basis of the evidence brought before it, in accordance with the law. (Tariq Saleem Sheikh) Judge Ahsan ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC4884.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2026-267768",
+    "split": "train",
+    "k": 1,
+    "quote": "Before parting, it is clarified that the observations made hereinabove are tentative in nature, confined solely to the adjudication of the present post-arrest bail petition, and shall not prejudice either the prosecution or the defence at trial. The learned Trial Court shall independently Page - 19 examine the applicability and ingredients of Sections 406 at the appropriate stage, particularly in the light of the evidence and material brought before it, and shall determine the guilt or innocence of the petitioner strictly in accordance with law. Nothing observed herein shall be construed as an expression of opinion on the ultimate merits of the prosecution case, and the learned Trial Court shall remain uninfluenced by any observation made in this judgment. (SHAHRUKH ARJUMAND) JUDGE ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/214726/1/Criminal_Miscellaneous_No._1174_of_2026_decided_on_19-8-2026__approved_for_reporting_639229971668413912.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2019-0981",
+    "split": "train",
+    "k": 1,
+    "quote": "The petition in hand is accepted and the petitioner is admitted to post-arrest bail subject to his furnishing bail bond in the sum of Rs.500,000/- (rupees five hundred thousand only) with two sureties, in the like amount, to the satisfaction of learned trial court. Needless to mention that any observations made in the above order are tentative in nature and shall not influence the trial court. (Sadiq Mahmud Khurram) Judge SALEEM ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC981.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2023-4390",
+    "split": "train",
+    "k": 1,
+    "quote": "Another crippling feature of this case which cannot be ignored is that after confirmation of 2nd bail before arrest vide order dated 13.12.2021 passed by learned Additional Sessions Judge, Liaqatpur the petitioner had not submitted fresh bail bonds within three days by surrendering himself before the learned trial court which clearly manifests that the petitioner is playing hide and seek with the courts on one pretext or the other. In the peculiar circumstances of this case, I am of the view that the petitioner is not entitled for any concession because the Hon\u2019ble Supreme Court of Pakistan has deprecated this practice. Wisdom is derived from the case laws titled as Muhammad Sadiq and others vs. The State and another (2015 SCMR 1394) and Mukhtar Ahmad vs. The State and others (2016 SCMR 2064). Aftermath of the above said discussion is that instant petition has no force and the same is hereby dismissed (Muhammad Tariq Nadeem) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2023LHC4390.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "LHC-2024-2159",
+    "split": "train",
+    "k": 1,
+    "quote": "The Additional Sessions Judge has rightly extended the benefit of section 6(3) of JJSA to Respondent No.1 while considering his plea for pre-arrest bail. This application has no merits and is, therefore, dismissed. (Tariq Saleem Sheikh) Judge Naeem ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2024LHC2159.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "LHC-2020-1449",
+    "split": "train",
+    "k": 1,
+    "quote": "Resultantly, instant miscellaneous application is allowed; execution of the aforementioned sentence awarded to Farooq Hussain (applicant), is hereby suspended and he is ordered to be released on bail till final disposal of main criminal appeal, subject to his furnishing bail bonds in the sum of Rs.200,000/- (Rupees two hundred thousand only) with two sureties each in the like amount to the satisfaction of Deputy Registrar Crl. Misc. No. 01/2019 in Crl. Appeal No. 36712/2019 (Judicial) of this Court. However, applicant is directed to remain present before this Court on each and every date of hearing fixed in main criminal appeal. (Farooq Haider) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2020LHC1449.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2023-6754",
+    "split": "train",
+    "k": 1,
+    "quote": "40476/2019 - 5 this Court held that when a convict submits bail bonds under section 382-A Cr.P.C., it amounts to surrendering before the court. Section 426 Cr.P.C. addresses situations where a convict is in custody pending an appeal and is not covered by section 382-A Cr.P.C. It empowers the court to grant bail by suspending the sentence. A review of the relevant legislative provisions and case law shows that, upon conviction, the sentence of imprisonment must be carried out unless it is deferred or suspended under section 382-A or section 426 Cr.P.C. It is inpermissible for the trial court to allow the convict to deposit Diyat, Arsh, or Daman under protest for release. Any deviation from the prescribed course would constitute an act without lawful authority and would not be sustainable under the law. The Additional Sessions Judge, by order dated 29.5.2019, allowed Respondents No.2 and 3 to deposit the Arsh and Daman amount in the government treasury under protest. In view of what has been discussed above, we hold that the said order is illegal and without jurisdiction and set it asi",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2023LHC6754.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2023-135645",
+    "split": "train",
+    "k": 0,
+    "quote": "In view of the above, the instant petition is allowed, the impugned order dated 15.08.2018 to the extent of reverting the petitioner to BS-16 is set-aside; and the matter is remanded to the Secretary, Ministry of S&T for a decision afresh on the said matter after affording an opportunity of a hearing to the petitioner and by taking into consideration documents referred to in paragraphs 5 to 15 above. (MIANGUL HASSAN AURANGZEB) JUDGE ANNOUNCED IN AN OPEN COURT ON 05.07.2023. (JUDGE) Ahtesham*",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/93261/1/W.P._No.3428_of_2018_Shehzad_A._Siddiqui_Vs._Finance_Division_through_its_Secretary%2C_etc._(FINAL_Print)_638241503152401290.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2022-1282",
+    "split": "train",
+    "k": 0,
+    "quote": "Reference application is allowed and matter is remanded to the Appellate Tribunal to consider and decide afresh question of appropriation of expenses under the final and normal tax regime, in the light of the questions of law determined and answered. Office shall send a copy of this order under seal of the Court to the learned Appellate Tribunal, Inland Revenue as per section 133(5) of the Income Tax Ordinance, 2001. (Muhammad Sajid Mehmood Sethi) (Asim Hafeez) Judge. Judge. A.D. Mian* ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC1282.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2020-9860",
+    "split": "train",
+    "k": 1,
+    "quote": "For the above reasons, instant petition is allowed and the petitioner is admitted to bail after arrest, subject to furnishing bail bonds in the sum of Rupees ten million with one surety in the like amount to the satisfaction of Deputy Registrar (Judl.) of this Court. The petitioner shall also surrender his passport to the Deputy Registrar (Judl.) of this Court. (LUBNA SALEEM PERVEZ) (AAMER FAROOQ) ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/W.P-4166-2019_______________________637154562520125848.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2019-99450",
+    "split": "train",
+    "k": 1,
+    "quote": "Each and every case has to be dealt on its own merits and the Court is empowered to decide the post arrest bail application while considering the record of the case and the evidence brought on record. The tricky part in the entire proposition is the conduct of the fugitive offender, who absconded from foreign jurisdiction and came to Pakistan, while in case if the bail is allowed in his favour, there is apprehension that the fugitive offender might again abscond, which may result into delay of the extradition proceedings, therefore, while considering this aspect, the conduct of petitioner, who came to Pakistan without any notified channel and remained absconder despite the fact that he was interviewed by the police authorities in UK with respect to investigation of murder of Andre Antonio Marshall, disentitles him for the concession of bail. In view of above discussion, Crl. Misc. No.150-B/2019 (Abdul Qadar Ahsan v. The State) is hereby Dismissed. However, after final verdict of the Magistrate in post remand proceedings, petitioner would be at liberty to file afresh bail application,",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/96753/1/WP_4606_2018______________637989230418116149.pdf",
+    "old": "Disposed With Directions"
+  },
+  {
+    "id": "LHC-2019-4957",
+    "split": "train",
+    "k": 0,
+    "quote": "7(sic.) Resultantly, this Appeal is allowed, the impugned judgment and decree dated 02.10.2013 passed by the Banking Court is set aside and the matter is remanded to the learned Banking Court for grant of leave to defend and then decide the case afresh after recording evidence of both the sides. Parties to the case shall appear there on 18.07.2019. SA/D-13/L Appeal allowed.",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC4957.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2026-4443",
+    "split": "train",
+    "k": 0,
+    "quote": "The impugned order dated 24.04.2025 is set aside, and the matter is remanded to the learned Additional District Judge/Gas Utility Court, Lahore, for a fresh decision on the appellant's application under Order IX Rule 13, C.P.C., in accordance with law, by means of a reasoned and speaking order, without being influenced by any tentative observations made herein, preferably within sixty (60) days from the date of receipt of a certified copy of this judgment. The learned Court shall afford both parties a fair and adequate opportunity to adduce evidence, if considered necessary, and shall thereafter determine, inter alia, the following questions: (i) Whether the summons were duly served upon the appellant in accordance with law; (ii) The actual date on which the appellant acquired knowledge of the ex parte judgment and decree; (iii) The effect, if any, of the allegations regarding concealment or non-disclosure of the earlier litigation, as well as the other pleas raised by the parties; and (iv) Any other ancillary or consequential issues arising therefrom. It is clarified that this Court",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC4443.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2023-120178",
+    "split": "train",
+    "k": 0,
+    "quote": "are set-aside; and the matter is remanded to the learned Chairman, N.I.R.C. for a decision afresh. There shall be no order as to costs. (MIANGUL HASSAN AURANGZEB) JUDGE ANNOUNCED IN AN OPEN COURT ON 20.02.2023. JUDGE Ahtesham*",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/144547/1/W.P._No.1620_of_2022_638124976834420550.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2018-4428",
+    "split": "train",
+    "k": 0,
+    "quote": "1398/1999 are set-aside, the matter is remanded to the Member, Board of Revenue, Punjab, where the same shall be deemed to be pending for decision of the same on merits afresh preferably within a period of three months from the date of receipt of order of this Court. With this observation this constitutional petition is allowed. (Muzamil Akhtar Shabir) Judge Zeeshan Khan",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2018LHC4428.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2017-0550",
+    "split": "train",
+    "k": 0,
+    "quote": "Consequently, civil revision petition No.277/2017 is allowed, the order dated 22.04.2017, passed by the learned civil Court and the order dated 05.07.2017, passed by the learned appellate Court are set-aside, the matter is remanded to the learned civil Court which shall decide the case after framing of issues and recording of evidence. Respondent No.3 shall be at liberty to apply for impleadment as a party to the said suit. Since the suit has been pending since 2014, it is expected that the same shall be decided expeditiously and preferably within a period of two months. The contesting parties shall not seek adjournments. The learned trial Court shall decide the suit uninfluenced by the observations contained herein. As regards the challenge thrown by the petitioner to the policy dated 15.04.2013, it is my view that this was quite unnecessary since the allotment in the petitioner\u2019s favour is clearly stated to have been made under Rule 12 of A.A.R., 2002, and not under Rule 29-A of A.A.R., 2002. Be that as it may, since the said policy was formulated in pursuance of the judgment of th",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/W.P._No.2019_of_2017_Mst._Shazia_Shamim_Rizvi_Vs._Ministry_of_Housing_636580084686357859.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2024-5323",
+    "split": "train",
+    "k": 0,
+    "quote": "The case is remanded to the Commission, which is directed to reconsider the matter and render a fresh decision following the legal principles discussed. (Tariq Saleem Sheikh) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2024LHC5323.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2022-8851",
+    "split": "train",
+    "k": 0,
+    "quote": "For reasons supra, the instant revision petition is allowed; impugned judgments/orders of the courts below are set aside and the case is remanded for decision afresh after framing of issues and on merits by giving fair opportunity to both sides. (RASAAL HASAN SYED) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2022LHC8851.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "SCP-2017-0152",
+    "split": "val",
+    "k": 2,
+    "quote": "In the light of the above, we do not find any merit in these appeals, which are hereby dismissed. No orders as to the costs. CHIEF JUSTICE ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.300_2017.pdf",
+    "old": "Appeal Dismissed"
+  },
+  {
+    "id": "LHC-2019-5231",
+    "split": "val",
+    "k": 0,
+    "quote": "For what has been discussed above, this constitutional petition is allowed, the impugned order dated 06.08.2014 is set-aside and the matter is remanded to the revisional court where the revision petition filed by the respondents shall be deemed to be pending and shall be decided afresh after providing opportunity of hearing to both the parties as expeditiously as possible preferably within a period of four months from receipt of the order of this Court. Both the parties are directed to appear before the said Court on 30.04.2019. (MUZAMIL AKHTAR SHABIR) JUDGE Naveed *",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2019LHC5231.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2021-66228",
+    "split": "val",
+    "k": 2,
+    "quote": "In view of the above, both the petitions are dismissed as not maintainable. (MIANGUL HASSAN AURANGZEB) JUDGE ANNOUNCED IN AN OPEN COURT ON 06/12/2021 Sultan* (JUDGE) ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/109265/1/W.P._No.3732_of_2019_638168230518598590.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "SCP-2018-0492",
+    "split": "val",
+    "k": 2,
+    "quote": "Accordingly, finding no merits leave is declined and these petitions are dismissed. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.1191_2017.pdf",
+    "old": "Disposed With Directions"
+  },
+  {
+    "id": "SCP-1999-0314",
+    "split": "val",
+    "k": 2,
+    "quote": "For what has been discussed above, these appeals are allowed and the impugned judgments are set aside. CHIEF JUSTICE ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.957_2014.pdf",
+    "old": "Appeal Allowed"
+  },
+  {
+    "id": "LHC-2026-2731",
+    "split": "val",
+    "k": 2,
+    "quote": "As mandated by Article 199(1)(1A) of the \u201cConstitution\u201d, introduced through Section 16 of the Constitution (Twenty-sixth Amendment) Act (the \u201cTwenty-sixth Amendment\u201d) on 21.10.2024, this Court cannot exercise jurisdiction or issue directives beyond the matters explicitly raised in these petitions. For ready reference Article 199(1)(1A) reads as follows: \u201cFor removal of doubt, the High Court shall not make an order or give direction or make a declaration on its own or in the nature of suo motu exercise of jurisdiction beyond the contents of any application filed under clause (1).\u201d Hence, this Court finds that the writ petition with vague and multiple prayer(s) is not maintainable. (VI) CONCLUSION In view of the foregoing discussion on all the three moot points, this Court concludes that this Petition is not maintainable, which is accordingly dismissed. However, the Petitioner, if so advised, may avail appropriate remedy before the competent/relevant forum, in accordance with law. (JAWAD HASSAN) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC2731.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2022-98768",
+    "split": "val",
+    "k": 2,
+    "quote": "Resultantly, these appeals are dismissed, however, the sentences are modified as follows: Naseer is convicted under section 9(a) CNSA for possessing and transporting 100 grams of ICE. Per the sentencing guidelines laid down in Ghulam Murtaza and another versus The State (PLD 2009 Lahore 362), his sentence is modified to rigorous imprisonment for 1 year and 1 month and fine of Rs. 9,000/- and simple imprisonment for 3 months in default of payment of fine. The benefit of section 382-B CrPC is extended; and Afaq and Noor-ud-din are convicted under section 9(c) CNSA for each possessing and transporting 1200 grams of charas. The Ghulam Murtaza sentencing guidelines do not provide any intermediate slabs between 1 and 2 kgs of charas. Keeping in view that the quantity above 1 kg is one-fifth of the next increment of 1 kg, and keeping in view the mitigating circumstances that both are first offenders and Noor-ud-din is a student, each is sentenced to rigorous imprisonment for 1 year and 3 months and fine of Rs. 10,000/- and simple imprisonment for 3 months in default of payment of fine. The ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/140061/1/Cr_App_14-22-Naseer_637985834684172017.pdf",
+    "old": "Order Modified"
+  },
+  {
+    "id": "LHC-2025-1297",
+    "split": "val",
+    "k": 0,
+    "quote": "Consequently, the matter is remanded to the Border Area Committee with the following directions: 1. The Border Area Committee is directed to conduct a thorough inquiry to ascertain whether the petitioners fall within the category of 'undesirable persons'. The inquiry should be based on evidence and should take into account the petitioners\u2019 character, activities, and any security-related concerns that may arise from their acquisition of land in the border area. 2. If the Border Area Committee determines that the petitioners are indeed 'undesirable persons', then the cancellation of the allotment is justified, and the petitioners shall not be allowed to hold property in the border area. 3. If, however, the petitioners are found to be of good character and pose no threat to national security or public order, the cancellation of the allotment shall be set aside, and the Border Area Committee shall issue an ex-post facto NOC for the transfer of the 130 Kanals of land to the petitioners and the mutations in their favour shall be restored forthwith. (AHMAD NADEEM ARSHAD) JUDGE. ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2025LHC1297.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "SCP-2021-1066",
+    "split": "val",
+    "k": 1,
+    "quote": "Consequently, order dated 10.12.2020 passed by the Additional Sessions Judge Multan and upheld by a learned Judge-in-Chamber of the Lahore High Court at Multan Bench on 22.02.2021 are set aside; pre-arrest bail granted to the respondents is cancelled. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.P.L.A.275_2021.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "SCP-2019-0551",
+    "split": "val",
+    "k": 2,
+    "quote": "For reasons recorded above, we do not find any merit in these petitions. The same are accordingly dismissed. Leave to appeal is refused. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.2297_2018.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2021-25069",
+    "split": "val",
+    "k": 0,
+    "quote": "Therefore, the instant appeal is allowed; the impugned order dated 10.07.2019 passed by the Court of the learned Civil Judge, Islamabad is set-aside; and the matter is remanded to the learned Senior Civil Judge, Islamabad to decide the respondents\u2019 objections under Sections 30 and 33 of the 1940 Act against the arbitration award dated 30.11.2018. There shall be no order as to costs. (MIANGUL HASSAN AURANGZEB) JUDGE Sultan*",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/106788/1/F.A.O.No.158_of_2019_M.s_Ayan_Enterprises_Vs._Managing_Director%2C_O.G.D.C.L._and_another_637510880271724793.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2020-1514",
+    "split": "val",
+    "k": 1,
+    "quote": "In view of above discussion, the petition in hand is accepted and the petitioner is admitted to post-arrest bail subject to his furnishing bail bonds in the sum of Rs.1,000,000/- (rupees one million only) with two sureties, each in the like amount, to the satisfaction of learned trial court. Needless to mention that any observations made in the above order are tentative in nature and shall not influence the trial court. Additionally, a direction is issued to the learned trial court to conclude the trial of the case expeditiously, preferably within a period of four months from the receipt of copy of this order. It is made clear that if the petitioner or any person acting on his behalf causes delay in the conclusion of the trial then the trial court shall be at liberty to cancel the bail of the petitioner in accordance with law. (SADIQ MAHMUD KHURRAM) JUDGE Raheel ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2020LHC1514.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2021-30460",
+    "split": "val",
+    "k": 1,
+    "quote": "In view of above, instant petition is accepted and the petitioner is admitted to bail subject to furnishing bail bonds in the sum of Rs. 50,000/- (Fifty Thousand only) with one surety in the like amount to the satisfaction of learned trial Court. Needless to mention that, this is a tentative assessment which shall not affect the trial of case in any manner. (TARIQ MEHMOOD JAHANGIRI) JUDGE Bilal",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/129104/2/Criminal_Misc._336-B_of_2021%2C_BAA%2C_489-F%2C_Allowed_637568423862902437.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "IHC-2019-0732",
+    "split": "val",
+    "k": 0,
+    "quote": "Consequently, the instant appeal is allowed; the impugned order dated 11.05.2018 is setaside and the matter is remanded to respondent No.1 to decide respondent No.4\u2019s appeal afresh in accordance with the requirements of the 2013 Act. (MIANGUL HASSAN AURANGZEB) JUDGE ANNOUNCED IN AN OPEN COURT ON ________/2019. (JUDGE) ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/Civil_Appeal_02_2018_636840385357807770.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2025-7261",
+    "split": "val",
+    "k": 0,
+    "quote": "The appeal is partly allowed; the impugned order dated 30.07.2024 is set aside and the matter is remanded to the Chairman, Audit Oversight Board, who shall reconstitute a fresh Committee Under Regulation 8, excluding all individuals involved in passing the original order dated 29 April 2024. The Chairman shall ensure that proper notice is issued to the Appellants, afford them a fair hearing, and decide the representation strictly in accordance with law, keeping in view the principles of natural justice, proportionality and reasoned decision-making. (Ch. Sultan Mahmood) Judge ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2025LHC7261.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2025-223065",
+    "split": "val",
+    "k": 0,
+    "quote": "The Impugned Order and Decree dated 18.12.2021 is set-aside and the matter is remanded to the learned Trial Court, which shall decide the matter afresh in accordance with the law. Due to protracted history of litigation between the parties, the learned Trial Court is directed to decide the matter within a period of two (02) months from the date of receipt of copy of this judgment under intimation to this Court. (KHADIM HUSSAIN SOOMRO) (INAAM AMEEN MINHAS) ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/140383/1/F.A.O_No.7_of_2022_638875834210323916.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "IHC-2025-213982",
+    "split": "val",
+    "k": 0,
+    "quote": "The matter is remanded to the investigating agency for submission of a fresh report under Section 173 Cr.P.C. in accordance with the law. It is further expected that the investigating agency and prosecution will adhere to the mandatory legal provisions in the future. (MUHAMMAD ASIF) JUDGE **//Kamran//** ISLAMABAD \u2502 04.2025 ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/195356/1/W.P._No._1346_of_2025_against_the_order_of_cancellation_dismissed_638822381554974213.pdf",
+    "old": "Case Remanded"
+  },
+  {
+    "id": "LHC-2026-5349",
+    "split": "val",
+    "k": 1,
+    "quote": "The State and another\u2019 (2011 SCMR 1227), wherein five persons were crushed and done away with by rash and negligent driving of a car and post arrest bail was refused by apex Court. Prima facie involvement petitioner in the crime could not be ruled out. There was even not an iota of the material suggesting that the case against him was requiring \u201cfurther inquiry\u201d. Circumstances appearing on the surface are presenting a dreadful picture. Act of petitioner was that of \u201cextreme rash and negligent driving\u201d, which neither can be condoned, nor discretionary powers can be exercised in his favour. I do not think it appropriate to allow this petition. For what has been discussed above, present petition force, hence dismissed. Needless mention that observation made in this order is tentative in nature and shall not influence the learned trial court in any manner. (TANVEER AHMAD SHEIKH) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2026LHC5349.pdf",
+    "old": "Petition Dismissed"
+  },
+  {
+    "id": "IHC-2018-10305",
+    "split": "val",
+    "k": 1,
+    "quote": "The petitioner is admitted to bail, subject to furnishing bail bonds in the sum of Rs. ZOIOO1OO/- (rupees twenty million only) with one surety in the like amount to the satisfaction of the Addl. Registrar (Judl.) of this Coutt. Needless to mention that this is tentative assessment, which shall not affect trial of this case in any manner. (MOHSTN AKHTA JUDGE YANI) ]UDGE ",
+    "url": "https://mis.ihc.gov.pk/attachments/judgements/WP-4657-2016_________________________637169314545397369.pdf",
+    "old": "Petition Accepted"
+  },
+  {
+    "id": "LHC-2025-5265",
+    "split": "val",
+    "k": 1,
+    "quote": "The appellant is presently on bail, his bail bonds and sureties are accordingly discharged. (ABHER GUL KHAN) JUDGE ",
+    "url": "https://sys.lhc.gov.pk/appjudgments/2025LHC5265.pdf",
+    "old": "Acquitted"
+  },
+  {
+    "id": "SCP-2022-1084",
+    "split": "val",
+    "k": 1,
+    "quote": "352-L/2022 -: 4 :the extent of the petitioner and confirm the ad interim pre-arrest bail granted to the petitioner by this Court vide order dated 08.11.2022. The above are the detailed reasons of our short order of even date. ",
+    "url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.P.L.A.352-L_2022.pdf",
+    "old": "Petition Accepted"
+  }
+]

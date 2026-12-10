@@ -1,5 +1,9 @@
 # PakLex — Pakistan Legal NLP Dataset
 
+## Start here for the LegalMind presentation
+
+The `Saad` branch includes the three-module website, JudgeSim API, reviewed JudgeSim datasets, and the step-900 inference deployment. Follow the [team setup and run guide](docs/TEAM_SETUP.md) to launch on Windows, macOS, or Linux, install Sentence-BERT, or connect the Llama service. The [LegalMind App section](#run-the-legalmind-app) below covers the separate application under `application/`.
+
 ## What is PakLex
 
 PakLex is a multi-domain Pakistani legal NLP dataset built for **LegalMind AI**, a
@@ -37,6 +41,44 @@ sub-dataset built from them.
   and `PakLex Q&A Sub-dataset How It Was Built and Validated.pdf`.
 - **Not included:** the raw per-court scraping files, the downloaded Supreme Court parquet file and the Q&A working
   files (prompts, raw model outputs, judge scores), which are too large; they are kept locally.
+
+## Run the LegalMind App
+
+LegalMind is a web app with two features: **Legal Q&A** (citizen questions answered from Pakistani law, with
+sources) and **Judge Simulation** (case facts → a five-part ruling with precedents). It is built from a LangGraph
+agent (`legalmind_rag/`), a FastAPI server (`api/main.py`) and a React web app (`web/`), all in the
+**[`application/`](application/)** folder.
+
+**Needs:** Windows, Linux or macOS · Python 3.11 · Node.js 18+ · about 4 GB of free disk space. No GPU is needed on
+your PC: search runs on the CPU, and the language model runs on a GPU server (see step 4).
+
+```bash
+git clone https://github.com/newdeveloper2004/LegalMind_AI.git
+cd LegalMind_AI
+py -3.11 -m venv .venv
+.venv\Scripts\activate                       # Windows  (source .venv/bin/activate on Linux/macOS)
+pip install -r application/requirements-app.txt
+python application/setup_app.py              # one-time download, ~3.4 GB (see below)
+.\application\start_app.ps1                  # Windows: builds the web app, starts the server
+```
+
+Then open **http://localhost:8000**. On Linux/macOS: `cd application/web && npm install && npm run build && cd ..`,
+then `python -m uvicorn api.main:app --port 8000` (inside `application/`).
+
+1. **`application/setup_app.py`** downloads what is too big for this repository, into `application/`:
+   - the search indexes (155,755 chunks of statutes, the Constitution and judgments, their bge-m3 embeddings, the
+     BM25 index and the precedent cards; ~860 MB) from this repository's
+     [GitHub Release `app-v1`](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/app-v1). If the
+     repository is private the script can't fetch it by itself: open that page while signed in to GitHub, download
+     `legalmind_rag_index.zip`, put it in `application/`, then run the script again;
+   - the query encoder `BAAI/bge-m3` (ONNX, ~2.2 GB) and the reranker
+     `onnx-community/bge-reranker-v2-m3-ONNX` (int8, ~560 MB) from Hugging Face.
+2. Loading the indexes takes about 15 s when the server starts.
+3. **Without a model server** the app runs in demo mode: search, sources and the source viewer work, and answers are
+   placeholders.
+4. **With the fine-tuned model:** run `notebooks/legalmind_server_kaggle.ipynb` on Kaggle (GPU T4 x2, Internet On),
+   with the fine-tuned LoRA adapter `adapter_phase2` added as an input. The adapter is not in this repository; ask the
+   team for it. The notebook prints a public URL and an API key; paste both into the app's ⚙ Settings.
 
 ## How to Install Dependencies
 

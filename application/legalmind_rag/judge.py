@@ -17,7 +17,8 @@ import sqlite3
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "output")
+OUT = os.path.join(ROOT, "output")                       # application/output (rag indexes)
+DATA = os.path.join(os.path.dirname(ROOT), "output")    # repository output/ (dataset files, only for build_precedent_cards)
 CARDS = os.path.join(OUT, "rag", "precedent_cards.json")
 
 # same abbreviations as scripts/13_build_judgesim_data.py, plus a few common ones
@@ -102,14 +103,14 @@ class LawIndex:
 def build_precedent_cards():
     """judgment_id -> {held, verdict, law, court, year}; Qwen rulings first, else the judgment's own fields."""
     rulings = {}
-    path = os.path.join(OUT, "qa", "rulings_qwen14.jsonl")
+    path = os.path.join(DATA, "qa", "rulings_qwen14.jsonl")
     if os.path.exists(path):
         for line in open(path, encoding="utf-8"):
             r = json.loads(line)
             if r.get("parse_ok") and r.get("parsed"):
                 rulings[r["item_id"].removeprefix("R-")] = r["parsed"]
     cards, n_ruling = {}, 0
-    for line in open(os.path.join(OUT, "court_judgments", "cleaned_judgments.jsonl"), encoding="utf-8"):
+    for line in open(os.path.join(DATA, "court_judgments", "cleaned_judgments.jsonl"), encoding="utf-8"):
         j = json.loads(line)
         jid = j["judgment_id"]
         p = rulings.get(jid)

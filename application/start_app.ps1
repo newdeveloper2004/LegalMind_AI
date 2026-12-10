@@ -20,5 +20,7 @@ if ($Dev) {
     Write-Host "LegalMind: http://localhost:$Port  (loading the search indexes takes ~15 s)"
 }
 
-$py = if (Test-Path ".venv\Scripts\python.exe") { ".venv\Scripts\python.exe" } else { "python" }
+# the virtual environment may be in application\ or in the repository folder above it
+$py = if (Test-Path ".venv\Scripts\python.exe") { ".venv\Scripts\python.exe" }
+      elseif (Test-Path "..\.venv\Scripts\python.exe") { "..\.venv\Scripts\python.exe" } else { "python" }
 & $py -m uvicorn api.main:app --host 127.0.0.1 --port $Port --log-level warning

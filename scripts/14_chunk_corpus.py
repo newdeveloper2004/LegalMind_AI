@@ -146,9 +146,10 @@ def chunk_short_doc(text, a):
 
 
 def run(a):
-    os.makedirs(os.path.join(OUT, "rag"), exist_ok=True)
+    rag = os.path.join(ROOT, "application", "output", "rag")      # the app's index folder
+    os.makedirs(rag, exist_ok=True)
     os.makedirs(os.path.join(OUT, "logs"), exist_ok=True)
-    out_path = os.path.join(OUT, "rag", "chunks.jsonl")
+    out_path = os.path.join(rag, "chunks.jsonl")
     stats = {"statute": [], "constitution": [], "schedule": [], "judgment": []}
     skipped = Counter()
     t0 = time.time()
