@@ -56,3 +56,4 @@ judge-simulation/.env
 .env
 .env.local
 sbert_index.zip
+LegalMind_Llama3_Step900_Team.zip

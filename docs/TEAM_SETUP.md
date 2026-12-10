@@ -84,6 +84,8 @@ The server uses precedent voting when the optional outcome classifier is absent.
 
 ## 3. Connect step 900
 
+For the short teammate launch command, adapter ZIP instructions, and same-machine llama.cpp setup, see [Step 900 for teammates](STEP900_TEAM.md).
+
 Ask the deployment owner for an authorized endpoint URL and API key, or deploy your own using the steps below. The URL ends with `/v1`. Keep the key in the backend process environment. The browser sends the case to the local FastAPI server, which sends the inference request to the model host.
 
 ```powershell
