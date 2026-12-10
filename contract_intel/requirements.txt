@@ -1,0 +1,11 @@
+pymupdf
+rank_bm25
+pandas
+torch>=2.6,<3
+transformers==4.49.0
+fastapi
+uvicorn[standard]
+python-multipart
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+shap>=0.46,<1

@@ -1,0 +1,14 @@
+Done for the 30% implementation presentation
+- Local FastAPI/SQLite workflow and dashboard; supports PDF, DOCX (requires LibreOffice), and UTF-8 TXT (converted locally to a PDF for review).
+- Reviewed the 15 fictional contract examples in `Resources/test contracts.zip`; their answer key was kept out of the upload set. Added targeted pattern-based review prompts and correct Act/section citation lookup.
+- All 15 examples completed through the local API. Key planted issues were detected, while the NDA, freelance, construction, and guarantee baselines had no Critical flags. This is a smoke test, not model validation.
+- API tests: 13 passed; model tests: 10 passed; pipeline tests: 7 passed; rules checks: no failures. JavaScript/Python syntax checks passed.
+- `start_presentation.bat` starts the local dashboard at `http://127.0.0.1:8767/` with an isolated `data/presentation.sqlite3`.
+
+Deferred beyond this presentation scope
+- The 15 supplied examples are fictional test fixtures, not real project contracts or a training corpus. Do not train on them or report their answer-key agreement as general performance.
+- No trained contract-risk model is claimed for this presentation. LegalBERT risk and XGBoost training require real, reviewed clause labels and document-disjoint evaluation. The PakLex dataset supports legal retrieval/citations; it is not a labeled contract-risk training set.
+- Local Sentence-BERT/NLI weights are absent. A real LLM assessment has not been run; the Kaggle importer is ready.
+- Pairwise contradiction results need validation on reviewed contract pairs.
+- Provincial child-labour/private-lending rules and Muslim-law hiba issues need external legal review; some are deliberately flagged without a definitive legal citation.
+- Scanned-PDF OCR is not implemented. DOCX conversion requires LibreOffice. Protect real contracts and do not send them to hosted services without permission and redaction.
