@@ -37,6 +37,8 @@ sub-dataset built from them.
   and `PakLex Q&A Sub-dataset How It Was Built and Validated.pdf`.
 - **Not included:** the raw per-court scraping files, the downloaded Supreme Court parquet file and the Q&A working
   files (prompts, raw model outputs, judge scores), which are too large; they are kept locally.
+- **Contract intelligence:** `contract_intel/` contains the local contract-risk analysis API and its setup instructions
+  in `contract_intel/RUNBOOK.md`. It uses this repository's PakLex statute CSV and a temporary SQLite database.
 
 ## Run the LegalMind App
 
