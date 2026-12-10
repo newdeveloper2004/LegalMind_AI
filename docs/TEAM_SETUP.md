@@ -43,7 +43,7 @@ For UI-only work, run `npm run dev` from `web/`. Saved sample rulings can be ope
 
 ## 2. Enable the default Sentence-BERT retrieval
 
-Download `sbert_index.zip` from the Output tab of the team's Kaggle build, notebook version 2. The original archive is 489,174,266 bytes and has SHA-256 `7d57c1a20322a41fb2f0fda8f33d044a8646aa3e9f954a7c1c9436da4c78913f`. Use the local rebuild below if you lack access to the Kaggle output. [Kaggle index build](https://www.kaggle.com/code/saadjamil786/notebook07f73a8e2a)
+Download `sbert_index.zip` from the GitHub release. The same archive is in the Output tab of the team's Kaggle build, notebook version 2. The archive is 489,174,266 bytes and has SHA-256 `7d57c1a20322a41fb2f0fda8f33d044a8646aa3e9f954a7c1c9436da4c78913f`. You can also build the index locally. [GitHub release](https://github.com/newdeveloper2004/LegalMind_AI/releases/tag/judgesim-sbert-v1) · [Kaggle index build](https://www.kaggle.com/code/saadjamil786/notebook07f73a8e2a)
 
 From the repository root:
 
