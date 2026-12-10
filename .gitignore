@@ -34,3 +34,6 @@ models/
 output/app_config.json
 output/app_logs/
 web/node_modules/
+web/.npm-cache/
+.venv-judge/
+judge-simulation/artifacts/

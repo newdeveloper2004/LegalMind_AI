@@ -4,6 +4,7 @@ import ChatPage from './pages/ChatPage'
 import JudgePage from './pages/JudgePage'
 import SettingsModal from './components/SettingsModal'
 import SourceDrawer from './components/SourceDrawer'
+import Presentation from './Presentation'
 
 type Tab = 'chat' | 'judge'
 
@@ -17,7 +18,7 @@ function Logo() {
   )
 }
 
-export default function App() {
+function LiveApp() {
   const [tab, setTab] = useState<Tab>(() => (location.hash === '#judge' ? 'judge' : 'chat'))
   const [health, setHealth] = useState<Health | null>(null)
   const [apiDown, setApiDown] = useState(false)
@@ -34,7 +35,7 @@ export default function App() {
     return () => clearInterval(t)
   }, [refresh])
 
-  useEffect(() => { location.hash = tab === 'judge' ? 'judge' : '' }, [tab])
+  useEffect(() => { location.hash = tab }, [tab])
 
   const m = health?.model
   const state = apiDown ? 'off' : !m ? 'off' : m.online ? 'on' : m.mock ? 'mock' : 'off'
@@ -76,4 +77,16 @@ export default function App() {
       {source && <SourceDrawer chunkId={source} onClose={() => setSource(null)} />}
     </div>
   )
+}
+
+export default function App() {
+  const [hash, setHash] = useState(location.hash)
+  useEffect(() => {
+    const onHashChange = () => setHash(location.hash)
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
+  return ['#chat', '#judge'].includes(hash)
+    ? <LiveApp />
+    : <Presentation hash={hash} />
 }

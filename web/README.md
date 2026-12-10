@@ -52,3 +52,31 @@ export default tseslint.config({
   },
 })
 ```
+# LegalMind presentation
+
+From the repository root on Windows, start the presentation with:
+
+```powershell
+.\.venv-judge\Scripts\python.exe serve_presentation.py
+```
+
+Open http://127.0.0.1:4184/#simulation. The launcher serves the built React
+app and the Saad Judge Simulation router on the same origin. It uses the
+rule-based judge and builds a TF-IDF plus BM25 index from the local PakLex
+corpus on first launch. You can pass `--index <directory>` to reuse a compatible
+index. The API uses precedent voting when the outcome predictor artifact is
+absent. Simulation history and PDF downloads last for the server session.
+
+To set up a fresh checkout, create `.venv-judge` with Python and install the
+CPU dependencies:
+
+```powershell
+python -m venv .venv-judge
+.\.venv-judge\Scripts\python.exe -m pip install numpy scipy scikit-learn joblib langgraph fastapi uvicorn reportlab
+cd web
+npm ci
+npm run build -- --configLoader runner
+cd ..
+```
+
+The Contract Intelligence Demo reads saved PakLex examples.

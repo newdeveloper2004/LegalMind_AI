@@ -1,0 +1,11 @@
+[project]
+name = "judge-sim"
+version = "0.1.0"
+description = "LegalMind AI Module 2: Judge Simulation and Precedent Retrieval"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["judge_sim*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

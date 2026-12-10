@@ -113,6 +113,28 @@ def law_list(r):
     return [str(x) for x in law] if isinstance(law, list) else ([str(law)] if law else [])
 
 
+def apply_reviewed_outcome(example, metadata, review):
+    """Render scoped decisions in the existing five-section ruling format."""
+    answer = example["messages"][-1]["content"]
+    prefix, separator, _ = answer.rpartition("\n\nVerdict: ")
+    if not separator:
+        raise ValueError(f"Missing verdict section for {metadata['judgment_id']}")
+    if "reasoning" in review:
+        prefix = prefix.split("\n\nReasoning: ", 1)[0] + "\n\nReasoning: " + review["reasoning"]
+    outcomes = review["outcomes"]
+    remedy = " ".join(
+        f"{item['proceeding']} ({item['scope']}), {item['disposition']}: {item['remedy']}"
+        for item in outcomes
+    )
+    answer = f"{prefix}\n\nVerdict: {review['verdict']}\n\nRemedy: {remedy}"
+    example["messages"][-1]["content"] = answer
+    metadata.update(verdict=review["verdict"], outcomes=outcomes)
+    if "remedy_evidence" in review:
+        metadata["remedy_evidence"] = review["remedy_evidence"]
+    user = example["messages"][-2]["content"]
+    metadata["est_tokens"] = int((len(user.split()) + len(answer.split()) + 80) * 1.4)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--rulings", default=os.path.join(OUT, "qa", "rulings_qwen14.jsonl"))
@@ -123,6 +145,14 @@ def main():
     a = ap.parse_args()
     rnd = random.Random(a.seed)
 
+    with open(os.path.join(os.path.dirname(__file__), "judgesim_reviewed_outcomes.json"), encoding="utf-8") as f:
+        reviews = json.load(f)
+    with open(os.path.join(os.path.dirname(__file__), "judgesim_reviewed_training_outcomes.json"), encoding="utf-8") as f:
+        train_reviews = json.load(f)
+    with open(os.path.join(os.path.dirname(__file__), "judgesim_reviewed_validation_outcomes.json"), encoding="utf-8") as f:
+        val_reviews = json.load(f)
+    if val_reviews.keys() & (train_reviews.keys() | reviews.keys()) or reviews.keys() & train_reviews.keys():
+        raise ValueError("Training and held-out annotations share a judgment")
     prompts = {p["prompt_id"]: p for p in R.read_jsonl(a.prompts)}
     kept, dropped = [], Counter()
     for g in R.read_jsonl(a.rulings):
@@ -138,6 +168,12 @@ def main():
         else:
             kept.append({"id": p["source_ids"][0], "split": p["meta"]["phase2_split"], "meta": p["meta"], "r": r})
 
+    if any(k["id"] in reviews and k["split"] != "test" for k in kept):
+        raise ValueError("A reviewed held-out judgment was assigned to a different split")
+    if any(k["id"] in train_reviews and k["split"] != "train" for k in kept):
+        raise ValueError("A reviewed training judgment was assigned to a different split")
+    if any(k["id"] in val_reviews and k["split"] != "val" for k in kept):
+        raise ValueError("A reviewed validation judgment was assigned to a different split")
     # precedent pool: training-split judgments only
     pool = [k for k in kept if k["split"] == "train"]
     pool_idx = {k["id"]: i for i, k in enumerate(pool)}
@@ -181,10 +217,13 @@ def main():
              "verdict": r["verdict"], "rule_verdict": meta.get("rule_verdict"),
              "applicable_law": laws, "precedents": [p["id"] for p in prec], "key_holding": r["key_holding"],
              "est_tokens": int((len(user.split()) + len(answer.split()) + 80) * 1.4)}
+        review = val_reviews.get(k["id"]) or train_reviews.get(k["id"]) or reviews.get(k["id"]) or r.get("reviewed_outcome")
+        if review:
+            apply_reviewed_outcome(ex, m, review)
         f, fm = files[k["split"]]
         f.write(json.dumps(ex, ensure_ascii=False) + "\n")
         fm.write(json.dumps(m, ensure_ascii=False) + "\n")
-        stats[k["split"]][r["verdict"]] += 1
+        stats[k["split"]][m["verdict"]] += 1
     for f, fm in files.values():
         f.close()
         fm.close()

@@ -1,0 +1,146 @@
+{
+  "SCP-2017-0152": {
+    "verdict": "Appeal Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Appeal",
+        "scope": "Connected appeals",
+        "disposition": "Appeal Dismissed",
+        "remedy": "Dismiss the appeals on merits with no order for costs."
+      }
+    ],
+    "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.300_2017.pdf"
+  },
+  "LHC-2019-5231": {
+    "verdict": "Petition Accepted",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Constitutional petition",
+        "disposition": "Petition Accepted",
+        "remedy": "Set aside the order and return the revision for a fresh hearing of both parties, preferably within four months of receipt. Parties to appear on 30 April 2019."
+      }
+    ],
+    "source_url": "https://sys.lhc.gov.pk/appjudgments/2019LHC5231.pdf"
+  },
+  "IHC-2021-66228": {
+    "verdict": "Petition Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Both petitions",
+        "disposition": "Petition Dismissed",
+        "remedy": "Dismiss both as not maintainable."
+      }
+    ],
+    "source_url": "https://mis.ihc.gov.pk/attachments/judgements/109265/1/W.P._No.3732_of_2019_638168230518598590.pdf"
+  },
+  "SCP-2018-0492": {
+    "verdict": "Petition Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Petitions seeking leave",
+        "disposition": "Petition Dismissed",
+        "remedy": "Decline leave and dismiss both on merits."
+      }
+    ],
+    "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.1191_2017.pdf"
+  },
+  "SCP-1999-0314": {
+    "verdict": "Appeal Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Appeal",
+        "scope": "Connected appeals",
+        "disposition": "Appeal Allowed",
+        "remedy": "Set aside the challenged judgments."
+      }
+    ],
+    "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.A.957_2014.pdf"
+  },
+  "SCP-2021-1066": {
+    "verdict": "Bail Cancelled",
+    "outcomes": [
+      {
+        "proceeding": "Bail proceedings",
+        "scope": "Respondents' pre-arrest bail",
+        "disposition": "Bail Cancelled",
+        "remedy": "Set aside the orders below and cancel the respondents' pre-arrest bail."
+      }
+    ],
+    "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.P.L.A.275_2021.pdf"
+  },
+  "IHC-2021-25069": {
+    "verdict": "Appeal Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Appeal",
+        "scope": "Objections to arbitration award",
+        "disposition": "Appeal Allowed",
+        "remedy": "Remand to the Senior Civil Judge Islamabad to decide respondents' objections under sections 30 and 33. No costs."
+      }
+    ],
+    "source_url": "https://mis.ihc.gov.pk/attachments/judgements/106788/1/F.A.O.No.158_of_2019_M.s_Ayan_Enterprises_Vs._Managing_Director%2C_O.G.D.C.L._and_another_637510880271724793.pdf"
+  },
+  "LHC-2020-1514": {
+    "verdict": "Petition Accepted",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Post-arrest bail",
+        "disposition": "Petition Accepted",
+        "remedy": "Grant bail on Rs. 1 million with two equal sureties to the trial court's satisfaction. Direct an expedited trial."
+      }
+    ],
+    "source_url": "https://sys.lhc.gov.pk/appjudgments/2020LHC1514.pdf"
+  },
+  "IHC-2021-30460": {
+    "verdict": "Petition Accepted",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Bail petition",
+        "disposition": "Petition Accepted",
+        "remedy": "Grant bail on Rs. 50,000 with one equal surety to the trial court's satisfaction."
+      }
+    ],
+    "source_url": "https://mis.ihc.gov.pk/attachments/judgements/129104/2/Criminal_Misc._336-B_of_2021%2C_BAA%2C_489-F%2C_Allowed_637568423862902437.pdf"
+  },
+  "IHC-2019-0732": {
+    "verdict": "Appeal Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Appeal",
+        "scope": "Respondent 4's appeal",
+        "disposition": "Appeal Allowed",
+        "remedy": "Set aside the challenged order and return respondent 4's appeal to respondent 1 for a fresh decision."
+      }
+    ],
+    "source_url": "https://mis.ihc.gov.pk/attachments/judgements/Civil_Appeal_02_2018_636840385357807770.pdf"
+  },
+  "LHC-2025-7261": {
+    "verdict": "Appeal Partly Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Appeal",
+        "scope": "Audit Oversight Board proceedings",
+        "disposition": "Appeal Partly Allowed",
+        "remedy": "Set aside the order. The Chairman must appoint a fresh committee excluding the original decision-makers, give notice and a fair hearing, and decide the representation with reasons."
+      }
+    ],
+    "source_url": "https://sys.lhc.gov.pk/appjudgments/2025LHC7261.pdf"
+  },
+  "IHC-2018-10305": {
+    "verdict": "Petition Accepted",
+    "outcomes": [
+      {
+        "proceeding": "Petition",
+        "scope": "Bail petition",
+        "disposition": "Petition Accepted",
+        "remedy": "Grant bail on Rs. 20 million with one equal surety to the satisfaction of the Additional Registrar (Judicial)."
+      }
+    ],
+    "source_url": "https://mis.ihc.gov.pk/attachments/judgements/WP-4657-2016_________________________637169314545397369.pdf"
+  }
+}
