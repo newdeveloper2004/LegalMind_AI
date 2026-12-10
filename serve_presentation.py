@@ -25,7 +25,12 @@ def main() -> None:
     model.add_argument("--step900", metavar="URL", help="Connect to a step-900 llama.cpp endpoint and prompt for its key")
     parser.add_argument("--compact-rulings", action="store_true", help="Use shorter evidence excerpts for CPU inference")
     parser.add_argument("--grounded-rulings", action="store_true", help="Require a five-section JSON ruling on llama.cpp")
+    parser.add_argument("--legalmind-format", action="store_true",
+                        help="Use the LegalMind app's judge (application/legalmind_rag): its law and precedent "
+                             "retrieval and the exact training prompt. Needs --model-base-url.")
     args = parser.parse_args()
+    if args.legalmind_format and not args.model_base_url:
+        parser.error("--legalmind-format needs --model-base-url (the LegalMind model server, ending in /v1).")
     if not (WEB / "index.html").is_file():
         parser.error("Build the web app before starting the presentation server.")
 
@@ -106,6 +111,11 @@ def main() -> None:
         pipeline.judge.statute_words = 65
         pipeline.judge.max_tokens = 650
     pipeline.judge.grounded_rulings = bool(args.grounded_rulings or args.step900)
+    if args.legalmind_format:
+        from judge_sim.legalmind_bridge import LegalMindPipeline
+
+        pipeline = LegalMindPipeline(pipeline, model_url, model_key, model=model_name)
+        print(f"Judge: {pipeline.judge.backend_name}", flush=True)
     app = FastAPI(title="LegalMind Presentation")
     app.include_router(create_router(pipeline_factory=lambda: pipeline), prefix="/api/v1")
     app.mount("/", StaticFiles(directory=WEB, html=True))

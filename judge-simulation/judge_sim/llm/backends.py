@@ -59,7 +59,9 @@ class OpenAICompatLLM(LLMBackend):
         try:
             return self._chat(
                 system, user, max_tokens, 0.1,
-                response_format={"type": "json_object", "schema": schema},
+                # OpenAI-standard structured output: enforced by both llama.cpp and vLLM
+                # (the llama.cpp-only {"type": "json_object", "schema": ...} form is ignored by vLLM)
+                response_format={"type": "json_schema", "json_schema": {"name": "ruling", "schema": schema}},
                 repeat_penalty=1.12,
                 repeat_last_n=128,
             )

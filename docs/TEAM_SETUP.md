@@ -124,6 +124,43 @@ tokenizer.json
 
 The CUDA deployment loads a quantized Llama 3 8B Instruct GGUF base and applies the step-900 LoRA. The base model, adapter, Modal credentials and prebuilt indexes are managed separately from the Git checkout.
 
+## 3b. LegalMind format (recommended with the fine-tuned model)
+
+`--legalmind-format` runs Judge Simulation through the LegalMind app's judge (`application/legalmind_rag`). The UI, history and PDF export stay the same. The model was fine-tuned and evaluated on this judge's format; `judge-simulation/judge_sim/legalmind_bridge.py` connects it to this UI.
+
+| Part | What it does |
+| --- | --- |
+| Law | Provisions named in the facts, the core-law topic map, then a reranked statute and Constitution search. No hard-coded case patterns. |
+| Precedents | Reranked judgment search with key-holding cards. |
+| Prompt | The training format: `CASE FACTS` / `PRECEDENTS (retrieved)` / `RELEVANT LAW` / `Write the ruling.` |
+| Output | The five trained sections and one of the nine trained verdict labels. |
+| Checks | Any check that fails triggers up to two regenerations, then the citation audit shows **Needs review** and lists the problem. Section numbers must have been supplied, and each must belong to the Act and province it is cited with. All five sections must be present. The verdict must agree with the remedy. A court the facts never name is replaced with "the court". |
+
+Setup, from the repository root:
+
+1. Install the extra packages: `.\.venv-judge\Scripts\python.exe -m pip install -r application/requirements-app.txt`.
+2. Download the LegalMind search indexes and models into `application/`: `.\.venv-judge\Scripts\python.exe application/setup_app.py`. This needs about 3.4 GB. Copying or linking an existing `application/output/rag` and `application/models` also works.
+3. Start a model server that serves the adapter as `legalmind`. Use `notebooks/legalmind_server_kaggle.ipynb` on Kaggle, which also serves the reranker at `/rerank`, or any OpenAI-compatible endpoint. Then launch:
+
+```powershell
+$env:JUDGESIM_LLM_API_KEY = Read-Host -MaskInput "Model API key"
+$env:JUDGESIM_LLM_MODEL = "legalmind"
+.\.venv-judge\Scripts\python.exe serve_presentation.py --model-base-url https://YOUR-ENDPOINT/v1 --legalmind-format
+```
+
+The backend label reads `openai-compatible:legalmind · LegalMind format`. A ruling takes about 25–45 seconds. The first one or two are slower while the reranker warms up.
+
+Spot check on 10 December 2026, five new cases:
+- **Bail (PPC 379 / CrPC 497):** correct verdict.
+- **Murder appeal on weak evidence:** correct verdict (acquitted).
+- **Illegal dispossession:** correct verdict, but some reasoning was copied from a precedent.
+- **Eviction for unpaid rent:** correct verdict. Law flagged **Needs review**, because provincial Acts such as the Punjab Rented Premises Act 2009 are not in the federal statute corpus yet.
+- **Khula:** debatable verdict (sent back with directions).
+
+Saad's original modes (`--step900`, `--grounded-rulings`, rule mode) are unchanged.
+
+`judge_sim/llm/backends.py` now sends structured-output requests as the OpenAI-standard `{"type": "json_schema", ...}`. Both llama.cpp and vLLM enforce this form, so `--grounded-rulings` also works against the vLLM Kaggle server.
+
 ## 4. Verify the website and API
 
 In Judge Simulation, use the two buttons below, then click **Simulate ruling** for each. Check the live backend label, all five ruling headings, applicable law above related judgments, citation audit, and the **Download PDF** link.
