@@ -161,6 +161,16 @@ Saad's original modes (`--step900`, `--grounded-rulings`, rule mode) are unchang
 
 `judge_sim/llm/backends.py` now sends structured-output requests as the OpenAI-standard `{"type": "json_schema", ...}`. Both llama.cpp and vLLM enforce this form, so `--grounded-rulings` also works against the vLLM Kaggle server.
 
+## 3c. Contract Intelligence on the website (Areeb's module)
+
+The **Contracts** tab shows Areeb's `contract_intel` dashboard. It includes upload (PDF, DOCX or TXT), recent reviews, the risk score, Critical/Warning/Safe filters, clause details with rule reasons, citations and safer wording, and the document viewer. `serve_presentation.py` mounts that module's FastAPI app (API and dashboard) on the same server at `/contract-intel/`. No model server is needed: the rules, statute lookup and clause typing run locally.
+
+- Install its extra packages in the website environment. Torch, Transformers and FastAPI are already installed from section 1: `.\.venv-judge\Scripts\python.exe -m pip install pymupdf rank_bm25 pandas python-multipart "xgboost>=2.1,<4" "shap>=0.46,<1"`.
+- Jobs are stored in `contract_intel/data/website.sqlite3`, separate from the module's own workspace. Uploaded files stay on the machine and are ignored by Git.
+- The dashboard now uses relative paths (`ui/app.js`, plus an `API_BASE` taken from the page URL). The same files therefore work at `/` with `contract_intel/start_presentation.bat`, and at `/contract-intel/` inside the website.
+- The LegalBERT clause model (`contract_intel/models/legalbert_clause_final/`) is not in Git; get it from Areeb. Without it, clause types come from headings, and the health check reports `clause_model_available: false`.
+- Check: upload `contract_intel/contracts/presentation_samples/08_personal_loan_agreement_peshawar.txt`. Expected result on 11 December 2026: risk score 45, with 2 Critical clauses (sale of the security without court, TPA s.67; waiver of legal proceedings, Contract Act s.28) and 2 Warning clauses (monthly interest; late-payment penalty, s.74).
+
 ## 4. Verify the website and API
 
 In Judge Simulation, use the two buttons below, then click **Simulate ruling** for each. Check the live backend label, all five ruling headings, applicable law above related judgments, citation audit, and the **Download PDF** link.

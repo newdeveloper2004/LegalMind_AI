@@ -118,8 +118,31 @@ def main() -> None:
         print(f"Judge: {pipeline.judge.backend_name}", flush=True)
     app = FastAPI(title="LegalMind Presentation")
     app.include_router(create_router(pipeline_factory=lambda: pipeline), prefix="/api/v1")
+    mount_contract_intel(app)
     app.mount("/", StaticFiles(directory=WEB, html=True))
     uvicorn.run(app, host="127.0.0.1", port=args.port)
+
+
+CONTRACT_INTEL = ROOT / "contract_intel"
+
+
+def mount_contract_intel(app) -> None:
+    """Serve Areeb's Contract Intelligence app (contract_intel/api/main.py: API + dashboard) on the same origin at
+    /contract-intel/. The website's Contracts tab shows that dashboard unchanged."""
+    import importlib.util
+
+    # a separate SQLite file, so the website does not mix its jobs with the module's own CLI/dashboard workspace
+    os.environ.setdefault("CONTRACT_INTEL_DB_PATH", str(CONTRACT_INTEL / "data" / "website.sqlite3"))
+    (CONTRACT_INTEL / "data").mkdir(exist_ok=True)
+    try:
+        spec = importlib.util.spec_from_file_location("contract_intel_api", CONTRACT_INTEL / "api" / "main.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+    except Exception as exc:  # missing packages: the rest of the website still runs
+        print(f"Contract Intelligence is unavailable ({exc}). Install contract_intel/requirements.txt.", flush=True)
+        return
+    app.mount("/contract-intel", module.app)
+    print("Contract Intelligence: /contract-intel/", flush=True)
 
 
 if __name__ == "__main__":

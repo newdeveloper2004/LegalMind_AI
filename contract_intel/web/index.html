@@ -9,15 +9,16 @@
       content="A private, local-first contract review workspace."
     >
     <title>LegalMind | Contract Intelligence</title>
-    <link rel="stylesheet" href="/ui/styles.css">
-    <script src="/ui/app.js" defer></script>
+    <!-- relative paths: works at / (own server) and at /contract-intel/ (inside the LegalMind website) -->
+    <link rel="stylesheet" href="ui/styles.css">
+    <script src="ui/app.js" defer></script>
   </head>
   <body>
     <div class="ambient ambient-a" aria-hidden="true"></div>
     <div class="ambient ambient-b" aria-hidden="true"></div>
 
     <header class="topbar">
-      <a class="brand" href="/" aria-label="LegalMind home">
+      <a class="brand" href="./" aria-label="LegalMind home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 42 42" fill="none">
             <path d="M21 3.5 36 12v17L21 37.5 6 29V12l15-8.5Z" stroke="currentColor" stroke-width="1.5"/>
