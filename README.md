@@ -2,6 +2,9 @@
 
 ## Start here for the LegalMind presentation
 
+**`fahad` branch:** this version combines Saad's website and Judge Simulation, Areeb's Contract Intelligence module
+and the fine-tuned model. See [PROJECT_GUIDE.md](PROJECT_GUIDE.md) for how everything is arranged and how to run it.
+
 The `Saad` branch includes the three-module website, JudgeSim API, reviewed JudgeSim datasets, and the step-900 inference deployment. Follow the [team setup and run guide](docs/TEAM_SETUP.md) to launch on Windows, macOS, or Linux, install Sentence-BERT, or connect the Llama service. The [LegalMind App section](#run-the-legalmind-app) below covers the separate application under `application/`.
 
 ## What is PakLex
