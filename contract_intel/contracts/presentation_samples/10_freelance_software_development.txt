@@ -1,0 +1,33 @@
+SOFTWARE DEVELOPMENT SERVICES AGREEMENT
+
+This agreement is made at Karachi on 18th October 2025 between:
+
+Zaitoon Online Store (a sole proprietorship of Mr. Adeel Shaikh), Clifton Block 5, Karachi ("the Client"),
+
+AND
+
+Mr. Hassan Raza son of Raza Abbas, freelance developer, resident of North Nazimabad, Karachi ("the Developer").
+
+1. SERVICES: The Developer shall build an online shopping website with product listing, cart, cash-on-delivery and JazzCash payment options, and an admin panel, as described in the attached scope document.
+
+2. TIMELINE: The website shall be delivered within 60 days of this agreement, in three milestones: design (20 days), development (30 days), testing and launch (10 days).
+
+3. FEE: The total fee is Rs. 450,000, payable 30% in advance, 40% on completion of development and 30% on launch.
+
+4. CHANGES: Any work outside the scope document shall be charged separately at Rs. 3,000 per hour, after written approval by the Client.
+
+5. DELAY: For every day of delay in delivery, Rs. 5,000 shall be deducted from the fee, up to a maximum of Rs. 100,000, unless the delay is caused by the Client.
+
+6. OWNERSHIP: On payment of the full fee, the Client shall own the website and its source code. The Developer may show screenshots of the website in his portfolio.
+
+7. WARRANTY: The Developer shall fix any bugs reported within 60 days of launch free of charge.
+
+8. CONFIDENTIALITY: The Developer shall keep the Client's customer data and business information confidential.
+
+9. TAX: The Client shall deduct withholding tax as required by law.
+
+10. TERMINATION: Either party may terminate this agreement with 15 days' written notice. The Developer shall be paid for work completed up to the date of termination.
+
+11. DISPUTES: The parties shall first try to settle disputes through negotiation, failing which the dispute shall go to arbitration in Karachi under the Arbitration Act 1940.
+
+Client: ____________          Developer: ____________

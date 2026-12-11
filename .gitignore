@@ -1,10 +1,30 @@
 # Python environment and caches
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
 *.egg-info/
 *.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
 .claude/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Local logs and temporary files
+*.log
+*.tmp
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
 
 # Raw / intermediate scraping files: too large for GitHub (100 MB per file), kept locally.
 # The cleaned judgments are published compressed as output/court_judgments/cleaned_judgments.jsonl.gz
