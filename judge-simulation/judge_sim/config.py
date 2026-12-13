@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, field
+from pathlib import Path
 
 
 def _env(name: str, default: str) -> str:
@@ -14,6 +15,9 @@ class Settings:
     # --- corpus / index
     data_dir: str = field(default_factory=lambda: _env("DATA_DIR", "data/judgments"))
     index_dir: str = field(default_factory=lambda: _env("INDEX_DIR", "artifacts/index"))
+    constitution_path: str = field(default_factory=lambda: _env(
+        "CONSTITUTION_PATH", str(Path(__file__).resolve().parents[2] / "output/constitution/constitution_articles.csv"),
+    ))
     chunk_words: int = field(default_factory=lambda: int(_env("CHUNK_WORDS", "220")))
     chunk_overlap: int = field(default_factory=lambda: int(_env("CHUNK_OVERLAP", "40")))
 

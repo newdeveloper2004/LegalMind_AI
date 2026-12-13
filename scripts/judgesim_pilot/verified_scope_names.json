@@ -1,0 +1,287 @@
+{
+  "SCP-2018-0492": {
+    "All connected petitions for leave": {
+      "members": [
+        [
+          "Securities & Exchange Commission of Pakistan",
+          "SECP"
+        ]
+      ],
+      "source_evidence": [
+        "ore High Court, Lahore in Writ Petitions No.23034, 15864 and 21910 of 2009 Securities & Exchange Commission of Pakistan, Karachi (in all cases) Petitioner(s) versus M/s East West Insurance Company thr: its GM & others (in CP 1191"
+      ],
+      "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.1191_2017.pdf"
+    }
+  },
+  "SCP-2019-0551": {
+    "All petitions for leave": {
+      "members": [
+        [
+          "Tanveer Musharraf",
+          "Tanvir Musharraf"
+        ],
+        [
+          "Shaukat Ali"
+        ]
+      ],
+      "source_evidence": [
+        "war High Court, Peshawar in Writ Petitions No. 1712-P and 1585-P of 2018). Tanveer Musharraf. Petitioner (in CP.2297/18) Shaukat Ali. Petitioner (in CP.2298/18) versus Government of Khyber Pakhtunkhwa t",
+        " 1712-P and 1585-P of 2018). Tanveer Musharraf. Petitioner (in CP.2297/18) Shaukat Ali. Petitioner (in CP.2298/18) versus Government of Khyber Pakhtunkhwa through Chief Secretary, Civil Secretaria"
+      ],
+      "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#C.P.L.A.2297_2018.pdf"
+    }
+  },
+  "LHC-2019-3161": {
+    "tenant / 176923/2018": {
+      "members": [
+        [
+          "Muhammad Aslam"
+        ]
+      ],
+      "source_evidence": [
+        "RE JUDICIAL DEPARTMENT. Case No. W.P.No.182544/2018 Muhammad Ismail Versus Muhammad Aslam etc JUDGMENT Date of hearing 12.9.2019. Petitioner by Hafiz Asif Mehmood Butt, Advocate. Respondent by Ch. Ab"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2019LHC3161.pdf"
+    },
+    "landlord / 182544/2018": {
+      "members": [
+        [
+          "Muhammad Ismail"
+        ]
+      ],
+      "source_evidence": [
+        " LAHORE HIGH COURT LAHORE JUDICIAL DEPARTMENT. Case No. W.P.No.182544/2018 Muhammad Ismail Versus Muhammad Aslam etc JUDGMENT Date of hearing 12.9.2019. Petitioner by Hafiz Asif Mehmood Butt, Advocate"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2019LHC3161.pdf"
+    }
+  },
+  "LHC-2020-1514": {
+    "Applicant's post-arrest bail": {
+      "members": [
+        [
+          "Younas Hassan"
+        ]
+      ],
+      "source_evidence": [
+        "WALPUR BENCH BAHAWALPUR JUDICIAL DEPARTMENT Crl. Misc. No. 1218-B/2020/BWP Younas Hassan The State and another. S.No. of order/ proceeding Date of order/ proceeding. Order with signatures of Judge, "
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2020LHC1514.pdf"
+    }
+  },
+  "LHC-2022-6969": {
+    "Abdul Aziz": {
+      "members": [
+        [
+          "Abdul Aziz"
+        ]
+      ],
+      "source_evidence": [
+        "ARTMENT) Murder Reference No.47 of 2018. CRIMINAL APPEAL No.547-J of 2018. Abdul Aziz vs The State CRIMINAL APPEAL No.551-J/2018. Muhammad Ahmad vs The State CRIMINAL APPEAL No.546-J/2018. Abdul "
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6969.pdf"
+    },
+    "Muhammad Ahmad": {
+      "members": [
+        [
+          "Muhammad Ahmad"
+        ]
+      ],
+      "source_evidence": [
+        "L No.547-J of 2018. Abdul Aziz vs The State CRIMINAL APPEAL No.551-J/2018. Muhammad Ahmad vs The State CRIMINAL APPEAL No.546-J/2018. Abdul Rasheed vs The State JUDGMENT DATE OF HEARING: 08.09.2022 A"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6969.pdf"
+    },
+    "Abdul Rasheed": {
+      "members": [
+        [
+          "Abdul Rasheed"
+        ]
+      ],
+      "source_evidence": [
+        " No.551-J/2018. Muhammad Ahmad vs The State CRIMINAL APPEAL No.546-J/2018. Abdul Rasheed vs The State JUDGMENT DATE OF HEARING: 08.09.2022 APPELLANT BY: Malik Muhammad Saleem, advocate STATE BY: Mr."
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6969.pdf"
+    }
+  },
+  "LHC-2022-9795": {
+    "Respondent 1's departmental appeal returned for decision": {
+      "members": [
+        [
+          "Javed Aslam"
+        ]
+      ],
+      "source_evidence": [
+        "ID AZIZ SHEIKH, J. LAHORE DEVELOPMENT AUTHORITY, LAHORE--Petitioner versus JAVED ASLAM and others--Respondents W.P. No. 62929 of 2017, decided on 27.1.2022. Lahore Development Authority (Appointme"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC9795.pdf"
+    }
+  },
+  "LHC-2023-5972": {
+    "All appeals": {
+      "members": [
+        [
+          "Usama Bin Maalik"
+        ],
+        [
+          "Awais Ahmad Brar"
+        ],
+        [
+          "Kamran Ahmad Dev"
+        ]
+      ],
+      "source_evidence": [
+        "DGMENT SHEET IN THE LAHORE HIGH COURT, LAHORE JUDICIAL DEPARTMENT JUDGMENT Usama Bin Maalik Federal Public Service Commission through its Chairman etc. Ch. Muhammad Iqbal, J:- Through this single judgm",
+        "titive Examination falling the year 2020. The appellants Usama Bin Maalik, Awais Ahmad Brar and Kamran Ahmad Dev participated in the examination, passed the test and interview, physical and psychologic",
+        "lling the year 2020. The appellants Usama Bin Maalik, Awais Ahmad Brar and Kamran Ahmad Dev participated in the examination, passed the test and interview, physical and psychological as well as viva vo"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2023LHC5972.pdf"
+    }
+  },
+  "LHC-2024-3436": {
+    "lead appeal": {
+      "members": [
+        [
+          "Punjab Highway Department"
+        ]
+      ],
+      "source_evidence": [
+        "38 JUDGMENT SHEET IN THE LAHORE HIGH COURT, LAHORE JUDICIAL DEPARTMENT The Punjab Highway Department and others Sh. Abdur Razzaq & Company (Pvt) Ltd. J U D G M E N T Date of hearing 30.05.2024 Appellants by Wah"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2024LHC3436.pdf"
+    },
+    "connected FAO 390": {
+      "members": [
+        [
+          "Abdur Razzaq & Company"
+        ]
+      ],
+      "source_evidence": [
+        "T, LAHORE JUDICIAL DEPARTMENT The Punjab Highway Department and others Sh. Abdur Razzaq & Company (Pvt) Ltd. J U D G M E N T Date of hearing 30.05.2024 Appellants by Waheed Alam, Asst. Advocate General. Resp"
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2024LHC3436.pdf"
+    }
+  },
+  "LHC-2025-7261": {
+    "Petitioner's representation before a fresh committee": {
+      "members": [
+        [
+          "Aamer Associates"
+        ]
+      ],
+      "source_evidence": [
+        " HIGH COURT LAHORE JUDICIAL DEPARTMENT Commercial Appeal No. 54892 of 2024 Aamer Associates etc. Audit Oversight Board etc. Date of hearing 18-09-2025 Appellants by: • Mr. Arslan Fazil, Advocate. • Mr."
+      ],
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2025LHC7261.pdf"
+    }
+  },
+  "IHC-2018-10305": {
+    "Applicant's bail": {
+      "members": [
+        [
+          "Muhammad Iqbal"
+        ]
+      ],
+      "source_evidence": [
+        "HC]D/C-121 JUDGMENT SHEET ISLAMABAD HIGH COURT ISLAMABAD W.P. No.4657l2016 MUHAMMAD IQBAL VERSUS THE STATE, ETC Petitioner by M/s. Makhdoom Ali Khan & Umair Maieed Malik, Advocates. Respondents by Sa"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/WP-4657-2016_________________________637169314545397369.pdf"
+    }
+  },
+  "IHC-2021-66228": {
+    "Masood Alam Niazi's petition": {
+      "members": [
+        [
+          "Masood Alam Niazi"
+        ]
+      ],
+      "source_evidence": [
+        "HE ISLAMABAD HIGH COURT, ISLAMABAD JUDICIAL DEPARTMENT W.P.No.3732 of 2019 Masood Alam Niazi Versus Secretary, Ministry of Industries and Production and another Dates of Hearing: 12.08.2021, 20.10.2021,"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/109265/1/W.P._No.3732_of_2019_638168230518598590.pdf"
+    },
+    "Ziaullah Khan Warsi's petition": {
+      "members": [
+        [
+          "Ziaullah Khan Warsi"
+        ]
+      ],
+      "source_evidence": [
+        " to release his salary. Through writ petition No.290/2020, the petitioner, Ziaullah Khan Warsi, seeks a direction to USCP to permit him to join his duties. Furthermore, the said petitioner also seeks a di"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/109265/1/W.P._No.3732_of_2019_638168230518598590.pdf"
+    }
+  },
+  "IHC-2021-30460": {
+    "Applicant's bail": {
+      "members": [
+        [
+          "Sajjad Hussain Shah"
+        ]
+      ],
+      "source_evidence": [
+        "ORDER SHEET. ISLAMABAD HIGH COURT, ISLAMABAD. JUDICIAL DEPARTMENT. Sajjad Hussain Shah Versus The State and another S.No. of order/ proceeding Date of order/ proceeding Order with signature of Jud"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/129104/2/Criminal_Misc._336-B_of_2021%2C_BAA%2C_489-F%2C_Allowed_637568423862902437.pdf"
+    }
+  },
+  "IHC-2022-98768": {
+    "Naseer's separate drug conviction": {
+      "members": [
+        [
+          "Naseer Ahmad"
+        ]
+      ],
+      "source_evidence": [
+        "Ishaq Khan, J.: By this common judgment we decide the captioned 5 appeals. Naseer Ahmad is the appellant in criminal appeal no. 14/2022 and in jail appeal no. 30/2022. Afaq Ali is the appellant in "
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/140061/1/Cr_App_14-22-Naseer_637985834684172017.pdf"
+    },
+    "Afaq's separate drug conviction": {
+      "members": [
+        [
+          "Afaq Ali"
+        ]
+      ],
+      "source_evidence": [
+        "D HIGH COURT, ISLAMABAD JUDICIAL DEPARTMENT Criminal Appeal No. 09 of 2022 Afaq Ali Versus The State Criminal Appeal No. 14 of 2022 Naseer Ahmed Versus The State Jail Appeal No. 30 of 2022 Nase"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/140061/1/Cr_App_14-22-Naseer_637985834684172017.pdf"
+    },
+    "Noor-ud-din's separate drug conviction": {
+      "members": [
+        [
+          "Noor-ud-din Afridi"
+        ]
+      ],
+      "source_evidence": [
+        "e appellant in criminal appeal no. 09/2022 and in jail appeal no. 32/2022. Noor-ud-din Afridi is the appellant in jail appeal no. 31/2022. The three appellants were convicted in case FIR no.129/2020 date"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/140061/1/Cr_App_14-22-Naseer_637985834684172017.pdf"
+    }
+  },
+  "IHC-2023-148247": {
+    "Petitioners' request to produce the proceedings record": {
+      "members": [
+        [
+          "Raja Umar Khalid",
+          "Raja Omar Khalid"
+        ]
+      ],
+      "source_evidence": [
+        "THE ISLAMABAD HIGH COURT, ISLAMABAD JUDICIAL DEPARTMENT C.R.No.152 of 2023 Raja Umar Khalid and others Versus Raja Adnan Mehmood and others Date of Hearing: 16.11.2023 Petitioner by: Mr. Kashif Ahmad K"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/167859/1/C.R.No.152_of_2023_Raja_Umar_Khalid_and_others_Vs._Raja_Adnan_Mehmood_and_others_(FINAL_PRINT)_638360736702094927.pdf"
+    },
+    "Respondent 1's right to cross-examine DW.1": {
+      "members": [
+        [
+          "Raja Adnan Mehmood"
+        ]
+      ],
+      "source_evidence": [
+        " JUDICIAL DEPARTMENT C.R.No.152 of 2023 Raja Umar Khalid and others Versus Raja Adnan Mehmood and others Date of Hearing: 16.11.2023 Petitioner by: Mr. Kashif Ahmad Khan, Advocate. Respondent by: Mr. Abd"
+      ],
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/167859/1/C.R.No.152_of_2023_Raja_Umar_Khalid_and_others_Vs._Raja_Adnan_Mehmood_and_others_(FINAL_PRINT)_638360736702094927.pdf"
+    }
+  }
+}

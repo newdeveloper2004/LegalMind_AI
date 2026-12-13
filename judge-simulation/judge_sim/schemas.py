@@ -93,6 +93,7 @@ class CaseInput(BaseModel):
     facts: str = Field(..., min_length=20, description="Plain-English description of the case facts")
     legal_area: str = Field("", description="e.g. Commercial, Civil, Constitutional, Family, Rent")
     jurisdiction: str = Field("", description="e.g. Federal, Punjab, Sindh")
+    as_of_year: int | None = Field(None, ge=1800, le=2100, description="Year for filtering newer enactments")
     plaintiff: str = ""
     respondent: str = ""
     top_k: int = Field(5, ge=1, le=10)
@@ -108,7 +109,11 @@ class Precedent(BaseModel):
     year: Optional[int]
     court: str
     citation: str
+    issue: str = ""
+    posture: str = ""
+    authority: str = ""
     key_holding: str
+    remedy_granted: str = ""
     excerpt: str = Field("", description="Most relevant passage, shown when the card is expanded")
     outcome: Outcome = Outcome.UNKNOWN
     verdict_raw: str = ""
@@ -124,6 +129,7 @@ class StatuteRef(BaseModel):
     label: str
     text: str
     source_url: str = ""
+    excerpt: str = ""
 
 
 class OutcomePrediction(BaseModel):
@@ -136,6 +142,55 @@ class OutcomePrediction(BaseModel):
     explanation: str = ""
 
 
+class DispositionVerdict(str, Enum):
+    ALLOWED = "Allowed"
+    DISMISSED = "Dismissed"
+    PARTLY_ALLOWED = "Partly allowed"
+    REMANDED = "Remanded"
+    BAIL_GRANTED = "Bail granted"
+    BAIL_REFUSED = "Bail refused"
+    BAIL_CANCELLED = "Bail cancelled"
+    ACQUITTED = "Acquitted"
+    CONVICTED = "Convicted"
+    MODIFIED = "Order modified"
+    DIRECTIONS = "Disposed with directions"
+    INSUFFICIENT = "Insufficient evidence"
+
+
+class OrderChange(BaseModel):
+    """One change to an earlier order and any part expressly preserved."""
+
+    order: str = Field(min_length=1, max_length=140)
+    change: str = Field(min_length=1, max_length=220)
+    preserved: str = Field(default="", max_length=160)
+
+
+class Disposition(BaseModel):
+    """One decision on a claim, proceeding or party and the corresponding operative terms."""
+
+    scope: str = Field(min_length=1, max_length=160)
+    current_request: str = Field(default="", max_length=240)
+    verdict: DispositionVerdict
+    remedy: str = Field(min_length=1, max_length=360)
+    remand_to: str = Field(default="", max_length=160)
+    deadline: str = Field(default="", max_length=100)
+    conditions: list[str] = Field(default_factory=list, max_length=5)
+    order_changes: list[OrderChange] = Field(default_factory=list, max_length=3)
+
+    def remedy_text(self) -> str:
+        parts = [self.remedy]
+        if self.remand_to:
+            parts.append(f"Remand to {self.remand_to.rstrip('.')}.")
+        if self.deadline:
+            parts.append(f"Deadline: {self.deadline.rstrip('.')}.")
+        parts.extend(condition.rstrip(".") + "." for condition in self.conditions)
+        for item in self.order_changes:
+            parts.append(f"{item.order.rstrip('.')}: {item.change.rstrip('.')}.")
+            if item.preserved:
+                parts.append(f"Preserved: {item.preserved.rstrip('.')}.")
+        return " ".join(parts)
+
+
 class Ruling(BaseModel):
     """FE-4 / FR2.4: structured ruling."""
 
@@ -144,6 +199,7 @@ class Ruling(BaseModel):
     legal_reasoning: str
     verdict: str
     remedy: str
+    dispositions: list[Disposition] = Field(default_factory=list)
     cited_precedents: list[str] = Field(default_factory=list, description="doc_ids of precedents cited")
     cited_statutes: list[str] = Field(default_factory=list, description="section_ids of statutes cited")
     generated_by: str = ""

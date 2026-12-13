@@ -1,0 +1,72 @@
+[
+  {
+    "id": "limited",
+    "label": "Only one consignment delivered",
+    "facts": "Under section 55(1) of the Sale of Goods Act 1930 the seller claims payment for two separate consignments. The buyer accepted the first, ownership passed and its price is overdue and wrongfully unpaid. The second was never delivered, title never passed, and its price is not yet due. The seller asks for both prices.",
+    "legal_area": "Contract Law",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "witness",
+    "label": "No evidence after witnesses heard",
+    "facts": "The accused applies for acquittal under section 265K of the Code of Criminal Procedure 1898 in the Sessions Court. The sole eyewitness testified that the accused was not present. No other evidence links him to the offence. After hearing the prosecutor and the accused, the court finds that there is no probability of conviction of any offence.",
+    "legal_area": "Criminal Law",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "timebar",
+    "label": "Late revision petition",
+    "facts": "The applicant files a civil revision after the prescribed period of limitation expired. The applicant admits all dates and asks the court to hear the revision. No extension, exclusion or condonation is sought and no saving provision applies. The sole issue is dismissal for limitation under section 3 of the Limitation Act 1908.",
+    "legal_area": "Civil Law",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "latecivil",
+    "label": "Late appeal over unpaid rent",
+    "facts": "The appellant filed a civil appeal against a decree for rent after the prescribed limitation period had expired. The dates are admitted. No application for condonation was filed and no exclusion, extension or sufficient cause is asserted. The respondent relies on section 3 of the Limitation Act 1908. The only issue is whether this time-barred appeal can proceed.",
+    "legal_area": "Civil Law",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "delay",
+    "label": "Appeal filed too late",
+    "legal_area": "Civil Law",
+    "facts": "The appellant filed a civil appeal after the prescribed limitation period had expired. The dates are admitted. No application for condonation was filed and no exclusion, extension or sufficient cause is asserted. The respondent relies on section 3 of the Limitation Act 1908. The only issue is whether this time-barred appeal can proceed.",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "acquit",
+    "label": "No probability of conviction",
+    "legal_area": "Criminal Law",
+    "facts": "The accused applies for acquittal under section 249-A of the Code of Criminal Procedure 1898 before the trial Magistrate. The Magistrate has heard the prosecutor and the accused. The prosecution concedes that the charge is groundless and the admitted record shows no probability of conviction for any offence. The application is ready for decision.",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "bailable",
+    "legal_area": "Criminal Law",
+    "facts": "Amina applies for bail under section 496 of the Code of Criminal Procedure 1898. She is in custody on a single charge which both sides agree is bailable. She is ready to furnish the required bail bond. There is no other charge or detention order.",
+    "jurisdiction": "Punjab",
+    "label": "Bail for Amina"
+  },
+  {
+    "id": "remand",
+    "legal_area": "Civil Law",
+    "facts": "The plaintiff appeals under Order XLI rule 23 of the Code of Civil Procedure 1908. The trial court dismissed the entire suit solely on a preliminary issue of limitation. The appellate court has reversed that finding. No evidence on the merits was taken and the material facts are disputed. The plaintiff seeks remand to the trial court to record evidence and decide the merits.",
+    "jurisdiction": "Punjab",
+    "label": "Remand after limitation ruling"
+  },
+  {
+    "id": "cotton",
+    "label": "Cotton and linen orders",
+    "facts": "Under section 55(1) of the Sale of Goods Act 1930 the seller claims payment for two separate consignments of fabric. The buyer accepted the cotton, ownership passed and its price is overdue and wrongfully unpaid. The linen was never delivered, title never passed, and its price is not yet due. The seller asks for both prices.",
+    "legal_area": "Contract Law",
+    "jurisdiction": "Punjab"
+  },
+  {
+    "id": "missing",
+    "label": "Evidence check · Missing payment terms",
+    "facts": "A seller claims the price of industrial pumps from a buyer under section 55 of the Sale of Goods Act 1930. The parties have provided only an unsigned quotation. No delivery records, sales agreement or invoices have been produced. The buyer denies the claim.",
+    "legal_area": "Contract Law",
+    "jurisdiction": "Punjab"
+  }
+]

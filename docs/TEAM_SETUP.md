@@ -69,7 +69,7 @@ judge-simulation/artifacts/
   checkpoint-900/                       # optional inference deployment input
 ```
 
-Restart the launcher and inspect [JudgeSim health](http://127.0.0.1:4184/api/v1/judge-simulation/health). Expect `retrieval_embedder: "sbert"`, 8,563 judgments, 155,220 chunks and 26,114 statute sections. An absent or unreadable SBERT index triggers a TF-IDF fallback and a corresponding startup message. An explicit `--index <directory>` selects exactly that directory and surfaces load errors.
+Restart the launcher and inspect [JudgeSim health](http://127.0.0.1:4184/api/v1/judge-simulation/health). Expect `retrieval_embedder: "sbert"`, 8,563 judgments, 155,220 chunks and the statute corpus plus active Constitution articles. The launcher adds the checked-in `output/constitution/constitution_articles.csv` to existing indexes at startup. An absent or unreadable SBERT index triggers a TF-IDF fallback and a corresponding startup message. An explicit `--index <directory>` selects exactly that directory and surfaces load errors.
 
 To rebuild Sentence-BERT, run the following from the repository root with the project Python environment active. The initial encoder download requires network access. CPU indexing can take much longer than a GPU run. [Encoder and Apache 2.0 license](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 
@@ -147,6 +147,8 @@ The integrated base path is `/api/v1/judge-simulation`. Interactive schemas are 
 
 Send JSON with `facts`, `legal_area` and `jurisdiction`. Optional fields include `plaintiff`, `respondent` and `top_k`. Simulation history uses process memory, so download PDFs before restarting. To smoke-test the API without waking the GPU, use `/health` or `/precedents`.
 
+In grounded model mode, `ruling.dispositions` contains each separately decided claim, party or proceeding. Entries carry a scoped verdict and remedy, with separate remand destination, deadline and conditions fields when supplied. The website and PDF display the consolidated verdict and each operative remedy. Case-specific order details belong in the case facts if the user wants them considered.
+
 Run the backend tests from the root with the project Python environment active:
 
 ```sh
@@ -164,6 +166,21 @@ Use `npm run build -- --configLoader runner` in `web/` to check the frontend.
 - For exact regeneration, use the team's upstream `rulings_qwen14.jsonl` and `ruling_prompts.jsonl`, then run `python scripts/13_build_judgesim_data.py --rulings PATH_TO_RULINGS --prompts PATH_TO_PROMPTS`. Those intermediate inputs are kept outside Git. The website uses the checked-in corpus files and does not require regeneration or a fine-tune run. [Dataset reference](../README.md) · [Kaggle data-generation guide](../notebooks/KAGGLE_GUIDE.md)
 - Step-900 evaluation notebooks, reviewed error rows, the corrected rescore and inputs used for the annotation pilot are in [the research archive](../notebooks/judgesim-research/README.md).
 
+### Facts-and-statutes JudgeSim training split
+
+Use [the rebuilt training split](../output/finetune/judgesim/facts_statutes/train.jsonl) for experiments that ask JudgeSim to decide a case. The messages contain case facts and numbered statutory excerpts as input, plus a JSON target with source numbers, the verdict and the operative remedy. Load only this messages file into a trainer. The legacy Phase 2 mixture uses a different judgment question-answering format.
+
+The companion [metadata](../output/finetune/judgesim/facts_statutes/train_meta.jsonl) contains the original operative passage, source URL, and the verification method. It is for auditing only because it contains the answer. The verification field identifies manually reviewed cases, cases accepted by the original order checks, and cases recovered by the expanded order checks. The recovery pass starts with bail, remands, and cases whose facts identify multiple requests. It records the order pattern used for each recovered example and withholds unresolved dispositions. Orders with unclear outcomes, unresolved statutory references or overlap with held-out judgments are listed in [the withheld file](../output/finetune/judgesim/facts_statutes/withheld.jsonl). The target preserves the supported operative action. Order-only details such as the bond amount, surety count and deadline remain in the audit metadata.
+
+From the repository root with the JudgeSim Python environment active, regenerate the training dataset on CPU.
+
+```sh
+python scripts/14_build_judgesim_facts_statutes.py
+python scripts/15_append_judgesim_priority_examples.py
+```
+
+The [build manifest](../output/finetune/judgesim/facts_statutes/manifest.json) records the verification counts and SHA-256 hashes of the original validation and test files. Those 273 validation and 284 test cases stay in their original files. Use their judgments and case facts for evaluation only. The second command appends the priority review batch. Its annotations in `scripts/judgesim_priority_review.json` identify the original order and statutory text for each example. Both commands run on CPU without calling a model.
+
 ## Troubleshooting
 
 | Symptom | Check |
@@ -176,3 +193,7 @@ Use `npm run build -- --configLoader runner` in `web/` to check the frontend.
 | An issue has few related judgments | Review the citations and extracts. The filters may leave the list empty while applicable law remains available. |
 
 [JudgeSim internals](../judge-simulation/README.md) · [Index build guide](../judge-simulation/BUILD_SBERT_INDEX.md) · [Historical index benchmark](../judge-simulation/SBERT_INDEX_RESULTS.md)
+
+## Integrated Contracts tab
+
+Install the dependencies listed in `contract_intel/requirements.txt` into the same Python environment, then use the presentation launcher above. It mounts the dashboard at `/contract-intel/`. Upload a synthetic PDF from `contract_intel/contracts/raw/` to exercise the local rules and statute lookup. The trained Contract Intelligence weights are optional local files. See the [Contract Intelligence runbook](../contract_intel/RUNBOOK.md) for model setup.

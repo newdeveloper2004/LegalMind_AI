@@ -1,0 +1,15 @@
+{
+  "checkpoint_step": 957,
+  "checkpoint_sha256": {
+    "adapter_config.json": "924d3a9fc8cb2139ae4dd9db4ca210dcd255181967814e5c906c31ea635e5c16",
+    "adapter_model.safetensors": "54fa2616bacb6c7ad5762ade777825ae0a96eb9a4f2e1bac46e4cf916b29f32d"
+  },
+  "base_model": "unsloth/llama-3-8b-Instruct-bnb-4bit",
+  "training_examples": 970,
+  "epochs": 1,
+  "gradient_accumulation": 16,
+  "learning_rate": 0.0000075,
+  "warmup_fraction": 0.05,
+  "max_length": 4096,
+  "seed": 957
+}

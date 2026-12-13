@@ -1,0 +1,200 @@
+{
+  "IHC-2017-0466": {
+    "fact_markers": [
+      "civil revision petition No.280/2016",
+      "regular first appeal No.142/2016"
+    ],
+    "source_markers": [
+      "civil revision petition No.280/2016 is dismissed",
+      "regular first appeal No.142/2016 is allowed",
+      "The matter is remanded to the learned trial Court"
+    ],
+    "law": [
+      [
+        "CodeofCivilProcedure1908-O37-r2",
+        "Order XXXVII, Rule 2(1), C.P.C.",
+        []
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "civil revision petition No.280/2016",
+        "verdict": "Dismissed",
+        "remedy": "Dismiss the civil revision."
+      },
+      {
+        "scope": "regular first appeal No.142/2016",
+        "verdict": "Allowed",
+        "remedy": "Allow the first appeal and return the matter for a decision afresh.",
+        "remand_to": "the learned trial Court"
+      }
+    ]
+  },
+  "IHC-2020-13112": {
+    "fact_markers": [
+      "224/2019",
+      "225/2019",
+      "Enquiry Magistrate"
+    ],
+    "source_markers": [
+      "filed by the appellants is dismissed",
+      "I.C.A.No.224/2019 filed by the respondent is partly allowed",
+      "the proceedings before the Enquiry Magistrate shall be deemed to be pending"
+    ],
+    "law": [
+      [
+        "ExtraditionAct1972-s9",
+        "made in accordance with Section 9(2) of the 1972 Act",
+        [
+          "2"
+        ]
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "I.C.A. No.225/2019",
+        "verdict": "Dismissed",
+        "remedy": "Dismiss the appellants' appeal."
+      },
+      {
+        "scope": "I.C.A. No.224/2019",
+        "verdict": "Partly allowed",
+        "remedy": "Set aside the disputed restrictions on evidence and restore the pending enquiry so evidence can be received under the supplied Act.",
+        "remand_to": "the Enquiry Magistrate"
+      }
+    ]
+  },
+  "IHC-2022-80581": {
+    "fact_markers": [
+      "salary",
+      "in lieu of notice",
+      "gratuity"
+    ],
+    "source_markers": [
+      "this intra court appeal is partly allowed",
+      "set aside to the extent of salary in lieu of notice",
+      "the decision to the extent of gratuity is maintained"
+    ],
+    "law": [
+      [
+        "NewspaperEmployeesConditionsofServiceAct1973-s12A",
+        "under Section 12A of the Newspaper Employees Act",
+        []
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "Intra court appeal",
+        "verdict": "Partly allowed",
+        "remedy": "Set aside the salary-in-lieu-of-notice award and maintain the gratuity decision.",
+        "order_changes": [
+          {
+            "order": "Impugned ITNE Judgment",
+            "change": "Set aside the award of salary in lieu of notice.",
+            "preserved": "Decision to the extent of gratuity."
+          }
+        ]
+      }
+    ],
+    "fact_ranges": [
+      [
+        "Through this Intra Court Appeal, the Appellant (Daily Khabrain)",
+        "aggregating to Rs.1560,000/-."
+      ]
+    ]
+  },
+  "IHC-2025-230849": {
+    "fact_markers": [
+      "Machine Readable Passports",
+      "siblings"
+    ],
+    "source_markers": [
+      "the instant Petition is partly allowed",
+      "are directed to process, issue and/or renew Machine Readable Passports",
+      "subject to completion of codal formalities"
+    ],
+    "law": [
+      [
+        "PakistanCitizenshipAct1951-s5",
+        "Section 5 of the Pakistan Citizenship Act, 1951",
+        []
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "Passport application",
+        "verdict": "Partly allowed",
+        "remedy": "Direct the respondents to process issuance or renewal for the applicants and their family members subject to completion of the required formalities."
+      }
+    ]
+  },
+  "SCP-2017-0864": {
+    "fact_markers": [
+      "death",
+      "appellant"
+    ],
+    "source_markers": [
+      "this appeal is partly allowed",
+      "The conviction of the appellant u/s 302 PPC is maintained",
+      "his death sentence is reduced to life imprisonment"
+    ],
+    "law": [
+      [
+        "PakistanPenalCode1860-s302",
+        "The conviction of the appellant u/s 302 PPC is maintained",
+        []
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "Criminal appeal",
+        "verdict": "Partly allowed",
+        "remedy": "Maintain the conviction and compensation and substitute life imprisonment for the death sentence.",
+        "order_changes": [
+          {
+            "order": "Death sentence",
+            "change": "Substitute life imprisonment.",
+            "preserved": "Conviction and compensation."
+          }
+        ]
+      }
+    ],
+    "fact_ranges": [
+      [
+        "Charged for the murder of his own brother Liaqat",
+        "to see whether there was any mitigating circumstance to consider the reduction of the sentence."
+      ]
+    ]
+  },
+  "SCP-2019-0772": {
+    "fact_markers": [
+      "sentence",
+      "trial"
+    ],
+    "source_markers": [
+      "the captioned appeals are allowed",
+      "Sentences awarded to the respondents by the learned trial Courts are restored."
+    ],
+    "law": [
+      [
+        "ControlofNarcoticSubstancesAct1997-s9",
+        "the proviso to Section 9 of the Act ibid",
+        []
+      ]
+    ],
+    "dispositions": [
+      {
+        "scope": "Connected appeals on sentence",
+        "verdict": "Allowed",
+        "remedy": "Set aside the challenged reductions and restore the sentences awarded by the trial courts.",
+        "order_changes": [
+          {
+            "order": "Appellate sentencing decisions",
+            "change": "Restore the trial-court sentences.",
+            "preserved": "The convictions remain in place."
+          }
+        ]
+      }
+    ]
+  }
+}

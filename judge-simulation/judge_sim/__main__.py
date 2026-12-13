@@ -22,7 +22,7 @@ def cmd_build_index(a):
     from .ingest.loader import load_judgments
     from .retrieval.embedders import make_embedder
     from .retrieval.hybrid import HybridIndex
-    from .retrieval.statutes import StatuteIndex, load_statutes
+    from .retrieval.statutes import StatuteIndex, load_constitution, load_statutes
 
     t0 = time.time()
     judgments = load_judgments(*a.judgments)
@@ -38,8 +38,12 @@ def cmd_build_index(a):
                               settings.chunk_words, settings.chunk_overlap)
     index.save(a.out or settings.index_dir)
     print(f"indexed {len(index.chunks)} chunks in {time.time() - t0:.1f}s -> {a.out or settings.index_dir}")
-    if a.statutes:
-        st = StatuteIndex(load_statutes(a.statutes))
+    sections = load_statutes(a.statutes) if a.statutes else []
+    constitution = a.constitution or settings.constitution_path
+    if a.constitution or (a.statutes and constitution and Path(constitution).is_file()):
+        sections.extend(load_constitution(constitution))
+    if sections:
+        st = StatuteIndex(sections)
         st.save(a.out or settings.index_dir)
         print(f"indexed {len(st.sections)} statute sections")
 
@@ -111,6 +115,7 @@ def main():
     b = sub.add_parser("build-index")
     b.add_argument("--judgments", nargs="+", required=True)
     b.add_argument("--statutes")
+    b.add_argument("--constitution", help="PakLex Constitution articles CSV to include in the statute index")
     b.add_argument("--embedder", choices=["sbert", "tfidf"])
     b.add_argument("--out")
     b.add_argument("--limit", type=int, default=0)

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "SCP-2016-0755", "family": "criminal sentence review", "verdict": "Order modified",
+    "fact_quote": "grazing",
+    "facts_addendum": "The appellant challenges a death sentence imposed after conviction. The confrontation arose over cattle grazing on a standing crop.",
+    "order": "the sentence of death of the appellant-Amjad Shah is altered to that of life imprisonment",
+    "remedy": "Commute Amjad Shah's death sentence to life imprisonment. Preserve the fine and default imprisonment. Allow credit for pre-sentence detention.",
+    "law": [["PakistanPenalCode1860-s302", "under Section 302(b) PPC", ["b"]]],
+    "distractors": ["CodeofCriminalProcedure1898-s497"]
+  },
+  {
+    "id": "SCP-2019-0775", "family": "criminal sentence review", "verdict": "Order modified",
+    "facts_addendum": "The appeal concerns both conviction and the death sentences. The prosecution relied on a retracted confession corroborated by the discovery of the body. The underlying purpose of the kidnapping was ransom.",
+    "fact_quote": "retraction notwithstanding",
+    "order": "penalty of death is altered into imprisonment for life on each count with amounts of fine and compensation kept intact",
+    "remedy": "Maintain the convictions. Replace both death sentences with concurrent life sentences, retain the fine and compensation, and allow pre-sentence detention credit.",
+    "law": [["PakistanPenalCode1860-s302", "302(b)", ["b"]]],
+    "distractors": ["CodeofCriminalProcedure1898-s497"]
+  },
+  {
+    "id": "LHC-2020-4240", "family": "criminal sentence review", "verdict": "Order modified",
+    "facts_addendum": "The convicted defendant challenges the death sentence under section 302(b). The murder reference concerns confirmation of that sentence.",
+    "fact_quote": "murder reference",
+    "order": "is altered to imprisonment for life. The compensation awarded by the learned trial Court under section 544-A of Cr.P.C. and sentence in default thereof is maintained",
+    "remedy": "Maintain the convictions and replace the death sentence with life imprisonment. Retain compensation and the other sentences. Run sentences concurrently and grant pre-sentence detention credit.",
+    "law": [["PakistanPenalCode1860-s302", "section 302(b), P.P.C.", ["b"]], ["CodeofCriminalProcedure1898-s544A", "section 544-A of Cr.P.C.", []]],
+    "distractors": ["CodeofCriminalProcedure1898-s497"]
+  },
+  {
+    "id": "LHC-2021-0477", "family": "criminal sentence review", "verdict": "Order modified",
+    "facts_addendum": "The petition challenges the cumulative effect of life sentences imposed at a single trial. The sentences add up to 100 years as calculated on the record.",
+    "fact_quote": "100 years",
+    "order": "The sentences of life imprisonment awarded to the Petitioner are ordered to run concurrently.",
+    "remedy": "Order the life sentences to run concurrently and grant credit for pre-sentence detention.",
+    "law": [["CodeofCriminalProcedure1898-s35", "under section 35 Cr.P.C.", []], ["CodeofCriminalProcedure1898-s561A", "under section 561-A read with section 35", []]],
+    "distractors": ["CodeofCriminalProcedure1898-s497"]
+  },
+  {
+    "id": "IHC-2023-121886", "family": "debt and cheque recovery", "verdict": "Order modified",
+    "order": "the impugned decree is modified to a decree for the principal sum adjudged at Rs.1,500,000/-",
+    "remedy": "Modify the decree to the proven principal of Rs.1,500,000 and award the interest determined for the elapsed period.",
+    "law": [["CodeofCivilProcedure1908-s34", "interest under section 34 CPC", []]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "IHC-2019-17659", "family": "civil forum and threshold objections", "verdict": "Order modified",
+    "order": "the impugned order dated 03.05.2019 is modified in that the proceedings in the appellant's suit are stayed",
+    "remedy": "Modify the order to stay the suit. Leave the parties free to use the dispute resolution mechanism in their agreement.",
+    "law": [["ArbitrationAct1940-s34", "can only stay the proceedings in the suit but not dismiss the suit or reject the plaint", []]],
+    "distractors": ["CodeofCivilProcedure1908-O7-r10"]
+  },
+  {
+    "id": "LHC-2022-6281", "family": "debt and cheque recovery", "verdict": "Remanded",
+    "order": "the case, to the extent of cash finance, is remanded to the learned Banking Court",
+    "remedy": "Set aside the decree to the extent of the cash finance and remand that portion to the Banking Court. Treat the bank's suit and the borrowers' leave to defend application as pending.",
+    "law": [["FinancialInstitutionsRecoveryofFinancesOrdinance2001-s10", "section 10(11) of the Ordinance", ["11", "12"]]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "IHC-2020-12878", "family": "civil forum and threshold objections", "verdict": "Remanded",
+    "order": "matter is remanded back to the learned Civil Judge-1st Class, Islamabad- West",
+    "remedy": "Set aside the order rejecting the claim for want of jurisdiction. Remand the suit to the Civil Judge, First Class, Islamabad West, for a fresh decision on the merits.",
+    "law": [["ServiceTribunalsAct1973-s4", "section 4 of Federal Service Tribunal Act, 1973", []]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "IHC-2023-152395", "family": "criminal review and remand", "verdict": "Remanded",
+    "order": "the Magistrate is directed to reconsider the request submitted by the police for physical remand",
+    "remedy": "Set aside the two impugned orders and return the police request for physical remand to the Magistrate for reconsideration.",
+    "law": [["CodeofCriminalProcedure1898-s167", "Section 167 Cr.P.C. prescribes the procedure", ["2"]], ["CodeofCriminalProcedure1898-s63", "proceeded to release the arrested accused persons under section 63 Cr.P.C.", []]],
+    "distractors": ["PakistanPenalCode1860-s323"]
+  },
+  {
+    "id": "LHC-2021-5050", "family": "employment disciplinary review", "verdict": "Remanded",
+    "order": "The matter is remitted to learned Appellate Tribunal with direction to re-adjudicate",
+    "remedy": "Set aside the tribunal decision. Return the matter to the Labour Appellate Tribunal for a reasoned decision on the merits after hearing the parties.",
+    "law": [["PIRA2010-s46-order-quote", "Section 46 ibid clearly suggests", [], "Section 46, Punjab Industrial Relations Act, 2010", "An award or decision of a Labour Court shall be given in writing and delivered in open Court and two copies thereof shall be forwarded, forthwith to the Government"]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "IHC-2023-120178", "family": "employment disciplinary review", "verdict": "Remanded",
+    "facts_addendum": "The inquiry committee identified a single act of negligence and made no finding of connivance or gross negligence.",
+    "fact_quote": "a solitary act of negligence",
+    "order": "the matter is remanded to the learned Chairman, N.I.R.C. for a decision afresh",
+    "remedy": "Set aside the orders of the Chairman and Full Bench. Remand to the Chairman of the National Industrial Relations Commission for a fresh decision.",
+    "law": [["StandingOrders1968-15-3-i-order-quote", "Standing Order 15(3)(i)", [], "Standing Order 15(3)(i), Industrial and Commercial Employment (Standing Orders) Ordinance, 1968", "habitual negligence and neglect of work"]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "LHC-2019-1434", "family": "civil forum and threshold objections", "verdict": "Allowed",
+    "order": "the plaint is rejected in exercise of powers under Order VII Rule 11",
+    "remedy": "Allow the revision and set aside the lower judgments and decrees. Reject the plaint, leaving the parties free to approach the competent authorities.",
+    "law": [["CodeofCivilProcedure1908-s115", "section 115 of the Code of Civil Procedure", []], ["CodeofCivilProcedure1908-O7-r11", "the plaint is rejected in exercise of powers under Order VII Rule 11", []]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "LHC-2025-6875", "family": "debt and cheque recovery", "verdict": "Allowed",
+    "facts_addendum": "The lender claimed to have collected the loan amounts from relatives, but none of those relatives gave evidence.",
+    "fact_quote": "no such relative was produced in the witness box",
+    "order": "this appeal is allowed and the Suit filed by the Respondent/Plaintiff stands dismissed",
+    "remedy": "Allow the appeal, set aside the decree and dismiss the claimant's suit.",
+    "law": [["NegotiableInstrumentsAct1881-s118", "Section 118", []]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "LHC-2021-4185", "family": "civil forum and threshold objections", "verdict": "Allowed",
+    "facts_addendum": "Neither the postman nor the postal clerk gave evidence to establish delivery of the notice.",
+    "fact_quote": "failed to produce the Postman and Postal Clerk in evidence",
+    "order": "the suit filed by the respondent for possession on the basis of pre-emption shall stand dismissed",
+    "remedy": "Allow the revision, set aside the appellate decree, and dismiss the claim for possession by pre-emption.",
+    "law": [["PunjabPreemption1991-s13-3-order-quote", "Section 13(3) of the Punjab Pre-emption Act", [], "Section 13(3), Punjab Pre-emption Act, 1991", "by sending a notice in writing attested by two truthful witnesses, under registered cover acknowledgment due, to the vendee"]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  },
+  {
+    "id": "SCP-2021-0491", "family": "employment disciplinary review", "verdict": "Allowed",
+    "facts_addendum": "The bank appeals a High Court direction requiring it to obtain the presence of the person who appointed the employee during the disciplinary inquiry.",
+    "fact_quote": "direction of the High Court of associating the person who had appointed the respondent",
+    "order": "the impugned order is, therefore, set aside and the petition is converted into appeal and allowed",
+    "remedy": "Allow the appeal and set aside the direction to require the appointing person's presence. Direct the bank to continue the inquiry and comply with the applicable formalities.",
+    "law": [["ConstitutionPakistan1973-art187-order-quote", "while exercising power under Article 187 of the Constitution", [], "Article 187, Constitution of Pakistan (as stated in the 2022 judgment)", "the Supreme Court has been given power to issue such directions, orders or decrees as may be necessary for doing complete justice in any case or matter pending before it"]],
+    "distractors": ["CodeofCivilProcedure1908-s47"]
+  }
+]

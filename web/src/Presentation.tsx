@@ -4,6 +4,7 @@ import LandingPage from './pages/LandingPage'
 import ContractPage from './pages/ContractPage'
 import DatasetPage from './pages/DatasetPage'
 import LiveSimulation from './LiveSimulation'
+import extra from './liveExamples.json'
 import demo from './presentationData.json'
 import contractPdf from './assets/sample-ruling-contract.pdf?inline'
 import employmentPdf from './assets/sample-ruling-employment.pdf?inline'
@@ -24,8 +25,8 @@ type PresentationMode = Exclude<SceneMode, 'chat'>
 const cases = [
   { id: 'contract', label: 'Unpaid construction materials', area: 'Contract Law', jurisdiction: 'Punjab', report: contractPdf, source: 'Rule mode' },
   { id: 'employment', label: 'Dismissal without notice', area: 'Employment Law', jurisdiction: 'Federal', report: employmentPdf, source: 'Rule mode' },
-  { id: 'step900Contract', label: 'Unpaid invoice after title passed', area: 'Contract Law', jurisdiction: 'Punjab', report: step900ContractPdf, source: 'Llama 3 8B · Step 900' },
-  { id: 'step900Employment', label: 'Termination during initial federal probation', area: 'Employment Law', jurisdiction: 'Federal', report: step900EmploymentPdf, source: 'Llama 3 8B · Step 900' },
+  { id: 'step900Contract', label: 'Guided · Unpaid invoice after title passed', area: 'Contract Law', jurisdiction: 'Punjab', report: step900ContractPdf, source: 'Llama 3 8B · Step 900' },
+  { id: 'step900Employment', label: 'Guided · Termination during initial federal probation', area: 'Employment Law', jurisdiction: 'Federal', report: step900EmploymentPdf, source: 'Llama 3 8B · Step 900' },
 ] as const
 
 const liveCases = cases.map((item) => ({
@@ -69,7 +70,9 @@ function Simulation() {
         </details>
         <details>
           <summary>Precedents and citation audit</summary>
-          <ol>{sample.precedents.map((precedent) => <li key={precedent.title}><h4>{precedent.title}</h4><p>{precedent.holding}</p></li>)}</ol>
+          {sample.precedents.length
+            ? <ol>{sample.precedents.map((precedent) => <li key={precedent.title}><h4>{precedent.title}</h4><p>{precedent.holding}</p></li>)}</ol>
+            : <p>No related judgments passed the relevance filter.</p>}
           <p className="demo-note">Saved report citation check — {sample.audit}</p>
         </details>
         <p className="demo-note">For educational demonstration.</p>
@@ -167,7 +170,7 @@ export default function Presentation({ hash }: { hash: string }) {
                 <p className="lead">{offline ? 'Read saved rulings and download their PDFs.' : 'Enter case facts to retrieve precedents and generate a cited ruling.'}</p>
               </div>
             </header>
-            {!offline && <LiveSimulation examples={liveCases} />}
+            {!offline && <LiveSimulation examples={[...extra.map(({label, facts, legal_area, jurisdiction}) => ({label, facts, legal_area, jurisdiction})), ...liveCases]} />}
             <details className="demo-saved" open={offline}>
               <summary>Saved sample rulings · Instant</summary>
               <Simulation />

@@ -1,0 +1,487 @@
+{
+  "purpose": "Source-verified order annotations for training-side review. Fields absent from the input are order-extraction targets or candidates for input enrichment. This file is not used for fitting or inference.",
+  "annotations": [
+    {
+      "judgment_id": "IHC-2016-0501",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/CR%2028-2016%20Against%20Interim%20Order%20-C.R.No.28of2016finalversion636568942502049859.pdf",
+      "order_evidence": [
+        "remand the matter to the learned Civil Court to re-hear",
+        "within a period of two weeks from the date of receipt of this Order"
+      ],
+      "disposition": {
+        "scope": "Interim injunction application",
+        "verdict": "Remanded",
+        "remedy": "Set aside the challenged orders and return the interim-injunction application to the civil court for a fresh hearing.",
+        "remand_to": "Civil Court",
+        "deadline": "within two weeks from receipt of the order",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "stated period",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2019-17659",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/103376/1/R.F.A-92-2019______________________637435455771728808.pdf",
+      "order_evidence": [
+        "the impugned order dated 03.05.2019 is modified in that the proceedings in the appellant's suit are stayed"
+      ],
+      "disposition": {
+        "scope": "Order dated 3 May 2019",
+        "verdict": "Order modified",
+        "remedy": "Modify the order to stay the suit. Leave the parties free to use the dispute resolution mechanism in their agreement.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Order dated 3 May 2019",
+            "change": "Stay proceedings in the appellant’s suit.",
+            "preserved": "Parties may use the agreed dispute-resolution mechanism."
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2020-12878",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/RFA-97-2020___________________637321620776560491.pdf",
+      "order_evidence": [
+        "matter is remanded back to the learned Civil Judge-1st Class, Islamabad- West"
+      ],
+      "disposition": {
+        "scope": "Civil suit",
+        "verdict": "Remanded",
+        "remedy": "Set aside the order rejecting the claim for want of jurisdiction. Remand the suit to the Civil Judge, First Class, Islamabad West, for a fresh decision on the merits.",
+        "remand_to": "Civil Judge, First Class, Islamabad West",
+        "deadline": "",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2022-107864",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/126648/1/W.p_No._449_of_2021_final_638043708673343752.pdf",
+      "order_evidence": [
+        "To the extent of the determination of shares in lieu of rent",
+        "appear before the learned Civil Court on 22.11.2022"
+      ],
+      "disposition": {
+        "scope": "Determination of shares of rent",
+        "verdict": "Remanded",
+        "remedy": "Return the dispute to the civil court solely to determine the parties' shares of the rent.",
+        "remand_to": "Civil Court",
+        "deadline": "appear on 22 November 2022",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "appearance date",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2023-120178",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/144547/1/W.P._No.1620_of_2022_638124976834420550.pdf",
+      "order_evidence": [
+        "the matter is remanded to the learned Chairman, N.I.R.C. for a decision afresh"
+      ],
+      "disposition": {
+        "scope": "Industrial relations dispute",
+        "verdict": "Remanded",
+        "remedy": "Set aside the orders of the Chairman and Full Bench. Remand to the Chairman of the National Industrial Relations Commission for a fresh decision.",
+        "remand_to": "Chairman of the National Industrial Relations Commission",
+        "deadline": "",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2023-121886",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/50138/1/1_RFA_85-2015_Manzoor_Final_638132932288948213.pdf",
+      "order_evidence": [
+        "the impugned decree is modified to a decree for the principal sum adjudged at Rs.1,500,000/-"
+      ],
+      "disposition": {
+        "scope": "Recovery decree",
+        "verdict": "Order modified",
+        "remedy": "Modify the decree to the proven principal of Rs.1,500,000 and award the interest determined for the elapsed period.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Recovery decree",
+            "change": "Modify the decree to Rs.1,500,000 proved principal and the elapsed-period interest ordered by the court.",
+            "preserved": ""
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2023-152395",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/169566/1/Rizwan_Ijaz_etc_v_Javed_Akhtar_Crl_Misc_No_1766_of_2023_638385854014296282.pdf",
+      "order_evidence": [
+        "the Magistrate is directed to reconsider the request submitted by the police for physical remand"
+      ],
+      "disposition": {
+        "scope": "Police request for physical remand",
+        "verdict": "Remanded",
+        "remedy": "Set aside the two impugned orders and return the police request for physical remand to the Magistrate for reconsideration.",
+        "remand_to": "Magistrate",
+        "deadline": "",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": true,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2025-217416",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/195857/1/Crl._Misc._No._776-B_of_2025_638839678808977736.pdf",
+      "order_evidence": [
+        "the matter shall be heard and decided afresh along with the bail application",
+        "the Petitioner is directed to appear before the learned Sessions Judge, Islamabad (West) on 13.05.2025"
+      ],
+      "disposition": {
+        "scope": "Bail application",
+        "verdict": "Remanded",
+        "remedy": "Return the bail application to the Sessions Judge to decide afresh alongside the co-accused's application.",
+        "remand_to": "Sessions Judge, Islamabad West",
+        "deadline": "appear on 13 May 2025",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "appearance date",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "IHC-2025-238966",
+      "split": "train",
+      "source_url": "https://mis.ihc.gov.pk/attachments/judgements/194708/1/WRIT_PETITION_NO._1436_OF_2025_(AFR)_638984717798806341.pdf",
+      "order_evidence": [
+        "Upon remand, the parties shall be permitted to lead such additional evidence",
+        "preferably within two months from the date of receipt of this order",
+        "The case is remanded to the learned Appellate Court for a fresh determination of maintenance"
+      ],
+      "disposition": {
+        "scope": "Minor's maintenance amount",
+        "verdict": "Partly allowed",
+        "remedy": "Set aside the maintenance amount and remit to the Appellate Court for a fresh determination after hearing both parties and considering further evidence.",
+        "remand_to": "Appellate Court",
+        "deadline": "preferably within two months of receipt of the order",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "preferred period",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2015-2146",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2015LHC2146.pdf",
+      "order_evidence": [
+        "to write two separate judgments within a period",
+        "to write two separate judgments within a period of 45 days of the receipt of this judgment"
+      ],
+      "disposition": {
+        "scope": "Two judgments",
+        "verdict": "Remanded",
+        "remedy": "Set aside the challenged judgment and return the proceedings to the trial court to issue two separate judgments.",
+        "remand_to": "Trial Court",
+        "deadline": "within 45 days of receipt of the judgment",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "required period",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2020-4240",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2020LHC4240.pdf",
+      "order_evidence": [
+        "is altered to imprisonment for life. The compensation awarded by the learned trial Court under section 544-A of Cr.P.C. and sentence in default thereof is maintained"
+      ],
+      "disposition": {
+        "scope": "Death sentence",
+        "verdict": "Order modified",
+        "remedy": "Maintain the convictions and replace the death sentence with life imprisonment. Retain compensation and the other sentences. Run sentences concurrently and grant pre-sentence detention credit.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Death sentence",
+            "change": "Replace the death sentence with life imprisonment, with sentences running concurrently.",
+            "preserved": "Convictions, compensation and default sentence."
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2021-0477",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2021LHC477.pdf",
+      "order_evidence": [
+        "The sentences of life imprisonment awarded to the Petitioner are ordered to run concurrently."
+      ],
+      "disposition": {
+        "scope": "Life sentences",
+        "verdict": "Order modified",
+        "remedy": "Order the life sentences to run concurrently and grant credit for pre-sentence detention.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Life sentences",
+            "change": "Order the terms to run concurrently and grant credit for pre-sentence detention.",
+            "preserved": "Life terms."
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2021-5050",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2021LHC5050.pdf",
+      "order_evidence": [
+        "The matter is remitted to learned Appellate Tribunal with direction to re-adjudicate"
+      ],
+      "disposition": {
+        "scope": "Labour appeal",
+        "verdict": "Remanded",
+        "remedy": "Set aside the tribunal decision. Return the matter to the Labour Appellate Tribunal for a reasoned decision on the merits after hearing the parties.",
+        "remand_to": "Labour Appellate Tribunal",
+        "deadline": "",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2021-6969",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2021LHC6969.pdf",
+      "order_evidence": [
+        "the matter is remanded to the trial court to decide the same afresh",
+        "within 30 days from receipt of order of this Court"
+      ],
+      "disposition": {
+        "scope": "Fresh hearing",
+        "verdict": "Remanded",
+        "remedy": "Set aside the challenged order and return the matter to the trial court for a fresh decision after hearing both parties.",
+        "remand_to": "Trial Court",
+        "deadline": "within 30 days from receipt of the order",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "required period",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2022-6281",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6281.pdf",
+      "order_evidence": [
+        "the case, to the extent of cash finance, is remanded to the learned Banking Court"
+      ],
+      "disposition": {
+        "scope": "Cash-finance part of the decree",
+        "verdict": "Remanded",
+        "remedy": "Set aside the decree to the extent of the cash finance and remand that portion to the Banking Court. Treat the bank's suit and the borrowers' leave to defend application as pending.",
+        "remand_to": "Banking Court",
+        "deadline": "",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": true,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2022-6756",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2022LHC6756.pdf",
+      "order_evidence": [
+        "the case is remanded back to the Family Court to decide it afresh",
+        "within a period of two (02) months from the date of receipt of certified copy of this judgment"
+      ],
+      "disposition": {
+        "scope": "Child's maintenance",
+        "verdict": "Partly allowed",
+        "remedy": "Set aside the decrees only as to the child's maintenance and return that issue to the Family Court for a fresh decision.",
+        "remand_to": "Family Court",
+        "deadline": "within two months of receipt of a certified copy of the judgment",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "required period",
+      "verbatim_in_original_facts": {
+        "remand_to": true,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "LHC-2025-6582",
+      "split": "train",
+      "source_url": "https://sys.lhc.gov.pk/appjudgments/2025LHC6582.pdf",
+      "order_evidence": [
+        "after granting the appellant an opportunity to deposit the requisite courtfee",
+        "preferably within sixty days of receipt of this judgment"
+      ],
+      "disposition": {
+        "scope": "Civil appeal",
+        "verdict": "Remanded",
+        "remedy": "Set aside the appellate order and return the appeal for decision on the merits after allowing the appellant to pay the required court fee.",
+        "remand_to": "Appellate Court",
+        "deadline": "preferably within 60 days of receipt of the judgment",
+        "order_changes": [],
+        "conditions": []
+      },
+      "deadline_kind": "preferred period",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "SCP-2016-0755",
+      "split": "train",
+      "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.A.103_2010.pdf",
+      "order_evidence": [
+        "the sentence of death of the appellant-Amjad Shah is altered to that of life imprisonment"
+      ],
+      "disposition": {
+        "scope": "Amjad Shah death sentence",
+        "verdict": "Order modified",
+        "remedy": "Commute Amjad Shah's death sentence to life imprisonment. Preserve the fine and default imprisonment. Allow credit for pre-sentence detention.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Amjad Shah death sentence",
+            "change": "Commute death sentence to life imprisonment.",
+            "preserved": "Fine and default imprisonment."
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    },
+    {
+      "judgment_id": "SCP-2019-0775",
+      "split": "train",
+      "source_url": "https://huggingface.co/datasets/Ibtehaj10/supreme-court-of-pak-judgments#Crl.A.133-L_2017.pdf",
+      "order_evidence": [
+        "penalty of death is altered into imprisonment for life on each count with amounts of fine and compensation kept intact"
+      ],
+      "disposition": {
+        "scope": "Death sentences on both counts",
+        "verdict": "Order modified",
+        "remedy": "Maintain the convictions. Replace both death sentences with concurrent life sentences, retain the fine and compensation, and allow pre-sentence detention credit.",
+        "remand_to": "",
+        "deadline": "",
+        "order_changes": [
+          {
+            "order": "Death sentences on both counts",
+            "change": "Replace death sentences with concurrent life sentences.",
+            "preserved": "Convictions, fine and compensation."
+          }
+        ],
+        "conditions": []
+      },
+      "deadline_kind": "",
+      "verbatim_in_original_facts": {
+        "remand_to": false,
+        "deadline": false,
+        "order_change": false
+      }
+    }
+  ]
+}

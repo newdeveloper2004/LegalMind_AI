@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 
+from .precedent_rank import rerank
 from ..ingest import metadata as md
 from ..retrieval.hybrid import DocHit, HybridIndex
 from ..schemas import CaseInput, Precedent
@@ -73,6 +74,7 @@ def hit_to_precedent(hit: DocHit, query_terms: set[str]) -> Precedent:
         excerpt=hit.best_chunk.text[:1500],
         outcome=j.outcome,
         verdict_raw=j.verdict_raw,
+        remedy_granted=j.remedy_granted,
         case_type=j.case_type,
         score=round(hit.score, 4),
         semantic_score=round(hit.semantic, 4),
@@ -93,8 +95,8 @@ class PrecedentRetrievalAgent:
         citations: set[str] = set()
         signatures: list[set[tuple[str, ...]]] = []
         precedents: list[Precedent] = []
-        for hit in hits:
-            card = hit_to_precedent(hit, terms)
+        for hit, fields in rerank(case, hits):
+            card = hit_to_precedent(hit, terms).model_copy(update=fields)
             if not _matches_issue(case, card.key_holding, card.excerpt, terms):
                 continue
             citation = md.normalise_citation(hit.judgment.citation)

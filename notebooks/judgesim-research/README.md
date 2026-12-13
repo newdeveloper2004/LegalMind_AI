@@ -11,6 +11,7 @@ These files preserve the evaluation and annotation work that preceded the presen
 | `JudgeSim-Order-Extraction.ipynb` | Comparison of order-detail extraction when models receive the final court orders |
 | `JudgeSim-Step900-API-Validation.ipynb` | Historical Kaggle API validation with the JudgeSim code snapshot used in that run |
 | `LegalMind-Adapter-Comparison.ipynb` | Paired adapter evaluation |
+| `JudgeSim-Step957-Colab-Pilot.ipynb` | Colab launcher for the frozen 970-example step-957 pilot, with Drive input, CPU preflight and an opt-in training cell |
 | `JudgeSim-Step900-Pilot.ipynb`, `LegalMind-Phase-2-Resume.ipynb` | Training experiments retained for reproducibility. These notebooks can start training if run. |
 
 For an offline review, read the CSV and JSONL files directly. To reproduce a Kaggle experiment, open its notebook and attach the matching checkpoint and data inputs named in its first cells. GPU notebooks use the team's separately stored weights. Training, validation and held-out data have distinct roles. Use the current split metadata in `output/finetune/judgesim/` when comparing these historical runs with the current dataset.

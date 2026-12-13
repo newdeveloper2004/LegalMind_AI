@@ -30,6 +30,8 @@ _GENERIC_ACT = {"the act", "this act", "said act", "the code", "this order", "th
 
 RULING_FIELDS = ("findings_of_fact", "applicable_law", "legal_reasoning", "verdict", "remedy")
 REMOVED = "[reference removed: not in retrieved sources]"
+_DISPOSITION_FIELDS = ("scope", "current_request", "remedy", "remand_to", "deadline")
+_CHANGE_FIELDS = ("order", "change", "preserved")
 
 
 def _norm(s: str) -> str:
@@ -70,8 +72,13 @@ def find_violations(ruling: Ruling, src: Sources) -> tuple[list[str], list[str]]
     corpus = src.corpus_text()
     found, bad = [], []
 
-    for field in RULING_FIELDS:
-        text = getattr(ruling, field)
+    texts = [getattr(ruling, field) for field in RULING_FIELDS]
+    for decision in ruling.dispositions:
+        texts.extend(getattr(decision, field) for field in _DISPOSITION_FIELDS)
+        texts.extend(decision.conditions)
+        for change in decision.order_changes:
+            texts.extend(getattr(change, field) for field in _CHANGE_FIELDS)
+    for text in texts:
         for m in MARKER_RE.finditer(text):
             found.append(m.group(0))
             if src.item(int(m.group(1))) is None:
@@ -101,9 +108,20 @@ def find_violations(ruling: Ruling, src: Sources) -> tuple[list[str], list[str]]
 
 def strip_violations(ruling: Ruling, violations: list[str]) -> Ruling:
     data = ruling.model_dump()
-    for field in RULING_FIELDS:
+    def clean(text):
         for v in sorted(violations, key=len, reverse=True):
-            data[field] = data[field].replace(v, REMOVED)
+            text = text.replace(v, REMOVED)
+        return text
+
+    for field in RULING_FIELDS:
+        data[field] = clean(data[field])
+    for decision in data["dispositions"]:
+        for field in _DISPOSITION_FIELDS:
+            decision[field] = clean(decision[field])
+        decision["conditions"] = list(map(clean, decision["conditions"]))
+        for change in decision["order_changes"]:
+            for field in _CHANGE_FIELDS:
+                change[field] = clean(change[field])
     return Ruling(**data)
 
 
@@ -123,6 +141,13 @@ def render_markers(ruling: Ruling, src: Sources) -> Ruling:
 
     for field in RULING_FIELDS:
         data[field] = MARKER_RE.sub(sub, data[field])
+    for decision in data["dispositions"]:
+        for field in _DISPOSITION_FIELDS:
+            decision[field] = MARKER_RE.sub(sub, decision[field])
+        decision["conditions"] = [MARKER_RE.sub(sub, item) for item in decision["conditions"]]
+        for change in decision["order_changes"]:
+            for field in _CHANGE_FIELDS:
+                change[field] = MARKER_RE.sub(sub, change[field])
     data["cited_precedents"] = list(dict.fromkeys(used_p))
     data["cited_statutes"] = list(dict.fromkeys(used_s))
     return Ruling(**data)

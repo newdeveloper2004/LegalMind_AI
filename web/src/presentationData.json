@@ -111,7 +111,7 @@
         },
         {
           "heading": "Legal reasoning",
-          "text": "The court ruled in favor of the seller because the property had already transferred to the buyer upon delivery as per Section 55 of the Sale of Goods Act 1930."
+          "text": "Ownership passed to the buyer on delivery and the buyer admits the agreed price remains unpaid after becoming due on receipt. Section 55(1) entitles the seller to recover that price. See Section 55, Sale of Goods Act 1930 (Suit for price)."
         },
         {
           "heading": "Verdict",
@@ -119,31 +119,10 @@
         },
         {
           "heading": "Remedy",
-          "text": "Any recovery is limited to the relief supported by the supplied facts and law."
+          "text": "The buyer must pay the seller the agreed price for the goods."
         }
       ],
-      "precedents": [
-        {
-          "title": "OGDCL v M/s Excel Techno Solutions FZE, etc",
-          "holding": "According to the first principle, the credit is separate from and independent from the underlying contract of sale or other transaction."
-        },
-        {
-          "title": "Aamir Shahzad Khan v Muhammad Sabir etc",
-          "holding": "It was noted that, “clause 16-2 of the agreements provides that the purchaser shall not stop paying installments of the sale price under any circumstances.”The ratio of the case was that where a buyer unilaterally suspends obligation make installment payments, he cannot seek counter-performance from the seller in seeking delivery of possession and ownership."
-        },
-        {
-          "title": "Lucky Motor Corporation Limited v Muhammad Akmal Hussain",
-          "holding": "Conspicuously, Sections 2(5) & (6) of the Goods Act makes a distinction between „future goods‟ and „goods‟. „Future goods‟ is defined as goods to be manufactured or produced or acquired by the seller after the making of the contract of sale, whereas, „goods‟ is defined as every kind of movable property other than actionable claims and money and includes electricity, water, gas stock and shares, growing crops, grass,..."
-        },
-        {
-          "title": "BANK ALFALAH LIMITED v PUNJAB SMALL INDUSTRIES CORPORATION",
-          "holding": "The scheme, therefore, cannot be said to be an offer, which, on the acceptance by the employee, would fructify in a concluded contract."
-        },
-        {
-          "title": "Mst. Albeena Babar etc v Muhammad Bilal Khan etc",
-          "holding": "Consequently, the instant appeal being devoid of any merit, is accordingly dismissed with no order as to the costs."
-        }
-      ],
+      "precedents": [],
       "pdf": "step900-contract-ruling.pdf",
       "audit": "Passed with zero references removed."
     },
@@ -160,7 +139,7 @@
         },
         {
           "heading": "Legal reasoning",
-          "text": "The court ruled that since the appointment was by direct recruitment rather than promotion or transfer, the service could be terminated without notice according to Section 11(1)(i) of the Civil Servants Act 1973."
+          "text": "Section 11(1)(i) permits termination without notice during initial probation. The former-post lien proviso does not apply to this first direct appointment, so the challenge based solely on lack of notice fails. See Section 11, Civil Servants Act 1973 (Termination of service)."
         },
         {
           "heading": "Verdict",
@@ -168,29 +147,17 @@
         },
         {
           "heading": "Remedy",
-          "text": "No relief is granted in the simulation."
+          "text": "The request for reinstatement is denied."
         }
       ],
       "precedents": [
-        {
-          "title": "Salman Sadiq Sheikh & others v Muhammad Ali Rajpar & others",
-          "holding": "It is held by an incumbent till a person is regularly selected by the Public Service Commission for the post held by an ad-hoc appointee."
-        },
-        {
-          "title": "Controller of Military Accounts (RC) Education Cell, Rawalpindi v Muhammad Zafar, Assistant Professor and another",
-          "holding": "We, therefore, find no legal basis to interfere with the conclusion drawn by the Service Tribunal in the impugned judgment."
-        },
-        {
-          "title": "Dr Rizwan Iqbal v Federation of Pakistan etc",
-          "holding": "Promotion and Transfer) Rules, 1989, it was held that although civil servant’s appointment was temporary, yet it had been made by Competent Authority and the court reinstated him in service from the date of termination of his service by observing that Authority being responsible for making irregular appointment on alleged purely temporary basis, had subsequently turned around and terminated civil servant’s service, w..."
-        },
         {
           "title": "Islamabad and others v Ali Naseem",
           "holding": "It is not possible to spell out any power to terminate the services of an employee without notice and without assigning reason from provision of sub section (3) of Section 11 of Civil Servants Act, 1973, especially in the presence of the provisions of sub-section (1) - 10 thereof regarding termination of service during the initial or extended period of probation."
         },
         {
-          "title": "Shiraz Asghar Shaikh v Dr. Nasimul Ghani Sahito and",
-          "holding": "Besides, we have already held that grant of out of turn promotion is unconstitutional, therefore the Petitioners’ claim does not merit acceptance."
+          "title": "Imran Ahmad v Federation of Pakistan",
+          "holding": "Company (SSGC) could keep the employees on probation for maximum period of two years and, therefore, they were either to be confirmed or otherwise terminated if their work or conduct is found unsatisfactory and the Company (SSGC) should not terminate the employees after four years of service without any reason assigned in the termination orders."
         }
       ],
       "pdf": "step900-employment-ruling.pdf",

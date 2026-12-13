@@ -75,18 +75,8 @@ class JudgeSimulationPipeline:
         t0 = time.perf_counter()
         out: list[StatuteRef] = []
         if self.statute_index is not None:
-            acts: list[str] = []
-            for p in state["precedents"]:
-                j = self.index.judgments.get(p.doc_id)
-                if j:
-                    acts.extend(j.statutes_cited)
             c = state["case"]
-            query = build_query(c)
-            out = (
-                self.statute_index.search_grounded(c, query, acts, self.n_statutes)
-                if self.judge.grounded_rulings
-                else self.statute_index.search(query, state["precedents"], acts, c.legal_area, self.n_statutes)
-            )
+            out = self.statute_index.search_grounded(c, build_query(c), [], self.n_statutes)
         return {"statutes": out, "timings_ms": self._timed(state, "retrieve_statutes", t0)}
 
     def predict_outcome(self, state: SimState) -> dict:

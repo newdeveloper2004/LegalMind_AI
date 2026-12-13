@@ -94,6 +94,7 @@ def render_pdf(result: SimulationResult) -> bytes:
         ("Findings of fact", r.findings_of_fact),
         ("Applicable law", r.applicable_law),
         ("Legal reasoning", r.legal_reasoning),
+        *[(d.scope, d.current_request) for d in r.dispositions if d.current_request],
         ("Verdict", r.verdict),
         ("Remedy", r.remedy),
     ])]
