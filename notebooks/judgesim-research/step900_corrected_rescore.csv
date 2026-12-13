@@ -1,0 +1,61 @@
+﻿row,judgment_id,previous_reference,reference,prediction,correct,reviewed,remedy_review
+1,LHC-2026-6970,Petition Dismissed,Petition Dismissed,Case Remanded,False,False,material mismatch
+2,SCP-2020-1162,Petition Accepted,Appeal Allowed,Petition Dismissed,False,True,material mismatch
+3,IHC-2020-16833,Case Remanded,Revision Allowed,Petition Accepted,False,True,partial
+7,SCP-2019-0902,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+12,LHC-2023-6098,Appeal Dismissed,Petition Dismissed,Petition Accepted,False,True,material mismatch
+13,IHC-2024-176798,Appeal Dismissed,Appeal Dismissed,Petition Dismissed,False,False,partial
+14,SCP-2017-0321,Appeal Allowed,Appeal Allowed,Petition Dismissed,False,False,partial
+16,LHC-2025-7168,Petition Accepted,Petition Accepted,Petition Dismissed,False,False,material mismatch
+20,LHC-2017-1760,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+29,IHC-2020-12003,Case Remanded,Case Remanded,Petition Accepted,False,False,material mismatch
+39,LHC-2016-1910,Petition Dismissed,Petition Dismissed,Appeal Dismissed,False,False,core relief matches
+42,LHC-2015-3630,Case Remanded,Case Remanded,Petition Dismissed,False,False,material mismatch
+50,LHC-2015-6169,Petition Accepted,Petition Accepted,Petition Accepted,True,False,core relief matches
+55,SCP-2020-0946,Petition Accepted,Petition Accepted,Petition Accepted,True,False,partial
+57,SCP-2014-0692,Appeal Dismissed,Appeal Dismissed,Appeal Dismissed,True,False,core relief matches
+60,LHC-2021-8116,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,core relief matches
+61,LHC-2024-4970,Appeal Dismissed,Appeal Dismissed,Appeal Allowed,False,False,material mismatch
+67,SCP-2020-0110,Appeal Allowed,Appeal Allowed,Appeal Allowed,True,False,core relief matches
+69,IHC-2024-208824,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+82,IHC-2017-0487,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,material mismatch
+83,IHC-2025-217031,Disposed With Directions,Petition Partly Allowed,Petition Accepted,False,True,partial
+85,SCP-2016-0034,Appeal Allowed,Mixed Appeal Outcomes,Appeal Dismissed,False,True,partial
+90,IHC-2016-0306,Order Modified,Order Modified,Appeal Dismissed,False,False,material mismatch
+99,LHC-2026-3617,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+110,SCP-2021-1305,Appeal Dismissed,Petition Dismissed,Acquitted,False,True,material mismatch
+111,SCP-2015-0159,Appeal Dismissed,Appeal Dismissed,Appeal Dismissed,True,False,core relief matches
+114,IHC-2019-0777,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+115,LHC-2023-3301,Case Remanded,Revision Allowed,Petition Dismissed,False,True,material mismatch
+121,LHC-2021-7030,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,core relief matches
+123,LHC-2017-5262,Disposed With Directions,Reference Decided Against Applicant,Appeal Allowed,False,True,material mismatch
+126,LHC-2025-2300,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,partial
+127,IHC-2023-150893,Appeal Dismissed,Appeal Dismissed,Appeal Allowed,False,False,material mismatch
+130,LHC-2022-8183,Appeal Dismissed,Appeal Dismissed,Appeal Dismissed,True,False,material mismatch
+135,LHC-2026-5289,Order Modified,Order Modified,Petition Accepted,False,False,partial
+138,LHC-2021-0889,Appeal Dismissed,Appeal Dismissed,Petition Dismissed,False,False,partial
+141,LHC-2019-1116,Petition Dismissed,Petition Dismissed,Petition Accepted,False,False,material mismatch
+144,LHC-2026-6373,Petition Dismissed,Petition Dismissed,Disposed With Directions,False,False,material mismatch
+152,IHC-2022-89143,Petition Dismissed,Petition Dismissed,Disposed With Directions,False,False,material mismatch
+155,LHC-2026-4397,Case Remanded,Case Remanded,Case Remanded,True,False,material mismatch
+157,SCP-2023-0834,Acquitted,Acquitted,Acquitted,True,False,core relief matches
+158,IHC-2025-202568,Case Remanded,Appeal Partly Allowed,Acquitted,False,True,material mismatch
+164,LHC-2020-4208,Appeal Dismissed,Appeal Dismissed,Petition Dismissed,False,False,core relief matches
+171,LHC-2016-4834,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,core relief matches
+172,SCP-2022-1333,Convicted,Petition Dismissed,Acquitted,False,True,material mismatch
+174,LHC-2024-5715,Appeal Dismissed,Appeal Dismissed,Appeal Allowed,False,False,material mismatch
+184,IHC-2018-0614,Order Modified,Mixed Appeal Outcomes,Petition Dismissed,False,True,partial
+198,IHC-2017-0472,Petition Accepted,Petition Accepted,Disposed With Directions,False,False,material mismatch
+208,IHC-2017-0464,Petition Accepted,Petition Accepted,Petition Dismissed,False,False,material mismatch
+210,SCP-2021-0989,Petition Accepted,Appeal Allowed,Petition Dismissed,False,True,partial
+214,IHC-2017-0528,Appeal Dismissed,Appeal Dismissed,Petition Accepted,False,False,material mismatch
+216,IHC-2020-17640,Case Remanded,Revision Partly Allowed,Acquitted,False,True,material mismatch
+240,SCP-2023-1204,Petition Accepted,Petition Accepted,Petition Accepted,True,False,material mismatch
+243,LHC-2019-5216,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,core relief matches
+244,IHC-2017-0762,Appeal Dismissed,Appeal Dismissed,Petition Dismissed,False,False,partial
+245,LHC-2025-6345,Appeal Dismissed,Appeal Dismissed,Appeal Dismissed,True,False,material mismatch
+252,LHC-2022-4775,Petition Dismissed,Petition Dismissed,Petition Accepted,False,False,material mismatch
+256,LHC-2023-4173,Petition Accepted,Petition Accepted,Petition Accepted,True,False,partial
+262,IHC-2022-112840,Petition Dismissed,Petition Dismissed,Petition Dismissed,True,False,material mismatch
+265,SCP-2017-0148,Appeal Allowed,Appeal Allowed,Appeal Dismissed,False,False,material mismatch
+275,LHC-2023-0349,Appeal Allowed,Appeal Allowed,Appeal Allowed,True,False,partial

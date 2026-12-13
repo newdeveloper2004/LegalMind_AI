@@ -1,0 +1,237 @@
+{
+  "simulations": {
+    "contract": {
+      "facts": "The plaintiff entered into a supply agreement with the defendant for the supply of construction materials. The defendant received the materials worth PKR 2,500,000 but failed to make payment despite multiple written demands. The plaintiff seeks recovery of the amount with markup and costs.",
+      "sections": [
+        {
+          "heading": "Findings of fact",
+          "text": "The case is between ABC Traders (Pvt.) Ltd and XYZ Builders (Pvt.) Ltd. On the facts placed before the court: The plaintiff entered into a supply agreement with the defendant for the supply of construction materials. The defendant received the materials worth PKR 2,500,000 but failed to make payment despite multiple written demands. The plaintiff seeks recovery of the amount with markup and costs."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Order 8 Rule 6, Code of Civil Procedure 1908 (Particular of set-off to be given in written statement): (1) Where in a suit for the recovery of money the defendant claims to set-off against the plaintiff's demand any ascertained sum of money legally recoverable by him from the plaintiff, not exceeding the pecuniary limits of the jurisdiction of the Court, and both parties ... Section 25, Contract Act 1872 (Agreement without consideration void, unless it is in writing and registered, or is a p...): An agreement made without consideration is void, unless— (1) it is expressed in writing and registered under the law for the time being in force for the registration of l[documents], and is made on account of natural love and affection between parties standing in a ... Section 145, Contract Act 1872 (Implied promise to indemnify surety): In every contract of guarantee there is an implied promise by the principal debtor to indemnify the surety; and the surety is entitled to recover from the principal debtor whatever sum he has rightfully paid under the guarantee, but no sums which he has paid ... Order 7 Rule 2, Code of Civil Procedure 1908 (In money suits): Where the plaintiff seeks the recovery of money, the plaint shall state the precise amount claimed: But where the plaintiff sues for mesne profits, or for an amount which will be found due to him on taking unsettled accounts between him and the defendant, the ..."
+        },
+        {
+          "heading": "Legal reasoning",
+          "text": "In Salman Mushtaq v Justice of Peace etc (2023 LHC 2316), the Lahore High Court (2023) (Unknown) observed: \"(c) where the plaintiff does not have to rely on the illegality to make out his claim.” In paragraph 13 of the judgment, the Supreme Court further said: “It is settled law that where the parties are not in pari delicto, the less guilty party may be able to recover money paid, or property transferred, under the contract.\" In OGDCL v Muhammad Ilyas Mian (2018 CLC 1666), the Islamabad High Court (2017) (Petition Accepted) observed: \"In view of the above, I am of the considered opinion that the impugned order dated 15.06.2016 suffers from the abovementioned jurisdictional error and therefore, not sustainable and liable to be setaside.\" In SAASA Corporation Pvt Limited v Ms Sefam Pvt Limited (2024 LHC 4319), the Lahore High Court (2024) (Case Remanded) observed: \"file this suit, hence, the same is liable to be dismissed? 3.\" In Ijaz Ali v Muhammad Shafi Khan and others (R.F.A. No. 15 OF 2024), the Islamabad High Court (2025) (Appeal Dismissed) observed: \"During the cross-examination, the Appellant/Defendant No. 1 admitted that he did not return the earnest money to Respondent No. 1/Plaintiff.\" In Syed Asad Ali v Sheikh Amin Jan, etc (R.F.A. NO. 114 OF 2015), the Islamabad High Court (2025) (Appeal Dismissed) observed: \"Accordingly, the parties mutually agreed to terminate the Agreement insofar as it pertained to Apartment No. 2.\" The closest precedents (Ijaz Ali v Muhammad Shafi Khan and others (R.F.A. No. 15 OF 2024), Syed Asad Ali v Sheikh Amin Jan, etc (R.F.A. NO. 114 OF 2015)) ended in the same result, and applying their reasoning to the facts above leads this court to the same conclusion. The precedents are divided, so this outcome is uncertain."
+        },
+        {
+          "heading": "Verdict",
+          "text": "The claim of the plaintiff/petitioner fails and is dismissed."
+        },
+        {
+          "heading": "Remedy",
+          "text": "No relief is granted to ABC Traders (Pvt.) Ltd. Parties to bear their own costs."
+        }
+      ],
+      "precedents": [
+        {
+          "title": "Salman Mushtaq v Justice of Peace etc",
+          "holding": "(c) where the plaintiff does not have to rely on the illegality to make out his claim.” In paragraph 13 of the judgment, the Supreme Court further said: “It is settled law that where the parties are not in pari delicto, the less guilty party may be able to recover money paid, or property transferred, under the contract."
+        },
+        {
+          "title": "OGDCL v Muhammad Ilyas Mian",
+          "holding": "In view of the above, I am of the considered opinion that the impugned order dated 15.06.2016 suffers from the abovementioned jurisdictional error and therefore, not sustainable and liable to be setaside."
+        },
+        {
+          "title": "SAASA Corporation Pvt Limited v Ms Sefam Pvt Limited",
+          "holding": "file this suit, hence, the same is liable to be dismissed? 3."
+        },
+        {
+          "title": "Ijaz Ali v Muhammad Shafi Khan and others",
+          "holding": "During the cross-examination, the Appellant/Defendant No. 1 admitted that he did not return the earnest money to Respondent No. 1/Plaintiff."
+        },
+        {
+          "title": "Syed Asad Ali v Sheikh Amin Jan, etc",
+          "holding": "Accordingly, the parties mutually agreed to terminate the Agreement insofar as it pertained to Apartment No. 2."
+        }
+      ],
+      "pdf": "sample-ruling-contract.pdf",
+      "audit": "Passed: every cited case and statute was retrieved."
+    },
+    "employment": {
+      "facts": "The employee was dismissed from service without a show cause notice or inquiry after 12 years of service. He seeks reinstatement with back benefits.",
+      "sections": [
+        {
+          "heading": "Findings of fact",
+          "text": "The case is between Ali Raza and National Bank. On the facts placed before the court: The employee was dismissed from service without a show cause notice or inquiry after 12 years of service. He seeks reinstatement with back benefits."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 13, Civil Servants Act 1973 (Retirement from service): (1) A civil servant shall retire from service__ (i) on such date after he has completed [twenty] years of service qualifying for pension or other retirement benefits as the competent authority may, in public interest, direct; or (ii) where no direction is given under clause ... Section 11, Civil Servants Act 1973 (Termination of service): (1) The service of a civil servant may be terminated without notice__ (i) during the initial or extended period of his probation: Provided that, where such civil servant is appointed by promotion on probation or, as the case may be, is transferred from one [service], ... Section 4, Newspaper Employees (Conditions of Service) Act 1973 (Termination of employment): The services of a newspaper employee shall not be terminated by a newspaper establishment without good cause shown, through a notice, in writing, of such termination— (a) of one month, if the total period of continuous service of the newspaper employee with the newspaper establishment ... Section 33, National Excellence Institute Act 2025 (Opportunity to show cause): Except as otherwise provided by law, no officer, teacher or other employee of the Institute holding a permanent post shall be reduced in rank, or removed or compulsorily retired or dismissed from service for cause arising out of any act or omission on the part ..."
+        },
+        {
+          "heading": "Legal reasoning",
+          "text": "In Saima Tasneem v PPRA etc (Writ Petition No.2089 of 2019), the Islamabad High Court (2020) (Petition Accepted) observed: \"A regular employee shall not be removed or dismissed from service on disciplinary grounds without a prior 'show cause' notice.\" In (case name not stated in source) (CIVIL APPEAL NO. 491 OF 2012), the Supreme Court of Pakistan (2019) (Petition Dismissed) observed: \"While the intent which the person had been removed.6 Reinstatement is effected from the date of dismissal with back pay from that date.7 A reinstated employee is to be treated as if he had not been dismissed and is therefore entitled to recover any benefits (such as arrears of pay) that he has lost during his period of unemployment.\" In Government of KPK, Peshawar and others v Noor-ul-Amin (CIVIL APPEAL NO. 985 OF 2020), the Supreme Court of Pakistan (2021) (Appeal Allowed) observed: \"We, therefore, find that the modification of penalty by the Tribunal was not in accordance with law.\" In Muzammil iqbal Muhammad Iqbal v Deputy Director (HR) Punjab Emergency Service (2021 LHC 5214), the Lahore High Court (2021) (Petition Accepted) observed: \"It is settled principle of interpretation that when phraseology of the Law/Rule is changed by an amendment, the presumption will be that some change in law is intended by the legislation or Rule making Authority.\" In Muhammad Jehangir Awan v Hon'ble Authority Through Registrar Islamabad High Court, Islamabad ((unreported / citation not stated)), the Islamabad High Court (2023) (Appeal Allowed) observed: \"Therefore, we are of the view that the mandatory condition of recording reasons for dispensing with a regular inquiry had not been fulfilled in the case at hand.\" The closest precedents (Saima Tasneem v PPRA etc (Writ Petition No.2089 of 2019), Government of KPK, Peshawar and others v Noor-ul-Amin (CIVIL APPEAL NO. 985 OF 2020), Muzammil iqbal Muhammad Iqbal v Deputy Director (HR) Punjab Emergency Service (2021 LHC 5214), Muhammad Jehangir Awan v Hon'ble Authority Through Registrar Islamabad High Court, Islamabad ((unreported / citation not stated))) ended in the same result, and applying their reasoning to the facts above leads this court to the same conclusion. The precedents are divided, so this outcome is uncertain."
+        },
+        {
+          "heading": "Verdict",
+          "text": "The claim of the plaintiff/petitioner succeeds and is allowed."
+        },
+        {
+          "heading": "Remedy",
+          "text": "The relief sought by Ali Raza is granted, together with costs of the proceedings."
+        }
+      ],
+      "precedents": [
+        {
+          "title": "Saima Tasneem v PPRA etc",
+          "holding": "A regular employee shall not be removed or dismissed from service on disciplinary grounds without a prior 'show cause' notice."
+        },
+        {
+          "title": "(case name not stated in source)",
+          "holding": "While the intent which the person had been removed.6 Reinstatement is effected from the date of dismissal with back pay from that date.7 A reinstated employee is to be treated as if he had not been dismissed and is therefore entitled to recover any benefits (such as arrears of pay) that he has lost during his period of unemployment."
+        },
+        {
+          "title": "Government of KPK, Peshawar and others v Noor-ul-Amin",
+          "holding": "We, therefore, find that the modification of penalty by the Tribunal was not in accordance with law."
+        },
+        {
+          "title": "Muzammil iqbal Muhammad Iqbal v Deputy Director (HR) Punjab Emergency Service",
+          "holding": "It is settled principle of interpretation that when phraseology of the Law/Rule is changed by an amendment, the presumption will be that some change in law is intended by the legislation or Rule making Authority."
+        },
+        {
+          "title": "Muhammad Jehangir Awan v Hon'ble Authority Through Registrar Islamabad High Court, Islamabad",
+          "holding": "Therefore, we are of the view that the mandatory condition of recording reasons for dispensing with a regular inquiry had not been fulfilled in the case at hand."
+        }
+      ],
+      "pdf": "sample-ruling-employment.pdf",
+      "audit": "Passed: every cited case and statute was retrieved."
+    },
+    "step900Contract": {
+      "facts": "Under a written Punjab contract for the sale of goods, the seller delivered the goods. The buyer admits ownership passed on delivery and payment was due on receipt. The buyer accepted the goods and admits the agreed price remains entirely unpaid. The seller claims only the agreed price.",
+      "sections": [
+        {
+          "heading": "Findings of fact",
+          "text": "Under a written Punjab contract for the sale of goods, the seller delivered the goods. The buyer admits ownership passed on delivery and payment was due on receipt. The buyer accepted the goods and admits the agreed price remains entirely unpaid. The seller claims only the agreed price."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 55, Sale of Goods Act 1930 (Suit for price)"
+        },
+        {
+          "heading": "Legal reasoning",
+          "text": "The court ruled in favor of the seller because the property had already transferred to the buyer upon delivery as per Section 55 of the Sale of Goods Act 1930."
+        },
+        {
+          "heading": "Verdict",
+          "text": "Allowed"
+        },
+        {
+          "heading": "Remedy",
+          "text": "Any recovery is limited to the relief supported by the supplied facts and law."
+        }
+      ],
+      "precedents": [
+        {
+          "title": "OGDCL v M/s Excel Techno Solutions FZE, etc",
+          "holding": "According to the first principle, the credit is separate from and independent from the underlying contract of sale or other transaction."
+        },
+        {
+          "title": "Aamir Shahzad Khan v Muhammad Sabir etc",
+          "holding": "It was noted that, “clause 16-2 of the agreements provides that the purchaser shall not stop paying installments of the sale price under any circumstances.”The ratio of the case was that where a buyer unilaterally suspends obligation make installment payments, he cannot seek counter-performance from the seller in seeking delivery of possession and ownership."
+        },
+        {
+          "title": "Lucky Motor Corporation Limited v Muhammad Akmal Hussain",
+          "holding": "Conspicuously, Sections 2(5) & (6) of the Goods Act makes a distinction between „future goods‟ and „goods‟. „Future goods‟ is defined as goods to be manufactured or produced or acquired by the seller after the making of the contract of sale, whereas, „goods‟ is defined as every kind of movable property other than actionable claims and money and includes electricity, water, gas stock and shares, growing crops, grass,..."
+        },
+        {
+          "title": "BANK ALFALAH LIMITED v PUNJAB SMALL INDUSTRIES CORPORATION",
+          "holding": "The scheme, therefore, cannot be said to be an offer, which, on the acceptance by the employee, would fructify in a concluded contract."
+        },
+        {
+          "title": "Mst. Albeena Babar etc v Muhammad Bilal Khan etc",
+          "holding": "Consequently, the instant appeal being devoid of any merit, is accordingly dismissed with no order as to the costs."
+        }
+      ],
+      "pdf": "step900-contract-ruling.pdf",
+      "audit": "Passed with zero references removed."
+    },
+    "step900Employment": {
+      "facts": "A federal civil servant was directly recruited to a permanent post on initial probation. This was her first government post. The appointing authority terminated her service without notice during initial probation. The order alleged no misconduct. She challenges the termination solely for lack of prior notice and seeks reinstatement.",
+      "sections": [
+        {
+          "heading": "Findings of fact",
+          "text": "A federal civil servant was directly recruited to a permanent post on initial probation. This was her first government post. The appointing authority terminated her service without notice during initial probation. The order alleged no misconduct. She challenges the termination solely for lack of prior notice and seeks reinstatement."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 11, Civil Servants Act 1973 (Termination of service)"
+        },
+        {
+          "heading": "Legal reasoning",
+          "text": "The court ruled that since the appointment was by direct recruitment rather than promotion or transfer, the service could be terminated without notice according to Section 11(1)(i) of the Civil Servants Act 1973."
+        },
+        {
+          "heading": "Verdict",
+          "text": "Dismissed"
+        },
+        {
+          "heading": "Remedy",
+          "text": "No relief is granted in the simulation."
+        }
+      ],
+      "precedents": [
+        {
+          "title": "Salman Sadiq Sheikh & others v Muhammad Ali Rajpar & others",
+          "holding": "It is held by an incumbent till a person is regularly selected by the Public Service Commission for the post held by an ad-hoc appointee."
+        },
+        {
+          "title": "Controller of Military Accounts (RC) Education Cell, Rawalpindi v Muhammad Zafar, Assistant Professor and another",
+          "holding": "We, therefore, find no legal basis to interfere with the conclusion drawn by the Service Tribunal in the impugned judgment."
+        },
+        {
+          "title": "Dr Rizwan Iqbal v Federation of Pakistan etc",
+          "holding": "Promotion and Transfer) Rules, 1989, it was held that although civil servant’s appointment was temporary, yet it had been made by Competent Authority and the court reinstated him in service from the date of termination of his service by observing that Authority being responsible for making irregular appointment on alleged purely temporary basis, had subsequently turned around and terminated civil servant’s service, w..."
+        },
+        {
+          "title": "Islamabad and others v Ali Naseem",
+          "holding": "It is not possible to spell out any power to terminate the services of an employee without notice and without assigning reason from provision of sub section (3) of Section 11 of Civil Servants Act, 1973, especially in the presence of the provisions of sub-section (1) - 10 thereof regarding termination of service during the initial or extended period of probation."
+        },
+        {
+          "title": "Shiraz Asghar Shaikh v Dr. Nasimul Ghani Sahito and",
+          "holding": "Besides, we have already held that grant of out of turn promotion is unconstitutional, therefore the Petitioners’ claim does not merit acceptance."
+        }
+      ],
+      "pdf": "step900-employment-ruling.pdf",
+      "audit": "Passed with zero references removed."
+    }
+  },
+  "contracts": [
+    {
+      "label": "Agency authority",
+      "clause": "The seller represents that they are authorized to sell this property on behalf of their principal, Mr. X, even though they have not been granted such authority. This representation binds Mr. X to the sale unless he explicitly rejects the transaction within 30 days.",
+      "source": "Section 235, Contract Act 1872:\nA person untruly representing himself to be the authorized agent of another, and thereby inducing a third person to deal with him as such agent, is liable, if his alleged employer does not ratify his acts, to make compensation to the other in respect of any loss or damage which he has incurred by so dealing.",
+      "answer": "Not enforceable. According to Section 235 of the Contract Act 1872, a person who falsely claims to be an authorized agent can be held liable for any losses caused to others due to this misrepresentation, provided the alleged employer does not ratify these actions. In the clause presented, the seller falsely claims authorization to act on behalf of Mr. X without having actual permission. Therefore, Mr. X would not be bound by the sale unless he later ratified the action. To make the clause enforceable, it should specify that Mr. X has indeed authorized the seller to represent him in the sale of the property.",
+      "verdict": "Not enforceable"
+    },
+    {
+      "label": "Arbitration deadline",
+      "clause": "The arbitration agreement states: 'All arbitrators are allowed to extend the time for making the award without needing consent from all parties.' Is this clause legal and enforceable?",
+      "source": "Section 28, Arbitration Act 1940:\n(1) The Court may, if it thinks fit, whether the time for making the award has expired or not and whether the award has been made or not, enlarge from time to time the time for making the award. (2) Any provisions in an arbitration agreement whereby the arbitrators or umpire may, except with the consent of all the parties to the agreement, enlarge the time for making the award, shall be void and of no effect.",
+      "answer": "Not enforceable. According to Section 28 of the Arbitration Act 1940, any provision in an arbitration agreement allowing arbitrators to extend the time for making an award without the consent of all parties is void and unenforceable. This means the clause mentioned above would have no legal standing because it contradicts the requirements set forth by the Act. To make the clause legally binding, it should be revised to require unanimous consent from all parties involved.",
+      "verdict": "Not enforceable"
+    },
+    {
+      "label": "Offer of performance",
+      "clause": "The contractor agrees to deliver materials to the site on the date specified in the contract. The contractor will ensure that the materials meet the agreed-upon standards when delivered. Does this clause comply with Section 38 of the Contract Act 1872?",
+      "source": "Section 38, Contract Act 1872:\nWhere a promisor has made an offer of performance to the promisee, and the offer has not been accepted, the promisor is not responsible for non-performance, nor does he thereby lose his rights under the contract. Every such offer must fulfil the following conditions :___ (1) it must be unconditional : (2) it must be made at a proper time and place, and under such circumstances that the person to whom it is made may have a reasonable opportunity of ascertaining that the person by whom it is made is able and willing there and then to do the whole of what he is bound by his promise to do : (3) if the offer is an offer to deliver anything to the promisee, the promisee must have a reasonable opportunity of seeing that the thing offered is the thing which the promisor is bound by his promise to deliver. An offer to one of several joint promisees has the same legal consequences as an offer to all of them. A contracts to deliver to B at his warehouse, on the 1st March, 1873, 100 bales of cotton of a particular quality. In order to make an offer of a performance with the effect stated in this section, A must bring the cotton to B’s warehouse, on the appointed day, under such circumstances that B may have a reasonable opportunity of satisfying himself that the thing offered is cotton of the quality contracted for, and that there are 100 bales.",
+      "answer": "This clause is partly enforceable according to Section 38 of the Contract Act 1872. For the clause to be fully enforceable, it must include specific details ensuring the offer of delivery fulfills the conditions set out in Section 38. These conditions require the offer to be unconditional, timely, and made under circumstances where the other party can reasonably verify compliance with the contract terms. To make the clause more enforceable, consider adding language specifying that the contractor will provide the material at the agreed location, on the specified date, and under such conditions that the client can confirm the materials' conformity with the contractual specifications.",
+      "verdict": "This clause is partly enforceable according to Section 38 of the Contract Act 1872"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "PakLex Phase 2",
+      "train": 11638,
+      "val": 1384,
+      "test": 1509
+    },
+    {
+      "name": "Judge Simulation",
+      "train": 2901,
+      "val": 273,
+      "test": 284
+    }
+  ]
+}

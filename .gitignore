@@ -2,6 +2,8 @@
 .venv/
 venv/
 __pycache__/
+.pytest_cache/
+*.egg-info/
 *.pyc
 .pytest_cache/
 .mypy_cache/
@@ -54,6 +56,9 @@ models/
 # LegalMind app: local settings (model server key), query logs, build output
 output/app_config.json
 output/app_logs/
+web/node_modules/
+web/.npm-cache/
+.venv-judge/
 application/output/app_config.json
 application/output/app_logs/
 application/web/node_modules/
@@ -64,3 +69,11 @@ LegalMind_Finetune_Package/
 LegalMind_Finetune_Package.zip
 legalmind_rag_index.zip
 *.part
+
+# Judge simulation (module 2): built indexes stay out of git (sbert_index.zip is ~490 MB)
+judge-simulation/artifacts/
+judge-simulation/.env
+.env
+.env.local
+sbert_index.zip
+LegalMind_Llama3_Step900_Team.zip

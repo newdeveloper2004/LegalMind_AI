@@ -1,3 +1,5 @@
+// API base: "" on the module's own server, "/contract-intel" when mounted inside the LegalMind website
+const API_BASE = location.pathname.replace(/\/[^/]*$/, "");
 const apiIndicator = document.querySelector("#apiIndicator");
 const uploadButton = document.querySelector("#uploadButton");
 const fileInput = document.querySelector("#fileInput");
@@ -52,7 +54,7 @@ function formatDate(value) {
 }
 
 async function requestJson(url, options) {
-  const response = await fetch(url, options);
+  const response = await fetch(API_BASE + url, options);
   let payload = {};
   try {
     payload = await response.json();
@@ -413,7 +415,7 @@ function renderReport(report, jobId, filename, updatedAt) {
   renderClauseList();
   if (state.selectedClauseId) selectClause(state.selectedClauseId);
   else clauseDetail.replaceChildren(makeElement("div", "detail-empty", "No clause details were included in this report."));
-  document.querySelector("#documentFrame").src = `/contracts/${encodeURIComponent(jobId)}/document`;
+  document.querySelector("#documentFrame").src = `${API_BASE}/contracts/${encodeURIComponent(jobId)}/document`;
   progressBlock.hidden = false;
   setProgress("completed");
 }

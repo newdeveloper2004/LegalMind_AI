@@ -1,0 +1,170 @@
+{
+  "SCP-2020-1162": {
+    "verdict": "Appeal Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Criminal appeal on conversion",
+        "scope": "Conditional bail order",
+        "disposition": "Allowed",
+        "remedy": "Set aside the conditional bail order. The bail plea remains pending before the High Court for a fresh decision."
+      }
+    ]
+  },
+  "IHC-2020-16833": {
+    "verdict": "Revision Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Criminal revisions",
+        "scope": "Both revisions",
+        "disposition": "Allowed",
+        "remedy": "Set aside both orders. The trial court must summon the specified witnesses separately in each case and conclude the trials within four months."
+      }
+    ]
+  },
+  "LHC-2023-6098": {
+    "verdict": "Petition Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Civil revision petitions",
+        "scope": "Both revisions",
+        "disposition": "Dismissed",
+        "remedy": "Dismiss both revisions, leaving the challenged judgment in place."
+      }
+    ]
+  },
+  "IHC-2025-217031": {
+    "verdict": "Petition Partly Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Writ petition",
+        "scope": "Deletion from internal police records",
+        "disposition": "Declined",
+        "remedy": "The FIR may remain in internal police records."
+      },
+      {
+        "proceeding": "Writ petition",
+        "scope": "Police character certificate",
+        "disposition": "Granted",
+        "remedy": "Issue the certificate without reference to FIR 40/2022 within fifteen days of receipt of a certified copy."
+      }
+    ]
+  },
+  "SCP-2016-0034": {
+    "verdict": "Mixed Appeal Outcomes",
+    "outcomes": [
+      {
+        "proceeding": "Civil appeals",
+        "scope": "Tax losses, including lead appeal 1264/2006",
+        "disposition": "Dismissed",
+        "remedy": "Allow carry-forward of the tax losses. Appeal 1574/2007 is restored and then dismissed."
+      },
+      {
+        "proceeding": "Civil appeals",
+        "scope": "Unabsorbed depreciation, appeals 716 and 717/2011",
+        "disposition": "Allowed",
+        "remedy": "Set aside the challenged judgments in these two appeals."
+      }
+    ],
+    "reasoning": "The industrial undertakings could carry forward qualifying tax losses under section 35. Rule 3A treated depreciation as already allowed during the tax holiday, precluding its carry-forward in appeals 716 and 717/2011."
+  },
+  "SCP-2021-1305": {
+    "verdict": "Petition Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Jail petition",
+        "scope": "Leave to appeal against conviction",
+        "disposition": "Leave declined",
+        "remedy": "The petition fails. The existing conviction stands."
+      }
+    ]
+  },
+  "LHC-2023-3301": {
+    "verdict": "Revision Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Civil revision",
+        "scope": "Rescission of sale contract",
+        "disposition": "Allowed",
+        "remedy": "Set aside the appellate judgment of 1 March 2018 and restore the trial court order of 20 December 2016."
+      }
+    ]
+  },
+  "LHC-2017-5262": {
+    "verdict": "Reference Decided Against Applicant",
+    "outcomes": [
+      {
+        "proceeding": "Customs reference",
+        "scope": "Applicant",
+        "disposition": "Decided against applicant",
+        "remedy": "Decline reference jurisdiction. Send a sealed copy of the order to the Appellate Tribunal."
+      }
+    ]
+  },
+  "IHC-2025-202568": {
+    "verdict": "Appeal Partly Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Criminal appeal",
+        "scope": "Juvenile appellant",
+        "disposition": "Partly allowed",
+        "remedy": "Quash the trial proceedings and judgment. Remand to a competent juvenile court for referral to the Juvenile Justice Committee. Continue bail on the existing sureties."
+      }
+    ]
+  },
+  "SCP-2022-1333": {
+    "verdict": "Petition Dismissed",
+    "outcomes": [
+      {
+        "proceeding": "Jail petition",
+        "scope": "Leave to appeal against narcotics conviction",
+        "disposition": "Dismissed, leave refused",
+        "remedy": "The existing conviction stands."
+      }
+    ]
+  },
+  "IHC-2018-0614": {
+    "verdict": "Mixed Appeal Outcomes",
+    "outcomes": [
+      {
+        "proceeding": "Criminal appeal on conversion",
+        "scope": "State",
+        "disposition": "Allowed",
+        "remedy": "Uphold the section 328-A convictions, enhance the sentences and enter further convictions. Maheen Zafar must also pay compensation."
+      },
+      {
+        "proceeding": "Criminal appeal",
+        "scope": "Defendants",
+        "disposition": "Dismissed",
+        "remedy": "Cancel their bail bonds and direct their arrest."
+      }
+    ]
+  },
+  "SCP-2021-0989": {
+    "verdict": "Appeal Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Criminal appeal on conversion",
+        "scope": "Aqeel Abbas",
+        "disposition": "Allowed",
+        "remedy": "Set aside the order as to Aqeel Abbas and cancel his bail."
+      },
+      {
+        "proceeding": "Criminal petition",
+        "scope": "Syed Samar Abbas",
+        "disposition": "Not pressed",
+        "remedy": "The petitioner did not pursue cancellation as to Syed Samar Abbas."
+      }
+    ]
+  },
+  "IHC-2020-17640": {
+    "verdict": "Revision Partly Allowed",
+    "outcomes": [
+      {
+        "proceeding": "Criminal revision",
+        "scope": "Challenge to conviction",
+        "disposition": "Partly accepted",
+        "remedy": "Set aside the challenged decisions and remand for a rewritten judgment after hearing the parties and excluding exhibits PA and PB. Release on bail pending disposal, subject to the ordered bond and surety."
+      }
+    ]
+  }
+}
