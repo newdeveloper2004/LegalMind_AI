@@ -44,8 +44,9 @@ function LiveApp() {
   return (
     <div className="app">
       <header className="topbar">
-        <div className="brand"><Logo /><span>LegalMind</span></div>
+        <a className="brand" href="#" title="Back to the presentation"><Logo /><span>LegalMind</span></a>
         <nav className="tabs" role="tablist" aria-label="Features">
+          <a className="tab" href="#">← Presentation</a>
           <button className="tab" role="tab" aria-selected={tab === 'chat'} onClick={() => setTab('chat')}>Legal Q&amp;A</button>
           <button className="tab" role="tab" aria-selected={tab === 'judge'} onClick={() => setTab('judge')}>Judge Simulation</button>
         </nav>

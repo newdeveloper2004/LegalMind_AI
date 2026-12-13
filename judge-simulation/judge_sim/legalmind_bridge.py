@@ -161,11 +161,12 @@ class _JudgeInfo:
 class LegalMindPipeline:
     """Drop-in for JudgeSimulationPipeline (run / search_precedents / health attributes)."""
 
-    def __init__(self, base, base_url: str, api_key: str, model: str = "legalmind", max_regenerations: int = 2):
+    def __init__(self, base, base_url: str, api_key: str, model: str = "legalmind", max_regenerations: int = 2,
+                 retriever=None):
         # keep the original index/predictor objects for the health endpoint
         self.index, self.statute_index, self.predictor = base.index, base.statute_index, base.predictor
         self.llm = lm_llm.OpenAICompatLLM(base_url, api_key, model=model)
-        self.retriever = Retriever()
+        self.retriever = retriever or Retriever()   # shared with the Legal Q&A agent when serve_presentation passes it
         self.helper = JudgeHelper(self.retriever, AutoReranker(self.llm))
         self.max_regenerations = max_regenerations
         # the UI allows a 240 s request timeout for names starting with "openai-compatible:"

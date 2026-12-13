@@ -149,6 +149,7 @@ export default function Presentation({ hash }: { hash: string }) {
                 <a className="nav-link" key={module.id} href={module.hash}
                   aria-current={module.id === tab ? 'page' : undefined}>{module.label}</a>
               ))}
+              <a className="nav-link" href="#chat">Legal Q&amp;A</a>
             </nav>
             <button type="button" className="icon-btn" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
               aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}>

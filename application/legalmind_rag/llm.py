@@ -31,8 +31,12 @@ class OpenAICompatLLM:
 
     def _body(self, system, user, max_tokens, temperature, model, stream):
         msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": user}]
-        return {"model": model or self.model, "messages": msgs, "max_tokens": max_tokens,
+        body = {"model": model or self.model, "messages": msgs, "max_tokens": max_tokens,
                 "temperature": temperature, "stream": stream}
+        # llama.cpp serves one model and ignores the name: switch the LoRA off per request for the "base" helper jobs
+        if model == self.base_model and os.environ.get("LEGALMIND_BASE_LORA_OFF") == "1":
+            body["lora"] = [{"id": 0, "scale": 0.0}]
+        return body
 
     def chat(self, system, user, max_tokens=700, temperature=0.0, model=None):
         try:

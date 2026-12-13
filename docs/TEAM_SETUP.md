@@ -171,6 +171,50 @@ The **Contracts** tab shows Areeb's `contract_intel` dashboard. It includes uplo
 - The LegalBERT clause model (`contract_intel/models/legalbert_clause_final/`) is not in Git; get it from Areeb. Without it, clause types come from headings, and the health check reports `clause_model_available: false`.
 - Check: upload `contract_intel/contracts/presentation_samples/08_personal_loan_agreement_peshawar.txt`. Expected result on 11 December 2026: risk score 45, with 2 Critical clauses (sale of the security without court, TPA s.67; waiver of legal proceedings, Contract Act s.28) and 2 Warning clauses (monthly interest; late-payment penalty, s.74).
 
+## 3d. Run the fine-tuned model on your own PC (NVIDIA GPU, 6 GB+)
+
+No Kaggle or Modal needed: llama.cpp runs Llama 3 8B (4-bit) plus the `adapter_phase2` LoRA on the local GPU and
+serves it on `http://127.0.0.1:8001/v1`. Tested on an RTX 3050 Laptop (6 GB): the whole model fits on the GPU
+(about 5.2 GB), a ruling takes 6–8 s in `--step900` mode and 13–16 s in LegalMind format.
+
+One-time setup (everything goes in `judge-simulation/artifacts/`, which Git ignores):
+
+1. **Adapter.** Copy `adapter_phase2/` from `kaggle_outputs/V4_phase2_output.zip` (fine-tune package) to
+   `judge-simulation/artifacts/checkpoint-900/` and check `adapter_model.safetensors` against SHA-256
+   `ae24d026329cb2a6ec54af50d9bdd84ec94e4a962064b6ed5f733682d40cc7b3`.
+2. **llama.cpp.** From the [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases), unzip
+   `llama-<build>-bin-win-cuda-<ver>-x64.zip` and the matching `cudart-llama-bin-win-cuda-<ver>-x64.zip` into one folder
+   (tested: build b13171, CUDA 13.5). Pick the CUDA version your driver supports (`nvidia-smi`).
+3. **Base model.** Download `Meta-Llama-3-8B-Instruct-Q4_K_M.gguf` (4.9 GB, SHA-256 `8ba9baf3a7345f70…`) from
+   [bartowski/Meta-Llama-3-8B-Instruct-GGUF](https://huggingface.co/bartowski/Meta-Llama-3-8B-Instruct-GGUF) into
+   `judge-simulation/artifacts/gguf/`.
+4. **Convert the adapter** with the matching llama.cpp source (`git clone --depth 1 --branch b13171
+   https://github.com/ggml-org/llama.cpp.git`). Save the Unsloth base `config.json` as
+   `judge-simulation/artifacts/base-metadata/config.json` without its `quantization_config` entry (see
+   [Step 900 for teammates](STEP900_TEAM.md)), then from the repository root:
+
+```powershell
+$env:PYTHONPATH = "C:\path\to\llama.cpp\gguf-py"
+.\.venv-judge\Scripts\python.exe C:\path\to\llama.cpp\convert_lora_to_gguf.py --base judge-simulation/artifacts/base-metadata `
+  --outtype f16 --outfile judge-simulation/artifacts/gguf/legalmind-adapter.gguf judge-simulation/artifacts/checkpoint-900
+```
+
+5. For LegalMind format, also run `application/setup_app.py` once (section 3b).
+
+Start everything with one command from the repository root. It starts the model server in a separate window,
+waits until it is ready, then starts the website; closing the website also stops the model server.
+
+```powershell
+.\start_local_model.ps1                                   # Saad's grounded step-900 mode
+.\start_local_model.ps1 -LegalMindFormat                  # LegalMind format (the model's training prompt)
+.\start_local_model.ps1 -LlamaDir D:\tools\llama.cpp      # llama.cpp somewhere else (default E:\FYP\tools\llama.cpp-bin)
+.\start_local_model.ps1 -GpuLayers 28                     # GPU with less than 6 GB free: keep some layers on the CPU
+```
+
+The script creates a random API key in `%TEMP%\legalmind-llm-key.txt` and the model server only listens on
+127.0.0.1. If `requirements-app.txt` downgrades numpy to 1.26, reinstall `"numpy>=2.0.2,<2.8"`: pandas, scipy and shap
+(Contract Intelligence) need numpy 2, and the LegalMind search works with it.
+
 ## 4. Verify the website and API
 
 In Judge Simulation, use the two buttons below, then click **Simulate ruling** for each. Check the live backend label, all five ruling headings, applicable law above related judgments, citation audit, and the **Download PDF** link.

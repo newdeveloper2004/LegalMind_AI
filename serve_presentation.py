@@ -111,16 +111,57 @@ def main() -> None:
         pipeline.judge.statute_words = 65
         pipeline.judge.max_tokens = 650
     pipeline.judge.grounded_rulings = bool(args.grounded_rulings or args.step900)
+    qa = load_legal_qa(model_url, model_key, model_name)
     if args.legalmind_format:
         from judge_sim.legalmind_bridge import LegalMindPipeline
 
-        pipeline = LegalMindPipeline(pipeline, model_url, model_key, model=model_name)
+        pipeline = LegalMindPipeline(pipeline, model_url, model_key, model=model_name,
+                                     retriever=qa.agent.r if qa else None)
         print(f"Judge: {pipeline.judge.backend_name}", flush=True)
     app = FastAPI(title="LegalMind Presentation")
     app.include_router(create_router(pipeline_factory=lambda: pipeline), prefix="/api/v1")
+    if qa:
+        mount_legal_qa(app, qa)
     mount_contract_intel(app)
     app.mount("/", StaticFiles(directory=WEB, html=True))
     uvicorn.run(app, host="127.0.0.1", port=args.port)
+
+
+APPLICATION = ROOT / "application"
+
+
+def load_legal_qa(model_url, model_key, model_name):
+    """Load Fahad's Legal Q&A API (application/api/main.py: LangGraph agent, bge-m3 + BM25 search, reranker).
+    Returns the module, or None when its search indexes are missing (run application/setup_app.py once)."""
+    import importlib.util
+
+    if not (APPLICATION / "output" / "rag" / "chunks.sqlite").is_file():
+        print("Legal Q&A is unavailable: run application/setup_app.py once to download its search indexes.", flush=True)
+        return None
+    if model_url:   # the agent reads its model server from these (no model URL: demo answers, real search)
+        os.environ.setdefault("LEGALMIND_LLM_URL", model_url)
+        os.environ.setdefault("LEGALMIND_LLM_KEY", model_key or "")
+        os.environ.setdefault("LEGALMIND_LLM_MODEL", model_name)
+        if urlsplit(model_url).hostname in {"localhost", "127.0.0.1", "::1"}:
+            os.environ.setdefault("LEGALMIND_BASE_LORA_OFF", "1")   # local llama.cpp: helper jobs without the LoRA
+    try:
+        spec = importlib.util.spec_from_file_location("legalmind_qa_api", APPLICATION / "api" / "main.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+    except Exception as exc:  # missing packages or indexes: the rest of the website still runs
+        print(f"Legal Q&A is unavailable ({exc}). Install application/requirements-app.txt.", flush=True)
+        return None
+    print(f"Legal Q&A: /#chat (model: {module.agent.llm.name})", flush=True)
+    return module
+
+
+def mount_legal_qa(app, module) -> None:
+    """Serve the Q&A API routes (/api/chat, /api/health, /api/source/..., ...) on the website's own server."""
+    from fastapi.routing import APIRoute
+
+    for route in module.app.routes:
+        if isinstance(route, APIRoute) and route.path.startswith("/api/"):
+            app.router.routes.append(route)
 
 
 CONTRACT_INTEL = ROOT / "contract_intel"
